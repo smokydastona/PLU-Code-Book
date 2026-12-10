@@ -1,5 +1,5 @@
 {
-  "_comment": "Owner-directed photo sharing. donors: recipient PLU -> PLU of the same product whose photo is reused. carry_over: renamed entries that keep their previous photo. Neither grants production approval.",
+  "_comment": "Owner-directed photo sharing. donors: recipient PLU -> PLU of the same product whose photo is reused. carry_over: renamed entries that keep their previous photo. Neither grants production approval. owner_images: photos the owner uploaded for an exact PLU (from Honeycrisp_Apples.png and Tomatillos.png); embedded for review, rights and production approval still pending.",
   "donors": {
     "3153": "4012",
     "3632": "4450",
@@ -13,5 +13,18 @@
     "93016": "3017",
     "3060": "4067"
   },
-  "carry_over": ["3141", "4598", "4656", "3445", "4455", "3611", "3095"]
+  "carry_over": [
+    "3141",
+    "4598",
+    "4656",
+    "3445",
+    "4455",
+    "3611",
+    "3095"
+  ],
+  "owner_images": {
+    "3283": "data/review-references/owner-supplied/3283.jpg",
+    "4963": "data/review-references/owner-supplied/4963.jpg"
+  },
+  "owner_image_attestation": "User input (2026-12-10): \"i own both photos\" - Honeycrisp_Apples.png (PLU 3283) and Tomatillos.png (PLU 4963); owner-confirmed permission, repository use, not a public licence. Still pending visual/production approval."
 }

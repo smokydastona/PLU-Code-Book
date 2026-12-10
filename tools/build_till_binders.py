@@ -1633,6 +1633,11 @@ def fill_from_counterparts(root, rows, assignments, report, images, originals):
         if row["source_id"] in images:
             continue
         plu = row["plu"]
+        if plu in shared.get("owner_images", {}):
+            fill_content(row, (root / shared["owner_images"][plu]).read_bytes(),
+                         records[row["source_id"]], images, originals,
+                         "Owner-uploaded photo; embedded for review, not production-approved.")
+            continue
         if plu in shared["donors"]:
             if by_plu.get(shared["donors"][plu], {}).get("source_id") not in originals:
                 continue
