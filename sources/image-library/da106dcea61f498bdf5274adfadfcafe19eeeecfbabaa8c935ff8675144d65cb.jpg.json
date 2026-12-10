@@ -1,0 +1,10 @@
+{
+  "rendering": {
+    "source_sha256": "0b41e3ec6f46fc98bf2308b80a55b46a0bdcb94bfb0a757741e7462d1556359d",
+    "organic": false,
+    "pillow": "13.0.0",
+    "renderer_sha256": "ba6b47ff5700a7f94fa6377a643d115d534893c349f94772fa25d3f084bb2910"
+  },
+  "sha256": "9c959fb163720310265e862d4c0a435d2588d29bd045fdb948aa1f8d0dacb9d7",
+  "approval_status": "NOT_GRANTED_BY_LIBRARY"
+}

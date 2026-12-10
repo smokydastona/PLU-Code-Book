@@ -1,0 +1,17 @@
+{
+  "_comment": "Owner-directed photo sharing. donors: recipient PLU -> PLU of the same product whose photo is reused. carry_over: renamed entries that keep their previous photo. Neither grants production approval.",
+  "donors": {
+    "3153": "4012",
+    "3632": "4450",
+    "94024": "94409",
+    "3440": "4446",
+    "94063": "93423",
+    "3061": "3423",
+    "94306": "4048",
+    "93035": "4378",
+    "3016": "3017",
+    "93016": "3017",
+    "3060": "4067"
+  },
+  "carry_over": ["3141", "4598", "4656", "3445", "4455", "3611", "3095"]
+}

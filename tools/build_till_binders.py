@@ -1610,6 +1610,85 @@ def produce_catalog(items, assignments):
     return ordered, exclusions
 
 
+def counterpart_key(name):
+    words = re.sub(r"[^a-z0-9 ]", " ", name.lower()).split()
+    return " ".join(sorted(singular(word) for word in words if word not in {"organic", "org"}))
+
+
+def singular(word):
+    if word.endswith(("oes", "ches", "shes", "xes")):
+        return word[:-2]
+    return word[:-1] if word.endswith("s") and not word.endswith("ss") and len(word) > 3 else word
+
+
+def fill_from_counterparts(root, rows, assignments, report, images, originals):
+    """Organic and conventional entries of the same product share one photo."""
+    by_plu = {row["plu"]: row for row in rows}
+    by_name = defaultdict(list)
+    for row in rows:
+        by_name[counterpart_key(row["name"])].append(row)
+    records = {record["source_id"]: record for record in report}
+    shared = json.loads((root / "data/image_counterparts.json").read_text(encoding="utf-8"))
+    for row in rows:
+        if row["source_id"] in images:
+            continue
+        plu = row["plu"]
+        if plu in shared["donors"]:
+            if by_plu.get(shared["donors"][plu], {}).get("source_id") not in originals:
+                continue
+            fill_row(row, by_plu[shared["donors"][plu]], records, images, originals, approve=False)
+            continue
+        if plu in shared["carry_over"]:
+            from sync_picklist import original_image
+
+            previous = sorted((a for a in assignments.values()
+                               if a.get("reviewed_plu") == plu and a.get("image")
+                               and (root / a["image"]).is_file()),
+                              key=lambda a: a.get("visual_approval_status") != "APPROVED")
+            if not previous:
+                continue
+            content = original_image(root, previous[0])
+            fill_content(row, content, records[row["source_id"]], images, originals,
+                         "Owner policy: renamed entry keeps its previous photo.")
+            continue
+        candidates = []
+        if row["organic"] and len(plu) == 5 and plu[0] == "9":
+            candidates.append(by_plu.get(plu[1:]))
+        elif not row["organic"]:
+            candidates += [by_plu.get(prefix + plu) for prefix in ("9", "94", "93")]
+        candidates += by_name.get(counterpart_key(row["name"]), [])
+        source = next((other for other in candidates if other and other["source_id"] != row["source_id"]
+                       and other["organic"] != row["organic"] and other["source_id"] in originals), None)
+        if source is None:
+            continue
+        fill_row(row, source, records, images, originals, approve=True)
+
+
+def fill_row(row, source, records, images, originals, approve):
+    origin = records[source["source_id"]]
+    fill_content(row, originals[source["source_id"]], records[row["source_id"]], images, originals,
+                 f"Owner policy: photos are interchangeable between matching products; reusing "
+                 f"{source['plu']} {source['name']}.", origin, approve)
+
+
+def fill_content(row, content, record, images, originals, details, origin=None, approve=False):
+    rendered = render_watermark(content) if row["organic"] else docx_compatible_image(content)
+    images[row["source_id"]] = rendered
+    originals[row["source_id"]] = content
+    origin = origin or record
+    record.update(
+        image_status="COUNTERPART_IMAGE_REUSE", embedded=True, image_source=origin["image_source"],
+        source_document=origin["source_document"], source_member=origin["source_member"],
+        original_sha256=sha(content), embedded_sha256=sha(rendered), width=origin["width"],
+        height=origin["height"], visual_verdict=origin["visual_verdict"],
+        visual_review_note="Shared photo; owner confirmation of this identity pending",
+        organic_badge=row["organic"], rights_status=origin["rights_status"],
+        photograph_status=origin["photograph_status"],
+        image_approval_status=origin["image_approval_status"] if approve else "NOT_APPROVED",
+        approval_basis=origin["approval_basis"] if approve else "",
+        fingerprint=origin.get("fingerprint", ""), details=details)
+
+
 def map_images(root, rows, assignments, visuals, update_library=True):
     with (root / "data/image_review.csv").open(newline="", encoding="utf-8-sig") as file:
         reviews = {row["idx"]: row for row in csv.DictReader(file)}
@@ -1620,7 +1699,7 @@ def map_images(root, rows, assignments, visuals, update_library=True):
     from release_policy import explicit_image_rejection
 
     legacy_records = legacy_entries(root)
-    images, report = {}, []
+    images, report, originals = {}, [], {}
     for row in rows:
         if row.get("source_record_changed"):
             report.append(dict(
@@ -1677,6 +1756,7 @@ def map_images(root, rows, assignments, visuals, update_library=True):
                 continue
             rendered = render_watermark(content) if row["organic"] else docx_compatible_image(content)
             images[row["source_id"]] = rendered
+            originals[row["source_id"]] = content
             review = legacy_record["historical_review"]
             record.update(
                 image_status="LEGACY_PREAPPROVED_IMAGE", embedded=True,
@@ -1714,6 +1794,7 @@ def map_images(root, rows, assignments, visuals, update_library=True):
                 provenance = assignment.get("provenance", {})
                 rendered = render_watermark(content) if row["organic"] else docx_compatible_image(content)
                 images[row["source_id"]] = rendered
+                originals[row["source_id"]] = content
                 record.update(
                     image_status="APPROVED_WORKINGLIST_IMAGE", embedded=True,
                     image_source=provenance.get("source_page_url", ""),
@@ -1741,6 +1822,7 @@ def map_images(root, rows, assignments, visuals, update_library=True):
             content = reference["content"]
             rendered = render_watermark(content, minimum_side=1) if row["organic"] else content
             images[row["source_id"]] = rendered
+            originals[row["source_id"]] = content
             record.update(
                 image_status="SUPPLIER_REFERENCE_REVIEW" if supplier else
                              "SUPPLIED_AI_CROP_REVIEW" if illustration else "SUPPLIED_IMAGE_REVIEW",
@@ -1810,12 +1892,14 @@ def map_images(root, rows, assignments, visuals, update_library=True):
                     record["details"] += " Original below 500 px; not production-approved."
                 rendered = render_watermark(content) if row["organic"] else content
                 images[row["source_id"]] = rendered
+                originals[row["source_id"]] = content
                 record.update(embedded=True, embedded_sha256=sha(rendered),
                               organic_badge=row["organic"])
                 record["fingerprint"] = image_fingerprint(io.BytesIO(content))
         if row["source_id"] in rejected_references:
             record["details"] += " New AI panel excluded: " + rejected_references[row["source_id"]]["details"]
         report.append(record)
+    fill_from_counterparts(root, rows, assignments, report, images, originals)
     counts = Counter(record["fingerprint"] for record in report if record.get("fingerprint"))
     for record in report:
         record["reused_by_entries"] = counts.get(record.get("fingerprint"), 0)
