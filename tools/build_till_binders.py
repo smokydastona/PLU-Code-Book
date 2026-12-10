@@ -171,6 +171,14 @@ DIRECTORY_EMERGENCY_HIGHLIGHTS = (
     (101, 319, 139, 364), (1032, 169, 1071, 213),
     (1463, 927, 1504, 972), (777, 1100, 815, 1144), (345, 1100, 384, 1144),
 )
+# Positions from the Thrifty Foods fire-safety evacuation map (main floor), registered to the themed map.
+DIRECTORY_FIRE_EXTINGUISHERS = (
+    (230, 1043), (222, 823), (442, 354), (475, 432), (847, 1060),
+    (1084, 263), (1202, 287), (1359, 939), (1428, 784), (1429, 560),
+)
+DIRECTORY_PULL_STATIONS = ((384, 1074), (742, 1073), (406, 375), (1074, 245), (1370, 949))
+DIRECTORY_SAFETY_LEGEND_BOX = (150, 1190, 560, 1268)
+DIRECTORY_COMPASS_CENTER = (85, 1170)
 PDF_EXPORT_FORMAT = 'pdf:calc_pdf_Export:{"UseLosslessCompression":{"type":"boolean","value":"true"},' \
                     '"ReduceImageResolution":{"type":"boolean","value":"false"}}'
 
@@ -1192,6 +1200,55 @@ def themed_directory_image(content, index, emergency_highlights=True, parking_la
     return output.getvalue()
 
 
+def draw_extinguisher_icon(draw, x, y):
+    draw.rounded_rectangle((x - 11, y - 15, x + 11, y + 15), radius=5, fill="white")
+    draw.rounded_rectangle((x - 7, y - 6, x + 7, y + 14), radius=4, fill="#D62718", outline="#7A1209")
+    draw.rectangle((x - 3, y - 12, x + 3, y - 6), fill="#333333")
+    draw.line((x + 3, y - 11, x + 10, y - 8), fill="#333333", width=3)
+
+
+def draw_pull_station_icon(draw, x, y, font):
+    draw.rectangle((x - 14, y - 14, x + 14, y + 14), fill="white")
+    draw.rectangle((x - 11, y - 11, x + 11, y + 11), fill="#F28C28", outline="#7A3B00", width=2)
+    draw.text((x, y), "F", font=font, anchor="mm", fill="black")
+
+
+def add_directory_safety_markers(content):
+    """Add fire extinguishers, pull stations, a legend and the compass (north is toward the front end)."""
+    with Image.open(io.BytesIO(content)) as source:
+        artwork = source.convert("RGB")
+    draw = ImageDraw.Draw(artwork)
+    icon_font = ImageFont.truetype("DejaVuSans-Bold.ttf", 17)
+    for x, y in DIRECTORY_FIRE_EXTINGUISHERS:
+        draw_extinguisher_icon(draw, x, y)
+    for x, y in DIRECTORY_PULL_STATIONS:
+        draw_pull_station_icon(draw, x, y, icon_font)
+    left, top, right, bottom = DIRECTORY_SAFETY_LEGEND_BOX
+    if artwork.crop(DIRECTORY_SAFETY_LEGEND_BOX).getextrema() != ((255, 255),) * 3:
+        raise ValueError("Fire safety legend would cover existing map content")
+    draw.rounded_rectangle(DIRECTORY_SAFETY_LEGEND_BOX, radius=8, fill="#DCE6DA", outline="#305040", width=2)
+    label = ImageFont.truetype("DejaVuSans-Bold.ttf", 22)
+    draw_extinguisher_icon(draw, left + 22, top + 24)
+    draw.text((left + 44, top + 24), "Fire Extinguisher", font=label, anchor="lm", fill="black")
+    draw_pull_station_icon(draw, left + 22, top + 55, icon_font)
+    draw.text((left + 44, top + 55), "Fire Alarm Pull Station", font=label, anchor="lm", fill="black")
+    cx, cy = DIRECTORY_COMPASS_CENTER
+    ink = "#305040"
+    if artwork.crop((cx - 50, cy - 50, cx + 50, cy + 60)).getextrema() != ((255, 255),) * 3:
+        raise ValueError("Compass would cover existing map content")
+    draw.ellipse((cx - 28, cy - 28, cx + 28, cy + 28), outline=ink, width=3)
+    draw.line((cx - 44, cy, cx + 44, cy), fill=ink, width=2)
+    draw.line((cx, cy - 44, cx, cy + 44), fill=ink, width=2)
+    draw.polygon(((cx - 11, cy + 8), (cx + 11, cy + 8), (cx, cy + 46)), fill=ink)
+    draw.polygon(((cx - 11, cy - 8), (cx + 11, cy - 8), (cx, cy - 36)), outline=ink, fill="white")
+    draw.text((cx, cy + 62), "N", font=ImageFont.truetype("DejaVuSans-Bold.ttf", 26), anchor="mm", fill=ink)
+    metadata = PngImagePlugin.PngInfo()
+    metadata.add_text("store_directory_source_sha256", DIRECTORY_SOURCE_HASHES[1])
+    output = io.BytesIO()
+    artwork.save(output, format="PNG", pnginfo=metadata, optimize=True)
+    return output.getvalue()
+
+
 def add_directory_intercom_panel(content):
     with Image.open(io.BytesIO(content)) as source:
         artwork = source.convert("RGB")
@@ -1331,9 +1388,10 @@ def directory_sheet(sheet, originals=None):
         raise ValueError("Store Directory needs two original page images")
     images = [themed_directory_image(content, index) for index, content in enumerate(originals)]
     previous_map = images[1]
-    images[1] = add_directory_intercom_panel(previous_map)
+    intercom_map = add_directory_intercom_panel(previous_map)
+    images[1] = add_directory_intercom_panel(add_directory_safety_markers(previous_map))
     for index, content in enumerate(supplied):
-        if index == 1 and content == previous_map:
+        if index == 1 and content in (previous_map, intercom_map):
             continue
         if content not in (originals[index], images[index],
                            themed_directory_image(originals[index], index, parking_labels=False),

@@ -4,23 +4,23 @@
   "source_sha256": "38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727",
   "source_unchanged": true,
   "total_xml_records": 972,
-  "total_working_records": 816,
-  "included_records": 494,
+  "total_working_records": 817,
+  "included_records": 495,
   "excluded_records": 322,
   "status": "BLOCKED",
-  "rows_with_release_blockers": 28,
-  "missing_image_requests": 18,
+  "rows_with_release_blockers": 29,
+  "missing_image_requests": 19,
   "inactive_assignments": 218,
   "organic_placements_needing_review": 0,
   "working_list_review_records": 0,
   "reconciliation_review_records": 0,
   "reconciliation_review_decisions": 0,
-  "identity_changed_entries": 58,
-  "reconciled_identity_changes": 58,
+  "identity_changed_entries": 59,
+  "reconciled_identity_changes": 59,
   "release_blocker_counts": {
-    "APPROVED_IMAGE_REQUIRED": 18,
+    "APPROVED_IMAGE_REQUIRED": 19,
     "EXPLICIT_IMAGE_REJECTION": 10,
-    "PRODUCT_IMAGE_REVIEW_REQUIRED": 18
+    "PRODUCT_IMAGE_REVIEW_REQUIRED": 19
   },
   "owner_review_finding_counts": {
     "BELOW_500_PX": 20,
@@ -39,7 +39,7 @@
   "counters": {
     "unresolved_source_record_reconciliation": 0,
     "unresolved_product_identity": 0,
-    "unresolved_image_selection": 28,
+    "unresolved_image_selection": 29,
     "image_quality_warnings": 20,
     "rights_permission_findings": 40,
     "provenance_documentation_gaps": 160,
@@ -58,12 +58,12 @@
   },
   "legacy_232_count_explanation": {
     "reported_value": 232,
-    "recomputed_pre_m1_rows": 179,
-    "included_catalogue_rows": 494,
+    "recomputed_pre_m1_rows": 180,
+    "included_catalogue_rows": 495,
     "meaning": "Distinct included catalogue rows with at least one pre-M1 image or release finding; it was not a count of unresolved source records.",
     "inputs": {
       "duplicate_image_reuse_rows": 152,
-      "non_duplicate_finding_rows": 38,
+      "non_duplicate_finding_rows": 39,
       "rows_in_both_groups": 11
     },
     "derivation": "The old counter counted the union of rows with any blocker, including duplicate fingerprints and non-blocking quality/rights/provenance findings. Component sets above make the overlap explicit."

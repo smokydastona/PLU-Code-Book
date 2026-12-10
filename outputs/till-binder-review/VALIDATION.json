@@ -13,9 +13,9 @@
     "groups_kept_on_one_page": true,
     "source": "sources/binders/OldTimers_Produce_codes.pdf",
     "source_sha256": "6846210817a7f7bffe84bb5f30db75ef1276b203fda53c0256cb77cf037e0672",
-    "sha256": "885104650e4d20d7bccf674d15bb0b5866721984112fbfe3d6f8ce086db4ddce"
+    "sha256": "b0705664c5883d89f5a2f260fcb4fc502e44c47a12a0d357839decce27ac92ea"
   },
-  "original_binder": "../sources/binders/Complete_Till_Binder_-_Nov_2025.xlsx",
+  "original_binder": "sources/binders/Complete_Till_Binder_-_Nov_2025.xlsx",
   "original_binder_sha256": "6b0aeaa153233c5f4917811a3f7a5b2212f7a946a0abede372a31db556ab0f63",
   "soil_barcodes": [
     {
@@ -123,7 +123,7 @@
     {
       "source": "/workspaces/PLU-Code-Book/smokydastona/PLU-Code-Book/sources/binders/Store_Directory_Original_2.png",
       "source_sha256": "0274edd4cd7893d0f087f73e380295bf562ac80c0e10a4022ae7f69b686418a3",
-      "derivative_sha256": "0667380291b4f2ea16f505ed875613ca1a39785aedd7da64b7d9838ec5ec0332"
+      "derivative_sha256": "ca5dce6fc4738c4226eaff5836a986299588c46b31f9551221f9dfa37b66db77"
     }
   ],
   "directory_intercom_pages": [
@@ -3405,8 +3405,8 @@
       "internal_relationships_valid": true,
       "exact_text_codes_and_descriptions": true,
       "duplicate_highlights_verified": true,
-      "file_sha256": "8ece02fef00169f2d8db2f02d33dd7a438bd984ef750752415482d3ef663a3d7",
-      "file_size_bytes": 25049629,
+      "file_sha256": "5c56dedd82eaa4cea3b7eeb45cc8785bc3739d8590cfe835d642607d36507ef7",
+      "file_size_bytes": 25053591,
       "bulk_sheets_combined": true,
       "bulk_records_verified": 399,
       "output_sheet_names": [

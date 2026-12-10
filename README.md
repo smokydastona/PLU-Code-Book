@@ -46,7 +46,7 @@ directory artwork and the owner's markings in
 `sources/binders/Sprinkler_Room_Map_Reference.pdf`: side A is left of the divider,
 side B is right, room A is at the front-left wall, and room B is outside the
 upper-right angled wall. This replaces the former `Store_Directory_Map.pdf`
-deliverable; the binder's Store Directory and emergency intercom panel are unchanged.
+deliverable; the binder's Store Directory and emergency intercom panel are unchanged by it.
 
 ## Management app
 
@@ -119,6 +119,8 @@ Misc Codes keeps its editable entries and adds a clean No Purchase Entry panel b
 On the Helpful Conversion page, the build enlarges the Weight Conversions table by 8% without changing its values or the other tables. The original upload is preserved.
 
 The Store Directory map includes a compact Emergency Intercom Pages panel for Code Adam, Cashier 20, and Code Zero above the original map markings.
+
+The Store Directory map also marks the 10 fire extinguishers and 5 fire alarm pull stations from the building's evacuation plan, with a legend and a north compass. North is toward the front end (bottom of the map). Positions are constants in `tools/build_till_binders.py` (`DIRECTORY_FIRE_EXTINGUISHERS`, `DIRECTORY_PULL_STATIONS`).
 
 The Weighed more $100 section prints the weighed-items guide followed by `sources/binders/Rain_Check_Instructions_Updated.png` as its second page. `tools/prepare_raincheck_image.py` deterministically prepares this corrected 1024 x 1536 PNG from the preserved owner upload after verifying its checksum. It records the corrections to the date format, catalogue-matched example product and PLU, missing store fields, and corner text: the unsupported accuracy claim is removed and the remaining instruction reads “Follow these steps to complete the raincheck/voucher correctly.” The original upload and `sources/binders/Rain_Check.pdf` remain unchanged and checksummed as comparison evidence. The poster is centered horizontally and vertically on its US Letter page without distorting its aspect ratio; any changed input requires review before rebuilding.
 

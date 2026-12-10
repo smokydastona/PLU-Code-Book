@@ -40,7 +40,8 @@ from binder_theme import PALE_GREEN, display_product_name
 from build_weighed_sheet import (RAIN_CHECK_SOURCE, RAIN_CHECK_UPLOAD,
                                  SOURCE as WEIGHED_SOURCE)
 from build_till_binders import enlarge_weight_table
-from build_till_binders import DIRECTORY_INTERCOM_BOX, add_directory_intercom_panel
+from build_till_binders import (DIRECTORY_COMPASS_CENTER, DIRECTORY_FIRE_EXTINGUISHERS, DIRECTORY_INTERCOM_BOX,
+                                DIRECTORY_PULL_STATIONS, add_directory_intercom_panel, add_directory_safety_markers)
 import misc_no_purchase
 
 
@@ -364,7 +365,7 @@ class TillBinderChecks(unittest.TestCase):
         finally:
             workbook.close()
         with Image.open(io.BytesIO(previous_map)) as before, Image.open(io.BytesIO(images[1])) as after:
-            difference = ImageChops.difference(before, after)
+            difference = ImageChops.difference(Image.open(io.BytesIO(add_directory_safety_markers(previous_map))), after)
             for col in range(3):
                 x = DIRECTORY_INTERCOM_BOX[0] + col * 540
                 self.assertIsNotNone(difference.crop((x, 70, x + 510, DIRECTORY_INTERCOM_BOX[3])).getbbox())
@@ -372,6 +373,17 @@ class TillBinderChecks(unittest.TestCase):
             self.assertIsNone(difference.getbbox())
         with self.assertRaisesRegex(ValueError, "cover existing map content"):
             add_directory_intercom_panel(images[1])
+
+    def test_directory_safety_markers_add_icons_and_compass(self):
+        previous_map = themed_directory_image(self.directory_originals[1], 1)
+        marked = add_directory_safety_markers(previous_map)
+        with Image.open(io.BytesIO(previous_map)) as before, Image.open(io.BytesIO(marked)) as after:
+            self.assertEqual(len(DIRECTORY_FIRE_EXTINGUISHERS), 10)
+            self.assertEqual(len(DIRECTORY_PULL_STATIONS), 5)
+            for x, y in DIRECTORY_FIRE_EXTINGUISHERS + DIRECTORY_PULL_STATIONS + (DIRECTORY_COMPASS_CENTER,):
+                box = (x - 12, y - 12, x + 12, y + 12)
+                self.assertIsNotNone(ImageChops.difference(before.convert("RGB").crop(box),
+                                                           after.convert("RGB").crop(box)).getbbox())
 
     def test_directory_owner_parking_labels_use_green_front_and_red_back(self):
         content = (self.root / DIRECTORY_SOURCES[1]).read_bytes()
@@ -519,7 +531,8 @@ class TillBinderChecks(unittest.TestCase):
         self.directory_originals = [(self.root / path).read_bytes() for path in DIRECTORY_SOURCES]
         self.directory_content = [themed_directory_image(content, i)
                                   for i, content in enumerate(self.directory_originals)]
-        self.directory_content[1] = add_directory_intercom_panel(self.directory_content[1])
+        self.directory_content[1] = add_directory_intercom_panel(
+            add_directory_safety_markers(self.directory_content[1]))
         directory.add_image(ExcelImage(io.BytesIO(self.directory_originals[0])), "A1")
         directory.add_image(ExcelImage(io.BytesIO(self.directory_originals[1])), "A30")
         last = original.create_sheet("Hidden operations")
