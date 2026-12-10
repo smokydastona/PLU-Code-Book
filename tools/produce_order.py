@@ -117,6 +117,9 @@ PRODUCTS = (
     ("RUTABAGA", r"rutabaga"),
     ("SHER LI HON", r"sher li hon"),
     ("SING QUA", r"sing qua"),
+    ("CHINESE OKRA", r"chinese okra"),
+    ("LO BOK", r"lo bok"),
+    ("SATSUMA", r"satsuma"),
     ("SPINACH", r"spinach"),
     ("STARFRUIT", r"starfruit"),
     ("TANGELO", r"tangelos?"),
@@ -133,7 +136,7 @@ PRODUCTS = (
 )
 
 ASIAN_PRODUCTS = {"BOK CHOY", "GAI CHOY", "GAI LAN", "ON CHOY", "YU CHOY", "SHER LI HON",
-                  "SING QUA", "DAIKON", "BEAN SPROUTS", "WATER CHESTNUTS"}
+                  "SING QUA", "CHINESE OKRA", "LO BOK", "DAIKON", "BEAN SPROUTS", "WATER CHESTNUTS"}
 ASIAN_SECTION = "ASIAN PRODUCE"
 HERBS = {"BASIL", "CHIVES", "CILANTRO", "DILL", "MINT", "PARSLEY", "ROSEMARY", "LEMON GRASS"}
 MELONS = {"WATERMELON", "CANTALOUPE", "HONEYDEW"}

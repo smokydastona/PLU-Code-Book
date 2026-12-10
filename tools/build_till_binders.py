@@ -47,12 +47,13 @@ from build_bakery_sheet import (BAKERY_SOURCE, TITLE as BAKERY_TITLE,
                                 validate_sheet as validate_bakery_sheet)
 from sync_picklist import (booklet_order, csv_output, organic, organic_display_section,
                            reconcile)
-from working_list import read_working_list
+from working_list import classification_for, read_working_list
 from build_deli_sheet import DELI_SOURCE, read_source as read_deli_source, validate_sheet as validate_deli_sheet
 from build_bulk_sheet import (TITLE as BULK_TITLE, bulk_sheet, read_bulk,
                               remove_discontinued_bulk_entries, validate_bulk)
 import build_weighed_sheet as weighed_guide
 import build_oldtimers_produce as oldtimers
+import cheat_sheet
 import misc_no_purchase
 from binder_theme import DARK_GREEN, PALE_GREEN, display_product_name, row_fill
 from impose_binder_booklet import (MAP_NAME as BOOKLET_MAP, OUTPUT_NAME as BOOKLET_PDF,
@@ -1577,8 +1578,7 @@ def produce_catalog(items, assignments):
             exclusions.append(dict(item, reason="HIDDEN_OR_DELETED"))
             continue
         assignment = assignments.get(item["source_id"], {})
-        classification_assignment = assignments.get(
-            item.get("classification_source_id", item["source_id"])) or assignment
+        classification_assignment = classification_for(item, assignments, assignment)
         if classification_assignment.get("book") == "Non-produce":
             exclusions.append(dict(item, reason="NON_PRODUCE_IN_OTHER_BINDER_SECTIONS"))
             continue
@@ -2101,7 +2101,7 @@ def quick_sheet(rows, images, with_photos, title="PRODUCE"):
                  ("VISUAL REFERENCES" if with_photos else "TEXT ONLY"))
         sheet.cell(start, 1).font = Font(name="DejaVu Sans", size=13, bold=True, color=DARK_GREEN)
         sheet.merge_cells(start_row=start + 1, start_column=1, end_row=start + 1, end_column=14)
-        set_text(sheet.cell(start + 1, 1), "Red PLU = shared code: confirm the product before entry")
+        set_text(sheet.cell(start + 1, 1), f"Red PLU = shared code: confirm the product before entry   |   {cheat_sheet.STAR} = on the Produce Cheat Sheet (top sellers)")
         sheet.cell(start + 1, 1).font = Font(name="DejaVu Sans", size=8, bold=True, color="9C0006")
         for base in BLOCKS:
             sheet.merge_cells(start_row=start + 2, start_column=base + 1,
@@ -2114,6 +2114,7 @@ def quick_sheet(rows, images, with_photos, title="PRODUCE"):
         if page:
             sheet.row_breaks.append(Break(id=start - 1))
     coordinates, continuation_labels = [], []
+    cheat_plus = cheat_sheet.starred_plus()
     product_indices = defaultdict(int)
     for entry in layout:
         base = BLOCKS[entry["block"] % 3]
@@ -2151,6 +2152,8 @@ def quick_sheet(rows, images, with_photos, title="PRODUCE"):
             sheet.cell(number, column).fill = fill
         set_text(code, row["plu"])
         display_name = row.get("display_name", row["name"])
+        if row["plu"] in cheat_plus:
+            display_name = f"{display_name} {cheat_sheet.STAR}"
         set_text(description, display_name)
         for cell in (code, description, photo):
             cell.font = Font(name="DejaVu Sans", size=9.5, bold=cell is code)
@@ -3070,6 +3073,7 @@ def generate(root, binder, output, verify_print=False):
     if sha(oldtimers_source) != oldtimers.SOURCE_SHA256:
         raise ValueError("Original OldTimers list changed; review it before rebuilding")
     oldtimers_summary = oldtimers.generate(output / oldtimers.OUTPUT_NAME, displayed)
+    cheat_sheet.generate(output / cheat_sheet.OUTPUT_NAME, root)
     oldtimers_summary.update(source=oldtimers.SOURCE, source_sha256=sha(oldtimers_source),
                              sha256=sha((output / oldtimers.OUTPUT_NAME).read_bytes()))
     displayed_ids = {row["source_id"] for row in displayed}

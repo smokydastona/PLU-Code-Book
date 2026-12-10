@@ -1,0 +1,1014 @@
+{
+  "schema_version": 1,
+  "revisions": [
+    {
+      "plu": "93066",
+      "action": "DELETE",
+      "source_ids": [
+        "075182c8c32ca4d021b831bca06e4e4860ca7e9da5eae70d068d4abbd5d3e6a3"
+      ],
+      "condition": "Owner struck this entry through on page 1 of the Produce Department Codes (Dept #2) scan: Organic Apples Cameo"
+    },
+    {
+      "plu": "94127",
+      "action": "DELETE",
+      "source_ids": [
+        "465c989b5c6f73f7703168bf0eba3e5fc9f28a0c89ca19a6becfb8d35351433c"
+      ],
+      "condition": "Owner struck this entry through on page 1 of the Produce Department Codes (Dept #2) scan: Organic Apples Empire"
+    },
+    {
+      "plu": "94205",
+      "action": "DELETE",
+      "source_ids": [
+        "5c27290a63c49b0f2b5dc8106a60666bd3986e143deeab3df7da452daf7668bd"
+      ],
+      "condition": "Owner struck this entry through on page 1 of the Produce Department Codes (Dept #2) scan: Organic Apples Su Mac"
+    },
+    {
+      "plu": "94016",
+      "action": "DELETE",
+      "source_ids": [
+        "e007a9c2425c1f7dd5a24b58f45b8ddcbfe4316fee29abd33422a3eee8e8f14d"
+      ],
+      "condition": "Owner struck this entry through on page 1 of the Produce Department Codes (Dept #2) scan: Organic Apples Red Delicious"
+    },
+    {
+      "plu": "4059",
+      "action": "DELETE",
+      "source_ids": [
+        "0842e09683c06be8eebe95d2759041fb646144ae4fe11a0680d5839409d28366"
+      ],
+      "condition": "Owner struck this entry through on page 1 of the Produce Department Codes (Dept #2) scan: Red Prince Apples"
+    },
+    {
+      "plu": "4173",
+      "action": "DELETE",
+      "source_ids": [
+        "7b9d257682f858adc6e815b398ca88fe68f9d99890b53278cdf00b44b159210f"
+      ],
+      "condition": "Owner struck this entry through on page 1 of the Produce Department Codes (Dept #2) scan: Apples Royal Gala Small"
+    },
+    {
+      "plu": "3047",
+      "action": "DELETE",
+      "source_ids": [
+        "ae0c7acec24bae97f22fe1f1a4c9ab180d2ae1ed8cd65f7c6a00cca96d0f85f8"
+      ],
+      "condition": "Owner struck this entry through on page 2 of the Produce Department Codes (Dept #2) scan: Dates Medjool"
+    },
+    {
+      "plu": "4266",
+      "action": "DELETE",
+      "source_ids": [
+        "c8155f189a76e5ed1b4c98b2df64a73e43e2e3ab247f692db3d5ea6bfb03b9c1"
+      ],
+      "condition": "Owner struck this entry through on page 2 of the Produce Department Codes (Dept #2) scan: Figs Black"
+    },
+    {
+      "plu": "4243",
+      "action": "DELETE",
+      "source_ids": [
+        "db94919778277068715aa3231a5a8800cd127ed3739c2095ef4cb3ce9c9b25af"
+      ],
+      "condition": "Owner struck this entry through on page 2 of the Produce Department Codes (Dept #2) scan: Berries - GooseBerries"
+    },
+    {
+      "plu": "4293",
+      "action": "DELETE",
+      "source_ids": [
+        "c7d24b934551cc3c60440f0914c55fd93c2acae854ffb500a2e95977b4a7bfa3"
+      ],
+      "condition": "Owner struck this entry through on page 2 of the Produce Department Codes (Dept #2) scan: Grapefruit White Large"
+    },
+    {
+      "plu": "94048",
+      "action": "DELETE",
+      "source_ids": [
+        "bfdacc2fd0c41bdb49bc7ab7de89b6067d44b96f52cc79753d959cefb0549a2d"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Organic Limes"
+    },
+    {
+      "plu": "4467",
+      "action": "DELETE",
+      "source_ids": [
+        "961d29cc3f1351fdd19d4ad97bf4b2837d71e16dbf814e1319efb8d071188a1b"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Mangos Australia"
+    },
+    {
+      "plu": "4051",
+      "action": "DELETE",
+      "source_ids": [
+        "4fa922c599490bdb941f735d7dca487ee3d0cad1bb9fb81b5713f7a7fdea5b42"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Mango Red Small"
+    },
+    {
+      "plu": "4321",
+      "action": "DELETE",
+      "source_ids": [
+        "8add005484bbd606d274aa4840d9faec68300564c5bcbc8ed7df7a4b22519b3f"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Melon Mini"
+    },
+    {
+      "plu": "94317",
+      "action": "DELETE",
+      "source_ids": [
+        "2d25bc28835f6861052e3380adcd961d004edeeaaff384ccad5ec2d1ef711829",
+        "974ccce0d7ca031cd445b2d2dfce3300e201405af1b2c64c324b4bffe8903034"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Organic Canary Melon"
+    },
+    {
+      "plu": "545591",
+      "action": "DELETE",
+      "source_ids": [
+        "4da7781293fc736035f5abb61eb0a5621c398ad9e8a94a84dab0e3b690439c7f"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Melon Fancy Cut"
+    },
+    {
+      "plu": "3626",
+      "action": "DELETE",
+      "source_ids": [
+        "d4f35cfcb3cf19b5298bee18b428e71a79d07f954d331e9e821bc745055675f1"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Melon Hami"
+    },
+    {
+      "plu": "4477",
+      "action": "DELETE",
+      "source_ids": [
+        "f52a3983232a824a03ec2563d67b1ad6f3439a6ffd532795a10e508b658c3661"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Oranges Madarin Japanese"
+    },
+    {
+      "plu": "94035",
+      "action": "DELETE",
+      "source_ids": [
+        "a195ece293a560b69c2d25ff867f0dfaf3af30977dd936c34b91d3f0df52fd32"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Organic Nectarines Small"
+    },
+    {
+      "plu": "4052",
+      "action": "DELETE",
+      "source_ids": [
+        "cf4925a04b0f32e68bf637b1d337354efd13cb7592ea1ecf819d3c5636b86ac9"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Papaya Small"
+    },
+    {
+      "plu": "82191",
+      "action": "DELETE",
+      "source_ids": [
+        "c9467734d63a26e1e75935b52253f154330c1d257aa86eeef2fe950d986d216d"
+      ],
+      "condition": "Owner struck this entry through on page 3 of the Produce Department Codes (Dept #2) scan: Papaya Caribbean Cut"
+    },
+    {
+      "plu": "4406",
+      "action": "DELETE",
+      "source_ids": [
+        "988d12a1833fb1f94713e4f3154fc79835ee5b13ae1eedb1389c7d5d0e092936"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Pear Asian White"
+    },
+    {
+      "plu": "94116",
+      "action": "DELETE",
+      "source_ids": [
+        "3f8a6a225ea3a7cfac2d83ad52359802ca0e78270dd256a378ded476b32f745a"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Organic Pears Bartlett"
+    },
+    {
+      "plu": "94410",
+      "action": "DELETE",
+      "source_ids": [
+        "4a0338f822f1a2c495031bdc664a4199f8fa8a9bcf39dfac4eead8616889f3a2"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Organic Pears Bartlett Red"
+    },
+    {
+      "plu": "3024",
+      "action": "DELETE",
+      "source_ids": [
+        "000be03acaf39915f1b1b4c2edd9ee4157aa9c7e085d26e80d9bed01bab0db45"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Pear Rocha"
+    },
+    {
+      "plu": "4425",
+      "action": "DELETE",
+      "source_ids": [
+        "225ecb5b37338f8579afa8fd03b88f613497858fea0690a63b16064b19f912c1"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Shinko (Shingo) Asian Pear"
+    },
+    {
+      "plu": "3379",
+      "action": "DELETE",
+      "source_ids": [
+        "0cd4db2320d146a43aa7041c292c41deb91c6cbc95c49d58180b10c7241c21f6"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Pineapple Baby"
+    },
+    {
+      "plu": "81853",
+      "action": "DELETE",
+      "source_ids": [
+        "4546076c1d798f35693dec9a26e611b3fdf450d2ae017b423fb707c75f4d58ee"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Pineapple Half"
+    },
+    {
+      "plu": "4029",
+      "action": "DELETE",
+      "source_ids": [
+        "62ca9e05cc732418763190dfee78d64411e5e78658b7643851e626e49e39deb5"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Pineapple Small"
+    },
+    {
+      "plu": "8107",
+      "action": "DELETE",
+      "source_ids": [
+        "fdb36ca9daa014ae88b67de9d698ca5a4300ef0909b35271c58f95a095dfad31"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Pineapple Cored"
+    },
+    {
+      "plu": "73091",
+      "action": "DELETE",
+      "source_ids": [
+        "5f3dbb89b8b9b3febc4131cd1d1c6dd47e83f1211e1821916fffbd05bad1ab0c"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Pineapple Golden Costa Rica Cut"
+    },
+    {
+      "plu": "4475",
+      "action": "DELETE",
+      "source_ids": [
+        "e03bc3cb80886128a8b8ff19941f46405d5d65f11846f15dedd0d47467b1cc7c"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Plum Quart"
+    },
+    {
+      "plu": "4039",
+      "action": "DELETE",
+      "source_ids": [
+        "79196106155243368e82c16770531f5653012f29c7d0412a828fab189cdd54f3"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Plum Black Small"
+    },
+    {
+      "plu": "94039",
+      "action": "DELETE",
+      "source_ids": [
+        "89df91c3a66ec5b34160ada256314ee2f7c7644cedde10efc06a3472115bc798"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Organic Plums Black Small"
+    },
+    {
+      "plu": "94042",
+      "action": "DELETE",
+      "source_ids": [
+        "86b0af2eeb9939d7ed44fede5b8bb00f14b0515b2aaed5b51a298bf645007633"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Organic Plum Red"
+    },
+    {
+      "plu": "94041",
+      "action": "DELETE",
+      "source_ids": [
+        "33ed1ec300aa20f3a16b7eac36d532acd1d65cb5e7533b4ffb6d0681baa07e29"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Organic Plums Red Small"
+    },
+    {
+      "plu": "4865",
+      "action": "DELETE",
+      "source_ids": [
+        "1d5a7b4403a760ca5dbea865311a025d19599e3415e896fdd90f9a45ce1b2e2d"
+      ],
+      "condition": "Owner struck this entry through on page 4 of the Produce Department Codes (Dept #2) scan: Prunes"
+    },
+    {
+      "plu": "3041",
+      "action": "DELETE",
+      "source_ids": [
+        "0c85b1c752f57a1d80737ce76f5af4b9ff534ac59c3285dd3a23e400894cb033"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Ramboutan"
+    },
+    {
+      "plu": "4988",
+      "action": "DELETE",
+      "source_ids": [
+        "4b6ce63277852ef3d84053cf49edda11ca0fb52464305e92e7a834d4a1490714"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Raspberries Flat"
+    },
+    {
+      "plu": "4248",
+      "action": "DELETE",
+      "source_ids": [
+        "cc57a21af32db892af5e7d98cc3af71598d9e2a76db0f697e04fffb2b7eadf08"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Strawberries Quart"
+    },
+    {
+      "plu": "4452",
+      "action": "DELETE",
+      "source_ids": [
+        "659bfcee94a828f4029651998bac7a7bf8f4354d76f1da45f7c2093325739d14"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Tangerine Fairchild"
+    },
+    {
+      "plu": "4454",
+      "action": "DELETE",
+      "source_ids": [
+        "691adc0127ade54b099f1de6f35cd79860413884ac166bf2ff452a43c3a5c954"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Tangerine Murcott"
+    },
+    {
+      "plu": "4449",
+      "action": "DELETE",
+      "source_ids": [
+        "c43be2bf399803abea7eb3fce10ea749e15d3f1adc7aa4816ad8d57c2feb6f9a"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Tangerine Sunburst"
+    },
+    {
+      "plu": "3191",
+      "action": "DELETE",
+      "source_ids": [
+        "2b2ad77f7d5f3d6886c980ab15da0cd13e4102c365c2fb252f344b46763123c8"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Melon Watermelon Mini Cut"
+    },
+    {
+      "plu": "94340",
+      "action": "DELETE",
+      "source_ids": [
+        "102fd4a77e308170957515aed888e1d12b22d655816025e3e61768a116966550"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Organic Melon Watermelon"
+    },
+    {
+      "plu": "94031",
+      "action": "DELETE",
+      "source_ids": [
+        "605efd9a7801449c517074defe0fa5941ad9f07259761fff5cd545db6b37e8d0",
+        "74e8407c60de7058b3ee9607c6ac3c520bf96834f8584eebb09ccfac3ce81f19"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Organic Watermelon"
+    },
+    {
+      "plu": "94321",
+      "action": "DELETE",
+      "source_ids": [
+        "66ecdc5b2662d1525653415a48f4672e19fed1acb5425725d52eb4ce5debfdcf",
+        "5a296dbb2669439955e5ce63a05b475a64ae4526608dbd7573d6a7b64211ecde"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Organic Watermelon"
+    },
+    {
+      "plu": "94342",
+      "action": "DELETE",
+      "source_ids": [
+        "0dd7caf0291627a98f4ecf509a590deeb9597e6405f92d75e2dc9815864e20d8",
+        "b90e0281f264eee9107f618c72a3ec9d26e749e15b213a88a7bf48dac79041f7"
+      ],
+      "condition": "Owner struck this entry through on page 5 of the Produce Department Codes (Dept #2) scan: Organic Watermelon"
+    },
+    {
+      "plu": "4516",
+      "action": "DELETE",
+      "source_ids": [
+        "76430b5e134ca84c9e3a40dac3c6432267a680ba9708d2d2fab9b0d4b8fe5ced"
+      ],
+      "condition": "Owner struck this entry through on page 6 of the Produce Department Codes (Dept #2) scan: Artichokes Small"
+    },
+    {
+      "plu": "4884",
+      "action": "DELETE",
+      "source_ids": [
+        "291483fb168352826773f6b2036499640d063eadd7b96531ab5fb614bc3a1917",
+        "7b61d058742a60f69247ae018cb8fe2968b44c68db67092d6bd920016325ef10"
+      ],
+      "condition": "Owner struck this entry through on page 6 of the Produce Department Codes (Dept #2) scan: Arugula"
+    },
+    {
+      "plu": "4885",
+      "action": "DELETE",
+      "source_ids": [
+        "80c0f783da9769f5aa2b6d8536a57f3a340c94473f648dcdf68380551eb64a63",
+        "1b05da4898bf2fc28c61878049f29044ae4dc1ac98b07a5f7e0432e8c9d69d59"
+      ],
+      "condition": "Owner struck this entry through on page 6 of the Produce Department Codes (Dept #2) scan: Basil"
+    },
+    {
+      "plu": "94885",
+      "action": "DELETE",
+      "source_ids": [
+        "ab82b6e75ccff75eeaf4243c730d50ea52f22899ef8c6e7119d552aea522c6cc"
+      ],
+      "condition": "Owner struck this entry through on page 6 of the Produce Department Codes (Dept #2) scan: Organic Basil"
+    },
+    {
+      "plu": "4560",
+      "action": "DELETE",
+      "source_ids": [
+        "65c10a3593104a52c096661c09c9ee600b7d9237bcb549569816d6e4b4db3c27"
+      ],
+      "condition": "Owner struck this entry through on page 6 of the Produce Department Codes (Dept #2) scan: Carrotts Baby"
+    },
+    {
+      "plu": "4569",
+      "action": "DELETE",
+      "source_ids": [
+        "e5627b57157faf60349f5f8bae134dd14efe61a6fa83bf6fb1fcbe3f92017c9c"
+      ],
+      "condition": "Owner struck this entry through on page 6 of the Produce Department Codes (Dept #2) scan: Cauliflower Orange Atl"
+    },
+    {
+      "plu": "94096",
+      "action": "DELETE",
+      "source_ids": [
+        "db0c52b5d53a81fdfa20d01bbbdc3488089cd65a3c2d3f6704f5e010ef9b4bf4"
+      ],
+      "condition": "Owner struck this entry through on page 6 of the Produce Department Codes (Dept #2) scan: Organic Ginger Gold"
+    },
+    {
+      "plu": "94062",
+      "action": "DELETE",
+      "source_ids": [
+        "5b0c761b4e0db843476fce9cc87e4a8114b9af99d3e2eda6bf3c1e56b6b2be8f"
+      ],
+      "condition": "Owner struck this entry through on page 7 of the Produce Department Codes (Dept #2) scan: Organic Cucumber Field (Green)"
+    },
+    {
+      "plu": "94600",
+      "action": "DELETE",
+      "source_ids": [
+        "4d199075204dbd96651e55224ef42304ca14b67e2948746039e831b1df33d64f"
+      ],
+      "condition": "Owner struck this entry through on page 7 of the Produce Department Codes (Dept #2) scan: Organic Eggplant White"
+    },
+    {
+      "plu": "9463",
+      "action": "DELETE",
+      "source_ids": [
+        "cc03d9d6fd62da8d72264775997ceee819057d4d7b200b5ba00f7e7fd41041be"
+      ],
+      "condition": "Owner struck this entry through on page 7 of the Produce Department Codes (Dept #2) scan: Organic Kale Red"
+    },
+    {
+      "plu": "94662",
+      "action": "DELETE",
+      "source_ids": [
+        "e252d07adf46166921a5011a13a5c16b175a1999af12e05448ed2b34825e5b4b"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Organic Onion Shallots"
+    },
+    {
+      "plu": "4659",
+      "action": "DELETE",
+      "source_ids": [
+        "4b9c1fe08053325f8a8974fa48f58c6939aad8db7d18abfd4bb18a5815be4f53"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Onions Baby Vidalia"
+    },
+    {
+      "plu": "94666",
+      "action": "DELETE",
+      "source_ids": [
+        "4d3da4c6dae2ae11d8ad956975ab6a6f519f1c9aea04c22ce00694039d1b74ff"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Organic Onions White"
+    },
+    {
+      "plu": "3123",
+      "action": "DELETE",
+      "source_ids": [
+        "399ff9b02cdaa27afd3e2d6e4196dc51d919c876bc645c3b73b10c0849dac18b"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper Brown"
+    },
+    {
+      "plu": "4722",
+      "action": "DELETE",
+      "source_ids": [
+        "f05c718039601a87bc164ec2e22b87afaa82f9ac83cd43357e0b0b57980062ea"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper Cherry"
+    },
+    {
+      "plu": "94065",
+      "action": "DELETE",
+      "source_ids": [
+        "1de14709691dc1f6cd1e6668a418dd41e59238d768334f1dbdf3e00e18116915"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Organic Pepper Green"
+    },
+    {
+      "plu": "3125",
+      "action": "DELETE",
+      "source_ids": [
+        "6b7ec3c41c861996eddbaa2d061d0d4c1a4300b7eb7fd51db7c1fdf86abfa644"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper Habanero"
+    },
+    {
+      "plu": "4696",
+      "action": "DELETE",
+      "source_ids": [
+        "080432617febd62d1da3a526b9f631fe92a56e4341d6901e93023b752c161fe5"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper Hot Finger"
+    },
+    {
+      "plu": "4691",
+      "action": "DELETE",
+      "source_ids": [
+        "d12c88f490db50467a12a4310fdd974e34cc26e3d59882c1599f0a74d6519ce4"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper Hot Mix"
+    },
+    {
+      "plu": "4707",
+      "action": "DELETE",
+      "source_ids": [
+        "55e75becec5f7d8eb15d8e17e1958e767f336ff5e8542d30341944ae92762128"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper Long Red Finger"
+    },
+    {
+      "plu": "3124",
+      "action": "DELETE",
+      "source_ids": [
+        "0d080e5551a308fb358238c6405e3adb7d302f3a7c0803f20635bbb760b98da7"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper Purple Bell"
+    },
+    {
+      "plu": "3122",
+      "action": "DELETE",
+      "source_ids": [
+        "e354caff1f5719edd24a3fb21482b7729ce145b65e7b4f2cfc2e9d82855d772e"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper White"
+    },
+    {
+      "plu": "94323",
+      "action": "DELETE",
+      "source_ids": [
+        "dc424125e2d2c6efdf9160e87a4bd90a1fbc811dab39054474655dcd7c34b740"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Organic Pepper Chocolate"
+    },
+    {
+      "plu": "4772",
+      "action": "DELETE",
+      "source_ids": [
+        "4d92d6d115f9465ad9e0753623b4dd44ad14b9ed4094a59a8d685d99822eb6c9"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Pepper Yellow Chili"
+    },
+    {
+      "plu": "3128",
+      "action": "DELETE",
+      "source_ids": [
+        "9a2f20feefdd0c7ef86513fd41dc2b78844b48f370199e9cbb9ce254682fb94f"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Potato Purple"
+    },
+    {
+      "plu": "94073",
+      "action": "DELETE",
+      "source_ids": [
+        "1fe0e93c516794abe24bb30e836096f44922630662624bfdf573f52bce5196c5"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Organic Potatoes Red"
+    },
+    {
+      "plu": "94072",
+      "action": "DELETE",
+      "source_ids": [
+        "0e1e23bde128de3cf7e0ff6cd14b9a345ca6b7aeae4afeb0c5a00c718276cda7"
+      ],
+      "condition": "Owner struck this entry through on page 8 of the Produce Department Codes (Dept #2) scan: Organic Potato Baking"
+    },
+    {
+      "plu": "4903",
+      "action": "DELETE",
+      "source_ids": [
+        "83b24a417d5b69e10d7c22d7a9c9bcec36391a0cb6a7971d3ca45ec1c6663d1e"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Rosemary"
+    },
+    {
+      "plu": "8032",
+      "action": "DELETE",
+      "source_ids": [
+        "26e262d6e9db8f4cb3463a74b2457c801ea89a10a087cec9d17ff6fc70de3eb5"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Acorn Cut"
+    },
+    {
+      "plu": "4751",
+      "action": "DELETE",
+      "source_ids": [
+        "0cecc75fdeac095c94863bce45e75b3e10d80760c440392cf6e90f5e7b782060"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Acorn Golden"
+    },
+    {
+      "plu": "4752",
+      "action": "DELETE",
+      "source_ids": [
+        "b919a8e7dd8c5717ac78348404bc72dc1f1c1e653f84b68962b0e97578f427af"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Acorn White"
+    },
+    {
+      "plu": "8180",
+      "action": "DELETE",
+      "source_ids": [
+        "1b6a26a0ed077fd2b8ce214ca28497431264bfc35a00d111dc036efe705f4a6d"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Chayote"
+    },
+    {
+      "plu": "93418",
+      "action": "DELETE",
+      "source_ids": [
+        "71c7776090eaddfece694820ee86d5ddd51adbdd0416ff27327f8b545c28c18a"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Organic Squash Eightball"
+    },
+    {
+      "plu": "94785",
+      "action": "DELETE",
+      "source_ids": [
+        "d998adb88309a304c6425e75e22dfafa0bf4a7e6fcabf992a33db20987a2f5fc"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Organic Squash Festival"
+    },
+    {
+      "plu": "4768",
+      "action": "DELETE",
+      "source_ids": [
+        "8321876e94ab381278dc38a04f203b6d652fcacde6d39ad95690e8f964002d0f"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Hubbard"
+    },
+    {
+      "plu": "94773",
+      "action": "DELETE",
+      "source_ids": [
+        "811c28b9451b55f047a421cc17fa461e129f46318377b242b000110d148d5fac"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Organic Squash Patty Pan"
+    },
+    {
+      "plu": "4779",
+      "action": "DELETE",
+      "source_ids": [
+        "f1c7c4f55c803faa721c9746a8116f406d60b5a13a167f80cd6f83c7d1e6a30b"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Sweet Mama"
+    },
+    {
+      "plu": "4780",
+      "action": "DELETE",
+      "source_ids": [
+        "fda5c5fd4835d3cf5488dea4bf0cbe4db584fa06c16acea0b82eb7ec295803e1"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Turban"
+    },
+    {
+      "plu": "4774",
+      "action": "DELETE",
+      "source_ids": [
+        "7f2af8eb2ea81182aac4b1741dba5173c8f279ef13a4983beb59365db681df8b"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Uchiki Mama"
+    },
+    {
+      "plu": "4784",
+      "action": "DELETE",
+      "source_ids": [
+        "8a363237864d897a89a3679007940d6a7a85cd0f03272ab6744d91fcefd2acc5"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Yelllow Crook"
+    },
+    {
+      "plu": "4782",
+      "action": "DELETE",
+      "source_ids": [
+        "4f02d20e956491323b242bf3a8889701c7c08bc145b4629ba5b43b803c9b8ebb"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Squash Yellow"
+    },
+    {
+      "plu": "94782",
+      "action": "DELETE",
+      "source_ids": [
+        "dfe7034eed3103d768bdfbf16ed5d1d308cf7cea3eae464e5f935f809eb16081"
+      ],
+      "condition": "Owner struck this entry through on page 9 of the Produce Department Codes (Dept #2) scan: Organic Squash Yellow"
+    },
+    {
+      "plu": "3061",
+      "action": "RENAME",
+      "name": "Old Time Sweet Tomatoes",
+      "source_ids": [
+        "3cde7cd577d96e4333ddca73f9202219a94a01c4d8b06a978627c967f06069d9"
+      ],
+      "condition": "Owner revision: Beef Steak Tomato struck through; handwritten Old Time, confirmed as Old Time Sweet Tomatoes"
+    },
+    {
+      "plu": "3146",
+      "action": "DELETE",
+      "source_ids": [
+        "e0eb4c0cbceace1b9d322ffcf2be1833878ee4c4dc1ae53385ecd5bce0be59cc"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Tomatoes Cherry Vine"
+    },
+    {
+      "plu": "94860",
+      "action": "DELETE",
+      "source_ids": [
+        "9bb1ee0ae96e9adfec31480d81e2af7d59488e0e0083c06090027ab5aa44c55a"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Organic Tomato Field"
+    },
+    {
+      "plu": "94064",
+      "action": "DELETE",
+      "source_ids": [
+        "1a7c953283b5e4a7d8ed16def7ad12fbcf341e89ef030121798cfbafc53fe42e"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Organic Tomato Red Large"
+    },
+    {
+      "plu": "94798",
+      "action": "DELETE",
+      "source_ids": [
+        "465728d816eb73f3d8dc4c9b757d4e68637ec0636d4540385bb1e8dc03c77295"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Organic Tomatoes"
+    },
+    {
+      "plu": "4536",
+      "action": "DELETE",
+      "source_ids": [
+        "1c35dfa275f55e88c63d04ab79f116a79791ba08f3b826e529fc7f8cc4c68b03"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Bean Sprouts"
+    },
+    {
+      "plu": "4834",
+      "action": "DELETE",
+      "source_ids": [
+        "9f85725ceef6d395377c2699abf1b1ce256046ff3a92e37d0d33f270f7f9659e"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Daikon Korean"
+    },
+    {
+      "plu": "4607",
+      "action": "DELETE",
+      "source_ids": [
+        "a2a20bf6222216a61652b677f09ba9b61960c9db29619b7e0bf97857aa8140fa"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Gai Choy"
+    },
+    {
+      "plu": "3162",
+      "action": "DELETE",
+      "source_ids": [
+        "bfbbba16ebc14094ed79a870014df5a4ee61e5348f7fc8edfd41884b57248662"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: On Choy"
+    },
+    {
+      "plu": "81905",
+      "action": "DELETE",
+      "source_ids": [
+        "1a3fb14378b98ba5b216b163634760d0c3044a9e25a689d47d69d9e806fdd1b8"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Sher Li Hon"
+    },
+    {
+      "plu": "4814",
+      "action": "DELETE",
+      "source_ids": [
+        "cd3e4ad4e258ae9a77e5bd4827b5efdb661bc368eb43bdd0eed4b735b36237d3"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Water Chestnuts"
+    },
+    {
+      "plu": "3164",
+      "action": "DELETE",
+      "source_ids": [
+        "2c834ff522076229b022d105bff647f346a3e7a728420a54fc7096cc1c3c88eb"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Yu Choy"
+    },
+    {
+      "plu": "4619",
+      "action": "DELETE",
+      "source_ids": [
+        "8b1cb9ead1d13bf545232cd0f043e6bdb96c0b859dc003d9ff9c38582eea9772"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Turnip Greens"
+    },
+    {
+      "plu": "94086",
+      "action": "DELETE",
+      "source_ids": [
+        "076c87edb4a14714495b1b9af031f206e36892fcffb1b84ba8ffd1ee6361db3a"
+      ],
+      "condition": "Owner struck this entry through on page 10 of the Produce Department Codes (Dept #2) scan: Organic Zucchini Yellow"
+    },
+    {
+      "plu": "3445",
+      "action": "RENAME",
+      "name": "Apples Pazzaz",
+      "source_ids": [
+        "334a8e285947b6889b15a3a6900633970a39ff8fe4ad71b0161f1ad1a32d68f0"
+      ],
+      "condition": "Owner revision: Handwritten spelling correction"
+    },
+    {
+      "plu": "4455",
+      "action": "RENAME",
+      "name": "Clementines",
+      "source_ids": [
+        "49e6d91eae3be9f554f8114381c575a268806bb56ced573b4c729495f3c158cc"
+      ],
+      "condition": "Owner revision: Handwritten change from Mandarins"
+    },
+    {
+      "plu": "3153",
+      "action": "RENAME",
+      "name": "Navel Oranges",
+      "source_ids": [
+        "5ea62937a5a9515626641549b9eb6404df017037643d4854a049a5fb51464de1"
+      ],
+      "condition": "Owner revision: Handwritten change from Oranges Large; confirmed Navel Orange"
+    },
+    {
+      "plu": "3029",
+      "action": "RENAME",
+      "name": "Satsuma",
+      "source_ids": [
+        "dfe81db4307796fb0eda96c34c6ca65c9105430ded3f1afddcc1b08654c696d2"
+      ],
+      "condition": "Owner revision: Handwritten change from Oranges Mandarin Chinese"
+    },
+    {
+      "plu": "3095",
+      "action": "RENAME",
+      "name": "Kale Flowering",
+      "source_ids": [
+        "e3d972876c8b67016476b4f0c8f72018891c98316d69fabebc8daa84675398af"
+      ],
+      "condition": "Owner revision: Handwritten change from Kale Red"
+    },
+    {
+      "plu": "3611",
+      "action": "RENAME",
+      "name": "Plum Pluots Black",
+      "source_ids": [
+        "9c7545532a90882556f8618570376d33f318b54343ac90271cbd23d27dcf6015"
+      ],
+      "condition": "Owner revision: Handwritten change from Plum Pluots"
+    },
+    {
+      "plu": "94063",
+      "action": "RENAME",
+      "name": "Organic Tomato Heirloom",
+      "source_ids": [
+        "1a3ab82d8abb97b66068fed4422a98c542ae14c003068520ec4ce2c79ebcfaea"
+      ],
+      "condition": "Owner revision: Handwritten change from Organic Tomato Red"
+    },
+    {
+      "plu": "3141",
+      "action": "RENAME",
+      "name": "Long Squash",
+      "source_ids": [
+        "2306e9562d720278c2df377a7e4fe267ca434dd9fda0b487e7414123f24473f3",
+        "96e6f7cc8a790505d341d3b934bcd767c2714569dfa328d79985a5ed0a7333e7"
+      ],
+      "condition": "Owner revision: Handwritten change from Opo Squash"
+    },
+    {
+      "plu": "4598",
+      "action": "RENAME",
+      "name": "Lo Bok",
+      "source_ids": [
+        "b6686bc3587d19e48a34e0f83efe152775952a30e45bf52b4471bc1b96c5412d",
+        "54ce776a715e2e1406601558642dec757d4d5bd9856ba6f13f3fbc086c80b95d"
+      ],
+      "condition": "Owner revision: Handwritten change from Daikon Radish"
+    },
+    {
+      "plu": "4656",
+      "action": "RENAME",
+      "name": "Chinese Okra",
+      "source_ids": [
+        "33658608898baf393388f750486e091ca921e3b4051dba5d9942b86ad1e34b25"
+      ],
+      "condition": "Owner revision: Handwritten change from Sing Qua"
+    },
+    {
+      "plu": "4968",
+      "action": "RENAME",
+      "name": "McIntosh Apple",
+      "source_ids": [
+        "6cc07ccfe033b6fb843bf5c151b7b4df48f93a4113797b430c791ce2826ba149"
+      ],
+      "condition": "Owner revision: Handwritten change from Squash Striped; reclassified as an apple",
+      "book": "Fruit",
+      "section": "Apples"
+    },
+    {
+      "plu": "94777",
+      "action": "RENAME",
+      "name": "Organic Squash Patty Pan",
+      "source_ids": [
+        "63e18643c80ae4b676c69be2bf803d9d132041c942189806eb668d2ba8be4d48"
+      ],
+      "condition": "Owner revision: Handwritten change from Organic Squash Sunburst to Patty Pan Organic"
+    },
+    {
+      "plu": "4745",
+      "action": "RENAME",
+      "name": "Rhubarb KG Bulk",
+      "source_ids": [
+        "5c4829d0bb67645c86eb6e26423fbc5bc890958e188c3269759fd20be593c9e7"
+      ],
+      "condition": "Owner revision: Handwritten instruction KG BULK"
+    },
+    {
+      "plu": "94024",
+      "action": "RENAME",
+      "name": "Organic Bartlett Pears",
+      "source_ids": [
+        "263fbf19ac6ed17b90317d37dcc9386e707322d093696c74925e49bab92bfdf9"
+      ],
+      "condition": "Owner revision: Handwritten change from Organic Limes Finger to Bartlett Pears; organic 94-prefixed PLU keeps the Organic prefix"
+    },
+    {
+      "plu": "3632",
+      "action": "ADD",
+      "name": "Sumo Oranges",
+      "book": "Fruit",
+      "section": "Citrus",
+      "source_ids": [],
+      "condition": "Owner-confirmed new PLU from the Produce Department Codes revision list"
+    },
+    {
+      "plu": "94899",
+      "action": "ADD",
+      "name": "Organic Parsley",
+      "book": "Vegetable",
+      "section": "Organic Vegetables",
+      "source_ids": [],
+      "condition": "Owner-confirmed new PLU from the Produce Department Codes revision list"
+    },
+    {
+      "plu": "3440",
+      "action": "ADD",
+      "name": "Pomegranate",
+      "book": "Fruit",
+      "section": "Specialty Fruit",
+      "source_ids": [
+        "873bbaa918e44aac824dd0d3a3dd29ce6e3fa00d243b7f2d8158dd1ee8113583"
+      ],
+      "condition": "Owner-confirmed new PLU from the Produce Department Codes revision list"
+    },
+    {
+      "plu": "4655",
+      "action": "ADD",
+      "name": "Okra",
+      "book": "Vegetable",
+      "section": "Specialty Vegetables",
+      "source_ids": [
+        "45feefb82b22a578ee0f9c38b43b51e77ff6c61771d28b1d54c17359de24da5a"
+      ],
+      "condition": "Owner-confirmed new PLU from the Produce Department Codes revision list"
+    }
+  ]
+}

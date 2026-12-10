@@ -199,6 +199,51 @@ class WorkingListChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "WorkingList.xml is stale"):
             read_working_list(self.root)
 
+    def write_revisions(self, revisions):
+        (self.root / "data/working_list_revisions.json").write_text(
+            json.dumps(dict(schema_version=1, revisions=revisions)))
+
+    def test_owner_revisions_delete_rename_and_add_without_changing_source(self):
+        source_before = self.source.read_bytes()
+        kiwi, pear = self.items[1]["source_id"], self.items[2]["source_id"]
+        self.write_revisions([
+            dict(plu="00042", action="DELETE", source_ids=[kiwi], condition="Struck through"),
+            dict(plu="00043", action="RENAME", name="Pear Bartlett", source_ids=[pear],
+                 book="Fruit", section="Pears", condition="Handwritten rename"),
+            dict(plu="00099", action="ADD", name="Sumo Oranges", source_ids=[],
+                 book="Fruit", section="Citrus", condition="New PLU"),
+        ])
+        _, _, summary = rebuild_working_list(self.root, self.audit)
+        working, _ = read_working_list(self.root)
+        by_plu = {row["plu"]: row for row in working}
+        self.assertNotIn(kiwi, {identity for row in working for identity in row["source_ids"]})
+        self.assertEqual(by_plu["00043"]["name"], "Pear Bartlett")
+        self.assertTrue(by_plu["00043"]["identity_changed"])
+        self.assertEqual(by_plu["00043"]["classification_override"],
+                         dict(book="Fruit", section="Pears"))
+        added = by_plu["00099"]
+        self.assertEqual((added["name"], added["included"]), ("Sumo Oranges", True))
+        self.assertEqual(summary["owner_deleted_source_records"], 1)
+        self.assertEqual(summary["review_required_records"], 0)
+        with (self.audit / "WORKING_LIST_RECONCILIATION.csv").open(
+                encoding="utf-8-sig", newline="") as file:
+            deleted = next(row for row in csv.DictReader(file) if row["source_id"] == kiwi)
+        self.assertEqual(deleted["disposition"], "EXCLUDED_OWNER_DELETED")
+        self.assertEqual(self.source.read_bytes(), source_before)
+
+    def test_owner_revision_is_flagged_when_pinned_source_changes(self):
+        pear = self.items[2]["source_id"]
+        self.write_revisions([dict(plu="00043", action="DELETE", source_ids=[pear],
+                                   condition="Struck through")])
+        self.write_source([
+            ("00042", "Apple Red Prince", True),
+            ("00042", "Kiwi Small", True),
+            ("00043", "Pears", True),
+        ])
+        rows, _, summary = rebuild_working_list(self.root, self.audit)
+        self.assertEqual(sum(row["plu"] == "00043" for row in rows), 1)
+        self.assertEqual(summary["owner_revisions"].get("DELETE", 0), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

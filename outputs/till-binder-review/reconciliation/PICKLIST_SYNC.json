@@ -4,44 +4,46 @@
   "source_sha256": "38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727",
   "source_unchanged": true,
   "total_xml_records": 972,
-  "total_working_records": 918,
-  "included_records": 594,
-  "excluded_records": 324,
+  "total_working_records": 816,
+  "included_records": 494,
+  "excluded_records": 322,
   "status": "BLOCKED",
-  "rows_with_release_blockers": 15,
-  "missing_image_requests": 0,
-  "inactive_assignments": 100,
+  "rows_with_release_blockers": 28,
+  "missing_image_requests": 18,
+  "inactive_assignments": 218,
   "organic_placements_needing_review": 0,
   "working_list_review_records": 0,
   "reconciliation_review_records": 0,
   "reconciliation_review_decisions": 0,
-  "identity_changed_entries": 50,
-  "reconciled_identity_changes": 50,
+  "identity_changed_entries": 58,
+  "reconciled_identity_changes": 58,
   "release_blocker_counts": {
-    "EXPLICIT_IMAGE_REJECTION": 15
+    "APPROVED_IMAGE_REQUIRED": 18,
+    "EXPLICIT_IMAGE_REJECTION": 10,
+    "PRODUCT_IMAGE_REVIEW_REQUIRED": 18
   },
   "owner_review_finding_counts": {
-    "BELOW_500_PX": 26,
-    "DUPLICATE_IMAGE_REUSE_REVIEW": 215,
-    "IMAGE_RIGHTS_NOT_VERIFIED": 26,
-    "MISSING_PROVENANCE_ATTRIBUTION": 26,
-    "MISSING_PROVENANCE_CHANGES": 26,
-    "MISSING_PROVENANCE_CREATOR": 26,
-    "MISSING_PROVENANCE_LICENSE_URL": 26,
-    "MISSING_PROVENANCE_ORIGINAL_IMAGE_URL": 26,
-    "MISSING_PROVENANCE_RIGHTS_EVIDENCE": 26,
-    "MISSING_PROVENANCE_SOURCE_PAGE_URL": 26,
-    "PHOTOGRAPHIC_ORIGIN_NOT_VERIFIED": 26,
-    "SUPPORTED_IMAGE_LICENCE_REQUIRED": 26
+    "BELOW_500_PX": 20,
+    "DUPLICATE_IMAGE_REUSE_REVIEW": 152,
+    "IMAGE_RIGHTS_NOT_VERIFIED": 20,
+    "MISSING_PROVENANCE_ATTRIBUTION": 20,
+    "MISSING_PROVENANCE_CHANGES": 20,
+    "MISSING_PROVENANCE_CREATOR": 20,
+    "MISSING_PROVENANCE_LICENSE_URL": 20,
+    "MISSING_PROVENANCE_ORIGINAL_IMAGE_URL": 20,
+    "MISSING_PROVENANCE_RIGHTS_EVIDENCE": 20,
+    "MISSING_PROVENANCE_SOURCE_PAGE_URL": 20,
+    "PHOTOGRAPHIC_ORIGIN_NOT_VERIFIED": 20,
+    "SUPPORTED_IMAGE_LICENCE_REQUIRED": 20
   },
   "counters": {
     "unresolved_source_record_reconciliation": 0,
     "unresolved_product_identity": 0,
-    "unresolved_image_selection": 15,
-    "image_quality_warnings": 26,
-    "rights_permission_findings": 52,
-    "provenance_documentation_gaps": 208,
-    "duplicate_image_reuse_reviews": 57,
+    "unresolved_image_selection": 28,
+    "image_quality_warnings": 20,
+    "rights_permission_findings": 40,
+    "provenance_documentation_gaps": 160,
+    "duplicate_image_reuse_reviews": 44,
     "classification_section_reviews": 0
   },
   "counter_definitions": {
@@ -56,13 +58,13 @@
   },
   "legacy_232_count_explanation": {
     "reported_value": 232,
-    "recomputed_pre_m1_rows": 228,
-    "included_catalogue_rows": 594,
+    "recomputed_pre_m1_rows": 179,
+    "included_catalogue_rows": 494,
     "meaning": "Distinct included catalogue rows with at least one pre-M1 image or release finding; it was not a count of unresolved source records.",
     "inputs": {
-      "duplicate_image_reuse_rows": 215,
-      "non_duplicate_finding_rows": 26,
-      "rows_in_both_groups": 13
+      "duplicate_image_reuse_rows": 152,
+      "non_duplicate_finding_rows": 38,
+      "rows_in_both_groups": 11
     },
     "derivation": "The old counter counted the union of rows with any blocker, including duplicate fingerprints and non-blocking quality/rights/provenance findings. Component sets above make the overlap explicit."
   },
@@ -143,14 +145,6 @@
           "product": "Vidalia Onions"
         },
         {
-          "source_id": "4b9c1fe08053325f8a8974fa48f58c6939aad8db7d18abfd4bb18a5815be4f53",
-          "source_ids": [
-            "4b9c1fe08053325f8a8974fa48f58c6939aad8db7d18abfd4bb18a5815be4f53"
-          ],
-          "plu": "4659",
-          "product": "Onions Baby Vidalia"
-        },
-        {
           "source_id": "9cee6e984fef2ae5041e55d016d03e8fd9e940dc546dbdc69d9d993dc879bbf1",
           "source_ids": [
             "9cee6e984fef2ae5041e55d016d03e8fd9e940dc546dbdc69d9d993dc879bbf1"
@@ -212,54 +206,6 @@
           ],
           "plu": "93227",
           "product": "Organic Oranges Torange"
-        },
-        {
-          "source_id": "c43be2bf399803abea7eb3fce10ea749e15d3f1adc7aa4816ad8d57c2feb6f9a",
-          "source_ids": [
-            "c43be2bf399803abea7eb3fce10ea749e15d3f1adc7aa4816ad8d57c2feb6f9a"
-          ],
-          "plu": "4449",
-          "product": "Tangerine Sunburst"
-        },
-        {
-          "source_id": "691adc0127ade54b099f1de6f35cd79860413884ac166bf2ff452a43c3a5c954",
-          "source_ids": [
-            "691adc0127ade54b099f1de6f35cd79860413884ac166bf2ff452a43c3a5c954"
-          ],
-          "plu": "4454",
-          "product": "Tangerine Murcott"
-        },
-        {
-          "source_id": "659bfcee94a828f4029651998bac7a7bf8f4354d76f1da45f7c2093325739d14",
-          "source_ids": [
-            "659bfcee94a828f4029651998bac7a7bf8f4354d76f1da45f7c2093325739d14"
-          ],
-          "plu": "4452",
-          "product": "Tangerine Fairchild"
-        },
-        {
-          "source_id": "dfe81db4307796fb0eda96c34c6ca65c9105430ded3f1afddcc1b08654c696d2",
-          "source_ids": [
-            "dfe81db4307796fb0eda96c34c6ca65c9105430ded3f1afddcc1b08654c696d2"
-          ],
-          "plu": "3029",
-          "product": "Oranges Mandarin Chinese"
-        },
-        {
-          "source_id": "f52a3983232a824a03ec2563d67b1ad6f3439a6ffd532795a10e508b658c3661",
-          "source_ids": [
-            "f52a3983232a824a03ec2563d67b1ad6f3439a6ffd532795a10e508b658c3661"
-          ],
-          "plu": "4477",
-          "product": "Oranges Madarin Japanese"
-        },
-        {
-          "source_id": "49e6d91eae3be9f554f8114381c575a268806bb56ced573b4c729495f3c158cc",
-          "source_ids": [
-            "49e6d91eae3be9f554f8114381c575a268806bb56ced573b4c729495f3c158cc"
-          ],
-          "plu": "4455",
-          "product": "Mandarins"
         },
         {
           "source_id": "b85f1d9517fde1a6f8334781cf8799616ebf7c822d34e20c03178b60227711e3",
@@ -324,14 +270,6 @@
           ],
           "plu": "4375",
           "product": "Melon Cantaloupe Tuscan"
-        },
-        {
-          "source_id": "8add005484bbd606d274aa4840d9faec68300564c5bcbc8ed7df7a4b22519b3f",
-          "source_ids": [
-            "8add005484bbd606d274aa4840d9faec68300564c5bcbc8ed7df7a4b22519b3f"
-          ],
-          "plu": "4321",
-          "product": "Melon Mini"
         }
       ],
       "rationale": []
@@ -349,28 +287,12 @@
           "product": "Kale Red"
         },
         {
-          "source_id": "cc03d9d6fd62da8d72264775997ceee819057d4d7b200b5ba00f7e7fd41041be",
-          "source_ids": [
-            "cc03d9d6fd62da8d72264775997ceee819057d4d7b200b5ba00f7e7fd41041be"
-          ],
-          "plu": "9463",
-          "product": "Organic Kale Red"
-        },
-        {
           "source_id": "837e16a298f62f1d32c22c82bb38c4438a03f41836396c746c11b5da2e438d6a",
           "source_ids": [
             "837e16a298f62f1d32c22c82bb38c4438a03f41836396c746c11b5da2e438d6a"
           ],
           "plu": "94623",
           "product": "Organic Kale Red"
-        },
-        {
-          "source_id": "e3d972876c8b67016476b4f0c8f72018891c98316d69fabebc8daa84675398af",
-          "source_ids": [
-            "e3d972876c8b67016476b4f0c8f72018891c98316d69fabebc8daa84675398af"
-          ],
-          "plu": "3095",
-          "product": "Kale Red"
         }
       ],
       "rationale": []
@@ -429,36 +351,12 @@
           "product": "Plum Tree Ripened"
         },
         {
-          "source_id": "e03bc3cb80886128a8b8ff19941f46405d5d65f11846f15dedd0d47467b1cc7c",
-          "source_ids": [
-            "e03bc3cb80886128a8b8ff19941f46405d5d65f11846f15dedd0d47467b1cc7c"
-          ],
-          "plu": "4475",
-          "product": "Plum Quart"
-        },
-        {
           "source_id": "90d03053d85ee30f8c5352e66c2180bce8b271bf5de1eccc8a34b1276760f514",
           "source_ids": [
             "90d03053d85ee30f8c5352e66c2180bce8b271bf5de1eccc8a34b1276760f514"
           ],
           "plu": "4042",
           "product": "Plum Red Large"
-        },
-        {
-          "source_id": "86b0af2eeb9939d7ed44fede5b8bb00f14b0515b2aaed5b51a298bf645007633",
-          "source_ids": [
-            "86b0af2eeb9939d7ed44fede5b8bb00f14b0515b2aaed5b51a298bf645007633"
-          ],
-          "plu": "94042",
-          "product": "Organic Plum Red"
-        },
-        {
-          "source_id": "33ed1ec300aa20f3a16b7eac36d532acd1d65cb5e7533b4ffb6d0681baa07e29",
-          "source_ids": [
-            "33ed1ec300aa20f3a16b7eac36d532acd1d65cb5e7533b4ffb6d0681baa07e29"
-          ],
-          "plu": "94041",
-          "product": "Organic Plums Red Small"
         }
       ],
       "rationale": []
@@ -482,37 +380,6 @@
           ],
           "plu": "4252",
           "product": "Raspberries 1 Pound"
-        },
-        {
-          "source_id": "4b6ce63277852ef3d84053cf49edda11ca0fb52464305e92e7a834d4a1490714",
-          "source_ids": [
-            "4b6ce63277852ef3d84053cf49edda11ca0fb52464305e92e7a834d4a1490714"
-          ],
-          "plu": "4988",
-          "product": "Raspberries Flat"
-        }
-      ],
-      "rationale": []
-    },
-    {
-      "fingerprint": "3a9745570c383e012faf669c3587b186b7d6d34df570cc8ee9972fbc03904f26",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "10c6af2b035d309790cd68b060a79ebda383e94bebbf3c495e0e8fa278f6efd5",
-          "source_ids": [
-            "10c6af2b035d309790cd68b060a79ebda383e94bebbf3c495e0e8fa278f6efd5"
-          ],
-          "plu": "42621",
-          "product": "Dates"
-        },
-        {
-          "source_id": "ae0c7acec24bae97f22fe1f1a4c9ab180d2ae1ed8cd65f7c6a00cca96d0f85f8",
-          "source_ids": [
-            "ae0c7acec24bae97f22fe1f1a4c9ab180d2ae1ed8cd65f7c6a00cca96d0f85f8"
-          ],
-          "plu": "3047",
-          "product": "Dates Medjool"
         }
       ],
       "rationale": []
@@ -627,14 +494,6 @@
           "product": "Apples Royal Gala Large"
         },
         {
-          "source_id": "7b9d257682f858adc6e815b398ca88fe68f9d99890b53278cdf00b44b159210f",
-          "source_ids": [
-            "7b9d257682f858adc6e815b398ca88fe68f9d99890b53278cdf00b44b159210f"
-          ],
-          "plu": "4173",
-          "product": "Apples Royal Gala Small"
-        },
-        {
           "source_id": "58b551487346c367111a6a28281aff259c60dba1cb370f57d682caf46a3fcfc9",
           "source_ids": [
             "58b551487346c367111a6a28281aff259c60dba1cb370f57d682caf46a3fcfc9"
@@ -711,14 +570,6 @@
           ],
           "plu": "4084",
           "product": "Artichokes Large"
-        },
-        {
-          "source_id": "76430b5e134ca84c9e3a40dac3c6432267a680ba9708d2d2fab9b0d4b8fe5ced",
-          "source_ids": [
-            "76430b5e134ca84c9e3a40dac3c6432267a680ba9708d2d2fab9b0d4b8fe5ced"
-          ],
-          "plu": "4516",
-          "product": "Artichokes Small"
         }
       ],
       "rationale": []
@@ -922,29 +773,6 @@
       "rationale": []
     },
     {
-      "fingerprint": "35d942fcc5ab9d90396f20e99f4b607805b32e5cc7c7d76996e79bf51a930aa9",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "e5627b57157faf60349f5f8bae134dd14efe61a6fa83bf6fb1fcbe3f92017c9c",
-          "source_ids": [
-            "e5627b57157faf60349f5f8bae134dd14efe61a6fa83bf6fb1fcbe3f92017c9c"
-          ],
-          "plu": "4569",
-          "product": "Cauliflower Orange Atl"
-        },
-        {
-          "source_id": "805484dbb0ad6c1355b905a87090ef315371efb6a5fe8ea01c8aefc21cf5914a",
-          "source_ids": [
-            "805484dbb0ad6c1355b905a87090ef315371efb6a5fe8ea01c8aefc21cf5914a"
-          ],
-          "plu": "3436",
-          "product": "Cauliflower Orange Ont"
-        }
-      ],
-      "rationale": []
-    },
-    {
       "fingerprint": "8bea41ca01f03f726d88cd5e655e720a18ed60281826de83c0d12ed2af856cff",
       "status": "OWNER_REVIEW_REQUIRED",
       "members": [
@@ -976,29 +804,6 @@
       "rationale": []
     },
     {
-      "fingerprint": "c17268593233b076bab0cddaa309bc205d9f86342714b5ba3fcf85bd364bd21d",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "c8155f189a76e5ed1b4c98b2df64a73e43e2e3ab247f692db3d5ea6bfb03b9c1",
-          "source_ids": [
-            "c8155f189a76e5ed1b4c98b2df64a73e43e2e3ab247f692db3d5ea6bfb03b9c1"
-          ],
-          "plu": "4266",
-          "product": "Figs Black"
-        },
-        {
-          "source_id": "393d5d0ea7cf74b720ced00a184cf0ad9e55367d1d99e97ca4523cb906654a61",
-          "source_ids": [
-            "393d5d0ea7cf74b720ced00a184cf0ad9e55367d1d99e97ca4523cb906654a61"
-          ],
-          "plu": "4267",
-          "product": "Figs Brown"
-        }
-      ],
-      "rationale": []
-    },
-    {
       "fingerprint": "02fb88ed638de0353f03a5fd126b69821eac882ce33d981fa0ca3aa3a0e821a0",
       "status": "OWNER_REVIEW_REQUIRED",
       "members": [
@@ -1025,14 +830,6 @@
           ],
           "plu": "4280",
           "product": "Grapefruit Small"
-        },
-        {
-          "source_id": "c7d24b934551cc3c60440f0914c55fd93c2acae854ffb500a2e95977b4a7bfa3",
-          "source_ids": [
-            "c7d24b934551cc3c60440f0914c55fd93c2acae854ffb500a2e95977b4a7bfa3"
-          ],
-          "plu": "4293",
-          "product": "Grapefruit White Large"
         },
         {
           "source_id": "907b8d37f4f54df7c6a1e658f961437697f7b0d0a74ef3c76d9dd830c1209823",
@@ -1075,14 +872,6 @@
           "product": "Mango Red"
         },
         {
-          "source_id": "4fa922c599490bdb941f735d7dca487ee3d0cad1bb9fb81b5713f7a7fdea5b42",
-          "source_ids": [
-            "4fa922c599490bdb941f735d7dca487ee3d0cad1bb9fb81b5713f7a7fdea5b42"
-          ],
-          "plu": "4051",
-          "product": "Mango Red Small"
-        },
-        {
           "source_id": "8584d677ea4e3b03dc7cff3f68309d0e420bcb2a4d9feba51af193a28914b8cf",
           "source_ids": [
             "8584d677ea4e3b03dc7cff3f68309d0e420bcb2a4d9feba51af193a28914b8cf"
@@ -1113,14 +902,6 @@
           ],
           "plu": "4315",
           "product": "Mango Case"
-        },
-        {
-          "source_id": "961d29cc3f1351fdd19d4ad97bf4b2837d71e16dbf814e1319efb8d071188a1b",
-          "source_ids": [
-            "961d29cc3f1351fdd19d4ad97bf4b2837d71e16dbf814e1319efb8d071188a1b"
-          ],
-          "plu": "4467",
-          "product": "Mangos Australia"
         },
         {
           "source_id": "cb6080efcd729147d597e6d15be09c9ee10fb5dddfbfe4ca382d298cec2b3bf4",
@@ -1168,22 +949,6 @@
           ],
           "plu": "3111",
           "product": "Papaya Red Flesh"
-        },
-        {
-          "source_id": "cf4925a04b0f32e68bf637b1d337354efd13cb7592ea1ecf819d3c5636b86ac9",
-          "source_ids": [
-            "cf4925a04b0f32e68bf637b1d337354efd13cb7592ea1ecf819d3c5636b86ac9"
-          ],
-          "plu": "4052",
-          "product": "Papaya Small"
-        },
-        {
-          "source_id": "c9467734d63a26e1e75935b52253f154330c1d257aa86eeef2fe950d986d216d",
-          "source_ids": [
-            "c9467734d63a26e1e75935b52253f154330c1d257aa86eeef2fe950d986d216d"
-          ],
-          "plu": "82191",
-          "product": "Papaya Caribbean Cut"
         }
       ],
       "rationale": []
@@ -1215,14 +980,6 @@
           ],
           "plu": "3118",
           "product": "Pear Red Crimson"
-        },
-        {
-          "source_id": "4a0338f822f1a2c495031bdc664a4199f8fa8a9bcf39dfac4eead8616889f3a2",
-          "source_ids": [
-            "4a0338f822f1a2c495031bdc664a4199f8fa8a9bcf39dfac4eead8616889f3a2"
-          ],
-          "plu": "94410",
-          "product": "Organic Pears Bartlett Red"
         }
       ],
       "rationale": []
@@ -1279,28 +1036,12 @@
           "product": "Organic Pineapple"
         },
         {
-          "source_id": "62ca9e05cc732418763190dfee78d64411e5e78658b7643851e626e49e39deb5",
-          "source_ids": [
-            "62ca9e05cc732418763190dfee78d64411e5e78658b7643851e626e49e39deb5"
-          ],
-          "plu": "4029",
-          "product": "Pineapple Small"
-        },
-        {
           "source_id": "252d3186b4c060e3fbd9d73f668875bc1e7b27c471a30580d3936ef2d9f3bd8f",
           "source_ids": [
             "252d3186b4c060e3fbd9d73f668875bc1e7b27c471a30580d3936ef2d9f3bd8f"
           ],
           "plu": "23406",
           "product": "Pineapple Golden Costa Rica"
-        },
-        {
-          "source_id": "0cd4db2320d146a43aa7041c292c41deb91c6cbc95c49d58180b10c7241c21f6",
-          "source_ids": [
-            "0cd4db2320d146a43aa7041c292c41deb91c6cbc95c49d58180b10c7241c21f6"
-          ],
-          "plu": "3379",
-          "product": "Pineapple Baby"
         },
         {
           "source_id": "cc1a63a29008ef3bac40a2cfa216a0dbece1c7baba81159bc5e7358413a7d3c4",
@@ -1326,75 +1067,12 @@
           "product": "Plum Black Large"
         },
         {
-          "source_id": "79196106155243368e82c16770531f5653012f29c7d0412a828fab189cdd54f3",
-          "source_ids": [
-            "79196106155243368e82c16770531f5653012f29c7d0412a828fab189cdd54f3"
-          ],
-          "plu": "4039",
-          "product": "Plum Black Small"
-        },
-        {
           "source_id": "67cb70ea6007543d1930e574c1d31450b95212b5cd87358d702c81935efe0265",
           "source_ids": [
             "3d25b6817fb490f0fc366b05386714acd24a6169ff9d8e82212750e89388095c"
           ],
           "plu": "94040",
           "product": "Organic Black Plums"
-        },
-        {
-          "source_id": "89df91c3a66ec5b34160ada256314ee2f7c7644cedde10efc06a3472115bc798",
-          "source_ids": [
-            "89df91c3a66ec5b34160ada256314ee2f7c7644cedde10efc06a3472115bc798"
-          ],
-          "plu": "94039",
-          "product": "Organic Plums Black Small"
-        }
-      ],
-      "rationale": []
-    },
-    {
-      "fingerprint": "73f954b40aa59d861dd3a20470dc5f8dcb6bdb1a2fea00149995dec6582e5af3",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "df07cba84598645e44427aadde161e4b3b1a8252ff9dcc227aeced9bbfe58b28",
-          "source_ids": [
-            "c007883c370d9091a564d02403396505b38052114bb7c5944cf7a61da7748587",
-            "f8e5cc78008a26c3709dc6d1f32f2a6a799104652f8131c0974bcf85e20625b6"
-          ],
-          "plu": "4436",
-          "product": "Italian Prune Plum"
-        },
-        {
-          "source_id": "1d5a7b4403a760ca5dbea865311a025d19599e3415e896fdd90f9a45ce1b2e2d",
-          "source_ids": [
-            "1d5a7b4403a760ca5dbea865311a025d19599e3415e896fdd90f9a45ce1b2e2d"
-          ],
-          "plu": "4865",
-          "product": "Prunes"
-        }
-      ],
-      "rationale": []
-    },
-    {
-      "fingerprint": "16ede7e745baa6c783ff1750786e99296968800660fe041c63a12f0e38a3c31d",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "a7c3f2d8cf9ade060cc24a04ff221d1351ff9ccb0964e38afb0f1f9ff2c4c4bd",
-          "source_ids": [
-            "a7c3f2d8cf9ade060cc24a04ff221d1351ff9ccb0964e38afb0f1f9ff2c4c4bd"
-          ],
-          "plu": "3126",
-          "product": "Plum Pluot"
-        },
-        {
-          "source_id": "9c7545532a90882556f8618570376d33f318b54343ac90271cbd23d27dcf6015",
-          "source_ids": [
-            "9c7545532a90882556f8618570376d33f318b54343ac90271cbd23d27dcf6015"
-          ],
-          "plu": "3611",
-          "product": "Plum Pluots"
         }
       ],
       "rationale": []
@@ -1418,53 +1096,6 @@
           ],
           "plu": "94750",
           "product": "Organic Squash Acorn"
-        },
-        {
-          "source_id": "b919a8e7dd8c5717ac78348404bc72dc1f1c1e653f84b68962b0e97578f427af",
-          "source_ids": [
-            "b919a8e7dd8c5717ac78348404bc72dc1f1c1e653f84b68962b0e97578f427af"
-          ],
-          "plu": "4752",
-          "product": "Squash Acorn White"
-        },
-        {
-          "source_id": "0cecc75fdeac095c94863bce45e75b3e10d80760c440392cf6e90f5e7b782060",
-          "source_ids": [
-            "0cecc75fdeac095c94863bce45e75b3e10d80760c440392cf6e90f5e7b782060"
-          ],
-          "plu": "4751",
-          "product": "Squash Acorn Golden"
-        },
-        {
-          "source_id": "26e262d6e9db8f4cb3463a74b2457c801ea89a10a087cec9d17ff6fc70de3eb5",
-          "source_ids": [
-            "26e262d6e9db8f4cb3463a74b2457c801ea89a10a087cec9d17ff6fc70de3eb5"
-          ],
-          "plu": "8032",
-          "product": "Squash Acorn Cut"
-        }
-      ],
-      "rationale": []
-    },
-    {
-      "fingerprint": "0660bad2066d2459e450ffcdcb741b8ffd7981f1bfac2cab7dde0a3df46d4fbb",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "1b6a26a0ed077fd2b8ce214ca28497431264bfc35a00d111dc036efe705f4a6d",
-          "source_ids": [
-            "1b6a26a0ed077fd2b8ce214ca28497431264bfc35a00d111dc036efe705f4a6d"
-          ],
-          "plu": "8180",
-          "product": "Squash Chayote"
-        },
-        {
-          "source_id": "5b904a982e24b16b69e63aee45f21e365e9ba48b44bb6cd06a2758b4b1bf596f",
-          "source_ids": [
-            "5b904a982e24b16b69e63aee45f21e365e9ba48b44bb6cd06a2758b4b1bf596f"
-          ],
-          "plu": "4761",
-          "product": "Squash Chayote"
         }
       ],
       "rationale": []
@@ -1596,46 +1227,6 @@
       "rationale": []
     },
     {
-      "fingerprint": "e265e889752acceb291459b1f934446f2664b1ee4df6d19f6866696b057a0184",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "a65f0255d07506602931ccab85fd92c8b507536fe0d3db4bdb820f70c3091488",
-          "source_ids": [
-            "2d25bc28835f6861052e3380adcd961d004edeeaaff384ccad5ec2d1ef711829",
-            "974ccce0d7ca031cd445b2d2dfce3300e201405af1b2c64c324b4bffe8903034"
-          ],
-          "plu": "94317",
-          "product": "Organic Canary Melon"
-        },
-        {
-          "source_id": "d786bea92664a600128a93ff1e5c56d5bfc1f3dc91761894e4b114b170023926",
-          "source_ids": [
-            "d786bea92664a600128a93ff1e5c56d5bfc1f3dc91761894e4b114b170023926"
-          ],
-          "plu": "3307",
-          "product": "Melon Golden Kiss"
-        },
-        {
-          "source_id": "0792ba161ddb08f71ac7702505b3fd7080a35060a7422d6e12df84b8dd6906fd",
-          "source_ids": [
-            "0792ba161ddb08f71ac7702505b3fd7080a35060a7422d6e12df84b8dd6906fd"
-          ],
-          "plu": "4325",
-          "product": "Melon Lemon Drop"
-        },
-        {
-          "source_id": "907356577b748f3077da90d46e03f7a03dfc3efde2e4b0d36221c7d617326156",
-          "source_ids": [
-            "907356577b748f3077da90d46e03f7a03dfc3efde2e4b0d36221c7d617326156"
-          ],
-          "plu": "4317",
-          "product": "Melon Canary"
-        }
-      ],
-      "rationale": []
-    },
-    {
       "fingerprint": "ceac7d9cb7a217dcfc22ebac1b367b8faab8b0e5053a91635ff49f3a57cdf689",
       "status": "OWNER_REVIEW_REQUIRED",
       "members": [
@@ -1656,14 +1247,6 @@
           "product": "Organic Nectarines Large"
         },
         {
-          "source_id": "a195ece293a560b69c2d25ff867f0dfaf3af30977dd936c34b91d3f0df52fd32",
-          "source_ids": [
-            "a195ece293a560b69c2d25ff867f0dfaf3af30977dd936c34b91d3f0df52fd32"
-          ],
-          "plu": "94035",
-          "product": "Organic Nectarines Small"
-        },
-        {
           "source_id": "254b5cceb7faeb569325d48270ac9a40527b3f57cd2dab8cd938c2d25c167718",
           "source_ids": [
             "254b5cceb7faeb569325d48270ac9a40527b3f57cd2dab8cd938c2d25c167718"
@@ -1681,7 +1264,6 @@
         }
       ],
       "rationale": [
-        "",
         "",
         ""
       ]
@@ -1729,14 +1311,6 @@
           ],
           "plu": "93108",
           "product": "Organic Oranges Valencia"
-        },
-        {
-          "source_id": "5ea62937a5a9515626641549b9eb6404df017037643d4854a049a5fb51464de1",
-          "source_ids": [
-            "5ea62937a5a9515626641549b9eb6404df017037643d4854a049a5fb51464de1"
-          ],
-          "plu": "3153",
-          "product": "Oranges Large"
         },
         {
           "source_id": "93c35c7c1faf3f7e33c7409217df075cbc45b12330345ba63ba673f806385e18",
@@ -1789,52 +1363,6 @@
       "rationale": []
     },
     {
-      "fingerprint": "9d2cf5cf26f10af9ff589eafc366c89bfca38eb062db316ee24333006ebf5714",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "dc424125e2d2c6efdf9160e87a4bd90a1fbc811dab39054474655dcd7c34b740",
-          "source_ids": [
-            "dc424125e2d2c6efdf9160e87a4bd90a1fbc811dab39054474655dcd7c34b740"
-          ],
-          "plu": "94323",
-          "product": "Organic Pepper Chocolate"
-        },
-        {
-          "source_id": "399ff9b02cdaa27afd3e2d6e4196dc51d919c876bc645c3b73b10c0849dac18b",
-          "source_ids": [
-            "399ff9b02cdaa27afd3e2d6e4196dc51d919c876bc645c3b73b10c0849dac18b"
-          ],
-          "plu": "3123",
-          "product": "Pepper Brown"
-        }
-      ],
-      "rationale": []
-    },
-    {
-      "fingerprint": "1fbbce4ee9ff418b4ec6b1fc06d2286e374c9ee4b5313c1a208832b29d0c7986",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "439a9c230cd0c5cd5c213b80c6462dda595f87bcbbfe573334e43fe406f16529",
-          "source_ids": [
-            "439a9c230cd0c5cd5c213b80c6462dda595f87bcbbfe573334e43fe406f16529"
-          ],
-          "plu": "94723",
-          "product": "Organic Potato Red"
-        },
-        {
-          "source_id": "1fe0e93c516794abe24bb30e836096f44922630662624bfdf573f52bce5196c5",
-          "source_ids": [
-            "1fe0e93c516794abe24bb30e836096f44922630662624bfdf573f52bce5196c5"
-          ],
-          "plu": "94073",
-          "product": "Organic Potatoes Red"
-        }
-      ],
-      "rationale": []
-    },
-    {
       "fingerprint": "d44a1277766ce7911e2db8737e46e931de6beb52196625de5e4ea45ed1b0a149",
       "status": "OWNER_REVIEW_REQUIRED",
       "members": [
@@ -1855,51 +1383,12 @@
           "product": "Organic Kabocha Squash"
         },
         {
-          "source_id": "7f2af8eb2ea81182aac4b1741dba5173c8f279ef13a4983beb59365db681df8b",
-          "source_ids": [
-            "7f2af8eb2ea81182aac4b1741dba5173c8f279ef13a4983beb59365db681df8b"
-          ],
-          "plu": "4774",
-          "product": "Squash Uchiki Mama"
-        },
-        {
           "source_id": "ce207992b99a259d491a6018c3b98b7a3705644204de74c2c61a127dd9b4e9de",
           "source_ids": [
             "ce207992b99a259d491a6018c3b98b7a3705644204de74c2c61a127dd9b4e9de"
           ],
           "plu": "4769",
           "product": "Kabocha"
-        }
-      ],
-      "rationale": []
-    },
-    {
-      "fingerprint": "f8080b4e43cccb8c653b8041cf7bf5d88108efadc63dbcf9fe03813c2e68d3fd",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "dfe7034eed3103d768bdfbf16ed5d1d308cf7cea3eae464e5f935f809eb16081",
-          "source_ids": [
-            "dfe7034eed3103d768bdfbf16ed5d1d308cf7cea3eae464e5f935f809eb16081"
-          ],
-          "plu": "94782",
-          "product": "Organic Squash Yellow"
-        },
-        {
-          "source_id": "4f02d20e956491323b242bf3a8889701c7c08bc145b4629ba5b43b803c9b8ebb",
-          "source_ids": [
-            "4f02d20e956491323b242bf3a8889701c7c08bc145b4629ba5b43b803c9b8ebb"
-          ],
-          "plu": "4782",
-          "product": "Squash Yellow"
-        },
-        {
-          "source_id": "8a363237864d897a89a3679007940d6a7a85cd0f03272ab6744d91fcefd2acc5",
-          "source_ids": [
-            "8a363237864d897a89a3679007940d6a7a85cd0f03272ab6744d91fcefd2acc5"
-          ],
-          "plu": "4784",
-          "product": "Squash Yelllow Crook"
         }
       ],
       "rationale": []
@@ -1925,14 +1414,6 @@
           "product": "Strawberries Pint"
         },
         {
-          "source_id": "cc57a21af32db892af5e7d98cc3af71598d9e2a76db0f697e04fffb2b7eadf08",
-          "source_ids": [
-            "cc57a21af32db892af5e7d98cc3af71598d9e2a76db0f697e04fffb2b7eadf08"
-          ],
-          "plu": "4248",
-          "product": "Strawberries Quart"
-        },
-        {
           "source_id": "e0ef2eaa69281df7930f45d75c599ade9ba13f4a406850f49edfc9f0fa4d2c9f",
           "source_ids": [
             "e0ef2eaa69281df7930f45d75c599ade9ba13f4a406850f49edfc9f0fa4d2c9f"
@@ -1955,45 +1436,6 @@
           ],
           "plu": "3244",
           "product": "Strawberries 4 Pounds"
-        }
-      ],
-      "rationale": []
-    },
-    {
-      "fingerprint": "0833e77c9751b159d026e85e5e4e99843d04f818aa977c5ef85826b1f947cec4",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "9bb1ee0ae96e9adfec31480d81e2af7d59488e0e0083c06090027ab5aa44c55a",
-          "source_ids": [
-            "9bb1ee0ae96e9adfec31480d81e2af7d59488e0e0083c06090027ab5aa44c55a"
-          ],
-          "plu": "94860",
-          "product": "Organic Tomato Field"
-        },
-        {
-          "source_id": "1a3ab82d8abb97b66068fed4422a98c542ae14c003068520ec4ce2c79ebcfaea",
-          "source_ids": [
-            "1a3ab82d8abb97b66068fed4422a98c542ae14c003068520ec4ce2c79ebcfaea"
-          ],
-          "plu": "94063",
-          "product": "Organic Tomato Red"
-        },
-        {
-          "source_id": "1a7c953283b5e4a7d8ed16def7ad12fbcf341e89ef030121798cfbafc53fe42e",
-          "source_ids": [
-            "1a7c953283b5e4a7d8ed16def7ad12fbcf341e89ef030121798cfbafc53fe42e"
-          ],
-          "plu": "94064",
-          "product": "Organic Tomato Red Large"
-        },
-        {
-          "source_id": "465728d816eb73f3d8dc4c9b757d4e68637ec0636d4540385bb1e8dc03c77295",
-          "source_ids": [
-            "465728d816eb73f3d8dc4c9b757d4e68637ec0636d4540385bb1e8dc03c77295"
-          ],
-          "plu": "94798",
-          "product": "Organic Tomatoes"
         }
       ],
       "rationale": []
@@ -2032,29 +1474,6 @@
       ]
     },
     {
-      "fingerprint": "90a62bf096b23602e05c3e700444f03496464e471c7cfcb775dedc2853dd471f",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "4546076c1d798f35693dec9a26e611b3fdf450d2ae017b423fb707c75f4d58ee",
-          "source_ids": [
-            "4546076c1d798f35693dec9a26e611b3fdf450d2ae017b423fb707c75f4d58ee"
-          ],
-          "plu": "81853",
-          "product": "Pineapple Half"
-        },
-        {
-          "source_id": "5f3dbb89b8b9b3febc4131cd1d1c6dd47e83f1211e1821916fffbd05bad1ab0c",
-          "source_ids": [
-            "5f3dbb89b8b9b3febc4131cd1d1c6dd47e83f1211e1821916fffbd05bad1ab0c"
-          ],
-          "plu": "73091",
-          "product": "Pineapple Golden Costa Rica Cut"
-        }
-      ],
-      "rationale": []
-    },
-    {
       "fingerprint": "dc5f3cabb284d2fc0ad55db9c6c7bd21fe5e242278a7470f2931d69228a115d5",
       "status": "OWNER_REVIEW_REQUIRED",
       "members": [
@@ -2078,29 +1497,6 @@
       "rationale": []
     },
     {
-      "fingerprint": "97886b14645ccd75897ef040e463372b3f4e347706615f387aff63423b6728c1",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "55e75becec5f7d8eb15d8e17e1958e767f336ff5e8542d30341944ae92762128",
-          "source_ids": [
-            "55e75becec5f7d8eb15d8e17e1958e767f336ff5e8542d30341944ae92762128"
-          ],
-          "plu": "4707",
-          "product": "Pepper Long Red Finger"
-        },
-        {
-          "source_id": "080432617febd62d1da3a526b9f631fe92a56e4341d6901e93023b752c161fe5",
-          "source_ids": [
-            "080432617febd62d1da3a526b9f631fe92a56e4341d6901e93023b752c161fe5"
-          ],
-          "plu": "4696",
-          "product": "Pepper Hot Finger"
-        }
-      ],
-      "rationale": []
-    },
-    {
       "fingerprint": "b157cf496a4e1954476aaa79b9a5ce02a8407cc01fc4ced9bb002c0f88c288ed",
       "status": "OWNER_REVIEW_REQUIRED",
       "members": [
@@ -2119,6 +1515,37 @@
           ],
           "plu": "4424",
           "product": "Pears Honey Belle Sweet Green"
+        }
+      ],
+      "rationale": []
+    },
+    {
+      "fingerprint": "e265e889752acceb291459b1f934446f2664b1ee4df6d19f6866696b057a0184",
+      "status": "OWNER_REVIEW_REQUIRED",
+      "members": [
+        {
+          "source_id": "d786bea92664a600128a93ff1e5c56d5bfc1f3dc91761894e4b114b170023926",
+          "source_ids": [
+            "d786bea92664a600128a93ff1e5c56d5bfc1f3dc91761894e4b114b170023926"
+          ],
+          "plu": "3307",
+          "product": "Melon Golden Kiss"
+        },
+        {
+          "source_id": "0792ba161ddb08f71ac7702505b3fd7080a35060a7422d6e12df84b8dd6906fd",
+          "source_ids": [
+            "0792ba161ddb08f71ac7702505b3fd7080a35060a7422d6e12df84b8dd6906fd"
+          ],
+          "plu": "4325",
+          "product": "Melon Lemon Drop"
+        },
+        {
+          "source_id": "907356577b748f3077da90d46e03f7a03dfc3efde2e4b0d36221c7d617326156",
+          "source_ids": [
+            "907356577b748f3077da90d46e03f7a03dfc3efde2e4b0d36221c7d617326156"
+          ],
+          "plu": "4317",
+          "product": "Melon Canary"
         }
       ],
       "rationale": []
@@ -2186,29 +1613,6 @@
       "rationale": [
         ""
       ]
-    },
-    {
-      "fingerprint": "a5bd4de2127c34f0b298f228e4b77affd9a4d195673a88196acce13d8209ea79",
-      "status": "OWNER_REVIEW_REQUIRED",
-      "members": [
-        {
-          "source_id": "dcade2ec8b7fbb868578c2a1ae007db3aee57d573868ef18e2c4abc978c05de8",
-          "source_ids": [
-            "dcade2ec8b7fbb868578c2a1ae007db3aee57d573868ef18e2c4abc978c05de8"
-          ],
-          "plu": "3623",
-          "product": "Hami Melon"
-        },
-        {
-          "source_id": "d4f35cfcb3cf19b5298bee18b428e71a79d07f954d331e9e821bc745055675f1",
-          "source_ids": [
-            "d4f35cfcb3cf19b5298bee18b428e71a79d07f954d331e9e821bc745055675f1"
-          ],
-          "plu": "3626",
-          "product": "Melon Hami"
-        }
-      ],
-      "rationale": []
     }
   ],
   "intentional_image_reuses": [
@@ -2391,31 +1795,6 @@
       ]
     },
     {
-      "fingerprint": "6b8c8e2e67cedd7b8d650e5566c09b13b8f838f918c07cdf5642c48669a2ceb4",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "7cecc35681f07091c99d70c2964507e243d576f5178c1c16f1d5947f17fcda9e",
-          "source_ids": [
-            "7cecc35681f07091c99d70c2964507e243d576f5178c1c16f1d5947f17fcda9e"
-          ],
-          "plu": "4016",
-          "product": "Apples Red Delicious Lrg"
-        },
-        {
-          "source_id": "e007a9c2425c1f7dd5a24b58f45b8ddcbfe4316fee29abd33422a3eee8e8f14d",
-          "source_ids": [
-            "e007a9c2425c1f7dd5a24b58f45b8ddcbfe4316fee29abd33422a3eee8e8f14d"
-          ],
-          "plu": "94016",
-          "product": "Organic Apples Red Delicious"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
       "fingerprint": "2a82ddfe167f594eded0a96136407e44425418aeae09116a11e4fd69acb87256",
       "status": "INTENTIONAL_REUSE_RECORDED",
       "members": [
@@ -2437,70 +1816,6 @@
         }
       ],
       "rationale": [
-        ""
-      ]
-    },
-    {
-      "fingerprint": "30d018374ed023d9ae02b91f32ca88f52b0be0390c47d3ef609d837a1f1e237e",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "8764d9445ce973f9109c8cb02d54274ff2e6b98c13437608a51a8030bff787d5",
-          "source_ids": [
-            "0dd7caf0291627a98f4ecf509a590deeb9597e6405f92d75e2dc9815864e20d8",
-            "b90e0281f264eee9107f618c72a3ec9d26e749e15b213a88a7bf48dac79041f7"
-          ],
-          "plu": "94342",
-          "product": "Organic Watermelon"
-        },
-        {
-          "source_id": "f578175d2a42c92e42f55a9f0eff5620dba4cfd8d4d45aaa44636e415fa9149f",
-          "source_ids": [
-            "605efd9a7801449c517074defe0fa5941ad9f07259761fff5cd545db6b37e8d0",
-            "74e8407c60de7058b3ee9607c6ac3c520bf96834f8584eebb09ccfac3ce81f19"
-          ],
-          "plu": "94031",
-          "product": "Organic Watermelon"
-        },
-        {
-          "source_id": "0288a6e2ffb877ba3a8ec2e1b40b14f0c180c709f28e4b96d7a30cd36f419611",
-          "source_ids": [
-            "66ecdc5b2662d1525653415a48f4672e19fed1acb5425725d52eb4ce5debfdcf",
-            "5a296dbb2669439955e5ce63a05b475a64ae4526608dbd7573d6a7b64211ecde"
-          ],
-          "plu": "94321",
-          "product": "Organic Watermelon"
-        },
-        {
-          "source_id": "102fd4a77e308170957515aed888e1d12b22d655816025e3e61768a116966550",
-          "source_ids": [
-            "102fd4a77e308170957515aed888e1d12b22d655816025e3e61768a116966550"
-          ],
-          "plu": "94340",
-          "product": "Organic Melon Watermelon"
-        },
-        {
-          "source_id": "1f12372de0d4a07dd7d9cf55c18733bc7f42cc552a0891c0ab1395734264808a",
-          "source_ids": [
-            "1f12372de0d4a07dd7d9cf55c18733bc7f42cc552a0891c0ab1395734264808a"
-          ],
-          "plu": "94032",
-          "product": "Organic Melon Watermelon"
-        },
-        {
-          "source_id": "b9c2e0d534500dc87b5164decaadf17cd1e5f407d1cdbb1098600a0d2a49c393",
-          "source_ids": [
-            "b9c2e0d534500dc87b5164decaadf17cd1e5f407d1cdbb1098600a0d2a49c393"
-          ],
-          "plu": "4032",
-          "product": "Watermelon"
-        }
-      ],
-      "rationale": [
-        "",
-        "",
-        "",
-        "",
         ""
       ]
     },
@@ -2631,31 +1946,6 @@
       ]
     },
     {
-      "fingerprint": "81c1b5f8a0cadf5ba90faadb048cf245a8708e7cdc3942ed26989d03ce4f56da",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "b8f739f691e28f91ab3740174e474b20e581abc007942c642264b1b84626fe52",
-          "source_ids": [
-            "b8f739f691e28f91ab3740174e474b20e581abc007942c642264b1b84626fe52"
-          ],
-          "plu": "4612",
-          "product": "Ginger"
-        },
-        {
-          "source_id": "db0c52b5d53a81fdfa20d01bbbdc3488089cd65a3c2d3f6704f5e010ef9b4bf4",
-          "source_ids": [
-            "db0c52b5d53a81fdfa20d01bbbdc3488089cd65a3c2d3f6704f5e010ef9b4bf4"
-          ],
-          "plu": "94096",
-          "product": "Organic Ginger Gold"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
       "fingerprint": "cfb2f4229a4a94f87140402d529b2276b09a2ceb8f74fc1a4050679f7558b8c7",
       "status": "INTENTIONAL_REUSE_RECORDED",
       "members": [
@@ -2731,56 +2021,6 @@
       ]
     },
     {
-      "fingerprint": "dd08abfd538cb97aaf907831a5fcab53531ccd7e3bd55fa46d547144d6877905",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "c5153b8f43ed574e09eb25e6e855c13d540c29098032c5b047a9295f8a177b65",
-          "source_ids": [
-            "c5153b8f43ed574e09eb25e6e855c13d540c29098032c5b047a9295f8a177b65"
-          ],
-          "plu": "4048",
-          "product": "Limes"
-        },
-        {
-          "source_id": "bfdacc2fd0c41bdb49bc7ab7de89b6067d44b96f52cc79753d959cefb0549a2d",
-          "source_ids": [
-            "bfdacc2fd0c41bdb49bc7ab7de89b6067d44b96f52cc79753d959cefb0549a2d"
-          ],
-          "plu": "94048",
-          "product": "Organic Limes"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
-      "fingerprint": "0eef52c2997eb686929c738b1dbc09a82b381111874f372b4a530602bdefc2f3",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "49338c17b2cf1196d0a1077412fcb6ea33611805d4dc265907a06a6586c6a5c7",
-          "source_ids": [
-            "49338c17b2cf1196d0a1077412fcb6ea33611805d4dc265907a06a6586c6a5c7"
-          ],
-          "plu": "4662",
-          "product": "Onion Shallots"
-        },
-        {
-          "source_id": "e252d07adf46166921a5011a13a5c16b175a1999af12e05448ed2b34825e5b4b",
-          "source_ids": [
-            "e252d07adf46166921a5011a13a5c16b175a1999af12e05448ed2b34825e5b4b"
-          ],
-          "plu": "94662",
-          "product": "Organic Onion Shallots"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
       "fingerprint": "e70c806f7372e9e6334184e0b73bb72ed820790866c675e20648ba53dffbf74f",
       "status": "INTENTIONAL_REUSE_RECORDED",
       "members": [
@@ -2824,31 +2064,6 @@
           ],
           "plu": "94082",
           "product": "Organic Onion Red"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
-      "fingerprint": "5de7ec002eb0d9a38df5eed3904faa4ba897e767b71048aa849b71b1200e5929",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "2080f53d3ff35e02757d6be72af1a50b203d0fc401ce8003dba249b0a466e373",
-          "source_ids": [
-            "2080f53d3ff35e02757d6be72af1a50b203d0fc401ce8003dba249b0a466e373"
-          ],
-          "plu": "4663",
-          "product": "Onions White"
-        },
-        {
-          "source_id": "4d3da4c6dae2ae11d8ad956975ab6a6f519f1c9aea04c22ce00694039d1b74ff",
-          "source_ids": [
-            "4d3da4c6dae2ae11d8ad956975ab6a6f519f1c9aea04c22ce00694039d1b74ff"
-          ],
-          "plu": "94666",
-          "product": "Organic Onions White"
         }
       ],
       "rationale": [
@@ -2919,14 +2134,6 @@
           "product": "Pear Bartlett Green"
         },
         {
-          "source_id": "3f8a6a225ea3a7cfac2d83ad52359802ca0e78270dd256a378ded476b32f745a",
-          "source_ids": [
-            "3f8a6a225ea3a7cfac2d83ad52359802ca0e78270dd256a378ded476b32f745a"
-          ],
-          "plu": "94116",
-          "product": "Organic Pears Bartlett"
-        },
-        {
           "source_id": "9f1b0837bb6b5f14b909bbfada9f14f35a5715a95318c7fb504ebd808084effa",
           "source_ids": [
             "9f1b0837bb6b5f14b909bbfada9f14f35a5715a95318c7fb504ebd808084effa"
@@ -2936,7 +2143,6 @@
         }
       ],
       "rationale": [
-        "",
         ""
       ]
     },
@@ -3117,31 +2323,6 @@
       ]
     },
     {
-      "fingerprint": "b60779fa0623e97630e0f31bc6cc2914791d79a5e7558e3ebe82ffdaca69f2d6",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "9a2f20feefdd0c7ef86513fd41dc2b78844b48f370199e9cbb9ce254682fb94f",
-          "source_ids": [
-            "9a2f20feefdd0c7ef86513fd41dc2b78844b48f370199e9cbb9ce254682fb94f"
-          ],
-          "plu": "3128",
-          "product": "Potato Purple"
-        },
-        {
-          "source_id": "e7415528e4bb4eba156bc4e8dc17bf178a61ef946b9018887acc84a57a33b9bf",
-          "source_ids": [
-            "e7415528e4bb4eba156bc4e8dc17bf178a61ef946b9018887acc84a57a33b9bf"
-          ],
-          "plu": "93128",
-          "product": "Organic Potato Purple"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
       "fingerprint": "a06ad8142107ec48e348f099599e2406dfeb8d4baa52e8ad649a806c89e19a33",
       "status": "INTENTIONAL_REUSE_RECORDED",
       "members": [
@@ -3218,31 +2399,6 @@
       ]
     },
     {
-      "fingerprint": "3f022624d98b194a3109e304e5c4600a5d391e1a7f37f0a481e2bd72ae745a56",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "5c4829d0bb67645c86eb6e26423fbc5bc890958e188c3269759fd20be593c9e7",
-          "source_ids": [
-            "5c4829d0bb67645c86eb6e26423fbc5bc890958e188c3269759fd20be593c9e7"
-          ],
-          "plu": "4745",
-          "product": "Rhubarb KG"
-        },
-        {
-          "source_id": "749c27eb09ca02bb094a9775a4b04e1904852ec42ec03be7f8d543d801dff67e",
-          "source_ids": [
-            "749c27eb09ca02bb094a9775a4b04e1904852ec42ec03be7f8d543d801dff67e"
-          ],
-          "plu": "94745",
-          "product": "Organic Rhubarb"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
       "fingerprint": "cd6eaa645a0cd3cef391529d6c4e64c9b78499d6a260dd8c917fad13830f13dc",
       "status": "INTENTIONAL_REUSE_RECORDED",
       "members": [
@@ -3311,31 +2467,6 @@
           ],
           "plu": "93423",
           "product": "Organic Tomato Heirloom"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
-      "fingerprint": "8bce0dd9948c520f218827ed8f454fe4a0d8897027a9fa5284a01e454ad58a72",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "e0eb4c0cbceace1b9d322ffcf2be1833878ee4c4dc1ae53385ecd5bce0be59cc",
-          "source_ids": [
-            "e0eb4c0cbceace1b9d322ffcf2be1833878ee4c4dc1ae53385ecd5bce0be59cc"
-          ],
-          "plu": "3146",
-          "product": "Tomatoes Cherry Vine"
-        },
-        {
-          "source_id": "970c1952ad6648e2d7c263a1f2044967092d86018dbbb719c12134614c943cc9",
-          "source_ids": [
-            "970c1952ad6648e2d7c263a1f2044967092d86018dbbb719c12134614c943cc9"
-          ],
-          "plu": "94993",
-          "product": "Organic Tomato Cherry"
         }
       ],
       "rationale": [
@@ -3527,6 +2658,31 @@
       ]
     },
     {
+      "fingerprint": "30d018374ed023d9ae02b91f32ca88f52b0be0390c47d3ef609d837a1f1e237e",
+      "status": "INTENTIONAL_REUSE_RECORDED",
+      "members": [
+        {
+          "source_id": "1f12372de0d4a07dd7d9cf55c18733bc7f42cc552a0891c0ab1395734264808a",
+          "source_ids": [
+            "1f12372de0d4a07dd7d9cf55c18733bc7f42cc552a0891c0ab1395734264808a"
+          ],
+          "plu": "94032",
+          "product": "Organic Melon Watermelon"
+        },
+        {
+          "source_id": "b9c2e0d534500dc87b5164decaadf17cd1e5f407d1cdbb1098600a0d2a49c393",
+          "source_ids": [
+            "b9c2e0d534500dc87b5164decaadf17cd1e5f407d1cdbb1098600a0d2a49c393"
+          ],
+          "plu": "4032",
+          "product": "Watermelon"
+        }
+      ],
+      "rationale": [
+        ""
+      ]
+    },
+    {
       "fingerprint": "81077ff287eab2c6b8db31fc873358489ce7d79c7b7d3ced9a7daeabeb6bf56d",
       "status": "INTENTIONAL_REUSE_RECORDED",
       "members": [
@@ -3606,14 +2762,6 @@
       "status": "INTENTIONAL_REUSE_RECORDED",
       "members": [
         {
-          "source_id": "1de14709691dc1f6cd1e6668a418dd41e59238d768334f1dbdf3e00e18116915",
-          "source_ids": [
-            "1de14709691dc1f6cd1e6668a418dd41e59238d768334f1dbdf3e00e18116915"
-          ],
-          "plu": "94065",
-          "product": "Organic Pepper Green"
-        },
-        {
           "source_id": "7348c3f4ff527a0546cd1a4694447f4704d80ed2a8183d0cfdf17a1dfde0d855",
           "source_ids": [
             "7348c3f4ff527a0546cd1a4694447f4704d80ed2a8183d0cfdf17a1dfde0d855"
@@ -3628,57 +2776,6 @@
           ],
           "plu": "4065",
           "product": "Pepper Green Bell Large"
-        }
-      ],
-      "rationale": [
-        "",
-        ""
-      ]
-    },
-    {
-      "fingerprint": "4190acb39319856a633f611feb3e7ccc062a40ce3d0372e4d5d36ff662863fe9",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "497b9f9495ed4acf70ea5805efec7b3c019992a4a25044942ca334db7cd8a5fc",
-          "source_ids": [
-            "497b9f9495ed4acf70ea5805efec7b3c019992a4a25044942ca334db7cd8a5fc"
-          ],
-          "plu": "93124",
-          "product": "Organic Pepper Purple Bell"
-        },
-        {
-          "source_id": "0d080e5551a308fb358238c6405e3adb7d302f3a7c0803f20635bbb760b98da7",
-          "source_ids": [
-            "0d080e5551a308fb358238c6405e3adb7d302f3a7c0803f20635bbb760b98da7"
-          ],
-          "plu": "3124",
-          "product": "Pepper Purple Bell"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
-      "fingerprint": "c8d1bc3e2e145f51d5c6921f6bc0e4d1acb3fc16161ef81257a8174d8891eb41",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "0e1e23bde128de3cf7e0ff6cd14b9a345ca6b7aeae4afeb0c5a00c718276cda7",
-          "source_ids": [
-            "0e1e23bde128de3cf7e0ff6cd14b9a345ca6b7aeae4afeb0c5a00c718276cda7"
-          ],
-          "plu": "94072",
-          "product": "Organic Potato Baking"
-        },
-        {
-          "source_id": "64cd7dfbe20f187ad2a1b19a2a3c775cba529afe61998a354522036c4bef46a0",
-          "source_ids": [
-            "64cd7dfbe20f187ad2a1b19a2a3c775cba529afe61998a354522036c4bef46a0"
-          ],
-          "plu": "4725",
-          "product": "Potato Russet"
         }
       ],
       "rationale": [
@@ -3736,31 +2833,6 @@
       ]
     },
     {
-      "fingerprint": "e26eeba20dbcebbeb0baf2b273bdc3fa6182491aeec8ed9012774d5df24f9f15",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "63e18643c80ae4b676c69be2bf803d9d132041c942189806eb668d2ba8be4d48",
-          "source_ids": [
-            "63e18643c80ae4b676c69be2bf803d9d132041c942189806eb668d2ba8be4d48"
-          ],
-          "plu": "94777",
-          "product": "Organic Squash Sunburst"
-        },
-        {
-          "source_id": "1f42db9128c13d460cc84d83908192e5c74dd68905f60bf5c8fa9647ff523a74",
-          "source_ids": [
-            "1f42db9128c13d460cc84d83908192e5c74dd68905f60bf5c8fa9647ff523a74"
-          ],
-          "plu": "4777",
-          "product": "Squash Sunburst"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
       "fingerprint": "7724dd1b7e26972b9f2dcb17902fbc7213ffdd8f627563d24cb53e4c439bd934",
       "status": "INTENTIONAL_REUSE_RECORDED",
       "members": [
@@ -3806,31 +2878,6 @@
           ],
           "plu": "4067",
           "product": "Zucchini"
-        }
-      ],
-      "rationale": [
-        ""
-      ]
-    },
-    {
-      "fingerprint": "99f4033e6d89f925d9933720604dbda51a14b6496f02ca34f2f91f80cd3ef74d",
-      "status": "INTENTIONAL_REUSE_RECORDED",
-      "members": [
-        {
-          "source_id": "188349fae8e12c851d5bad12a6e7b36b06f5a759da485a1363a0017d8f7c617a",
-          "source_ids": [
-            "188349fae8e12c851d5bad12a6e7b36b06f5a759da485a1363a0017d8f7c617a"
-          ],
-          "plu": "4062",
-          "product": "Cucumber Green (Field)"
-        },
-        {
-          "source_id": "5b0c761b4e0db843476fce9cc87e4a8114b9af99d3e2eda6bf3c1e56b6b2be8f",
-          "source_ids": [
-            "5b0c761b4e0db843476fce9cc87e4a8114b9af99d3e2eda6bf3c1e56b6b2be8f"
-          ],
-          "plu": "94062",
-          "product": "Organic Cucumber Field (Green)"
         }
       ],
       "rationale": [

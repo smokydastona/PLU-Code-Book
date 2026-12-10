@@ -1,2 +1,4 @@
 ﻿blocker,records,required_owner_action,status
-EXPLICIT_IMAGE_REJECTION,15,Replace the rejected image or record a new exact-identity approval.,OPEN
+APPROVED_IMAGE_REQUIRED,19,Owner supplies or approves an exact-identity image for each listed PLU (MISSING_IMAGES.csv).,OPEN
+EXPLICIT_IMAGE_REJECTION,10,Replace the rejected image or record a new exact-identity approval.,OPEN
+PRODUCT_IMAGE_REVIEW_REQUIRED,19,Fresh product-specific image review after identity change (MISSING_IMAGES.csv).,OPEN

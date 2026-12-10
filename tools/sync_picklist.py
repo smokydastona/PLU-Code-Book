@@ -20,7 +20,7 @@ from release_policy import (
     known_permission_restriction,
     release_status,
 )
-from working_list import read_working_list, rebuild_working_list
+from working_list import classification_for, read_working_list, rebuild_working_list
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOKS = {"Fruit": "FRUIT_VISUAL_PLU_BOOKLET_PRODUCTION",
@@ -121,8 +121,7 @@ def reconcile(root, output):
         legacy_record = (None if source_record_changed else
                          legacy_approval(root, item, assignment, legacy_records))
         classification_assignment = (None if source_record_changed else
-                                     assignments.get(item["classification_source_id"]) or
-                                     source_assignment)
+                                     classification_for(item, assignments, source_assignment))
         errors, review_findings = [], []
         image_rejected = bool(
             assignment and explicit_image_rejection(assignment, legacy_record))
@@ -449,6 +448,7 @@ def booklet_order(rows, assignments):
                 conventional.setdefault(key, []).append(row)
                 sections.setdefault(row["section"], None)
         by_id = {row["source_id"]: key for key, group in conventional.items() for row in group}
+        current_ids = {row["source_id"] for row in rows}
         paired, unmatched = defaultdict(list), defaultdict(list)
         for row in selected:
             if not row["organic"]:
@@ -458,6 +458,12 @@ def booklet_order(rows, assignments):
             matches = descriptions.get(placement_key(row["name"]), [])
             key = matches[0] if len(matches) == 1 and matches[0][1] else None
             status = "MATCHED_DESCRIPTION"
+            stale_reference = False
+            if reference and reference not in current_ids:
+                # The reviewed counterpart left the WorkingList (for example an owner deletion).
+                reference, stale_reference = "", True
+            stale_note = ("Reviewed counterpart is no longer in the WorkingList; placed by description"
+                          if stale_reference else "")
             if reference:
                 if reference not in by_id:
                     raise ValueError(f"{row['source_id']}: organic placement counterpart must be "
@@ -468,7 +474,7 @@ def booklet_order(rows, assignments):
             if group:
                 row.update(display_section=group[0]["section"], placement_status=status,
                            counterpart_source_ids=";".join(other["source_id"] for other in group),
-                           placement_note="")
+                           placement_note=stale_note)
                 paired[key].append(row)
             else:
                 section = organic_display_section(row)
@@ -478,12 +484,14 @@ def booklet_order(rows, assignments):
                     group = conventional[nearest]
                     row.update(display_section=section, placement_status="OWNER_POLICY_NEAREST_COUNTERPART",
                                counterpart_source_ids=";".join(other["source_id"] for other in group),
-                               placement_note="Owner policy: placed where a matching conventional entry would be")
+                               placement_note=stale_note or
+                               "Owner policy: placed where a matching conventional entry would be")
                     paired[nearest].append(row)
                     continue
                 row.update(display_section=section, placement_status="OWNER_POLICY_SECTION_END",
                            counterpart_source_ids="",
-                           placement_note="Owner policy: no similar conventional entry; placed at the end of its section")
+                           placement_note=stale_note or
+                           "Owner policy: no similar conventional entry; placed at the end of its section")
                 unmatched[section].append(row)
         for section in sections:
             for key, group in conventional.items():

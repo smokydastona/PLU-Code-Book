@@ -5,7 +5,7 @@ Prepared Meals & Sides,Carbonera,26727,B7,A7
 Prepared Meals & Sides,Creamy Garlic Spin.,60079,B8,A8
 Prepared Meals & Sides,Mac. Ham & Cheese,46002,B9,A9
 Prepared Meals & Sides,Twiced Baked Potato,27201,B10,A10
-Salads & Slaw,Brussel Sprouts,42350,B14,A14
+Salads & Slaw,Cheese and Bacon Brussel Sprouts,42350,B14,A14
 Salads & Slaw,Chick Pea Mango,32579,B15,A15
 Salads & Slaw,Coleslaw,56082,B16,A16
 Salads & Slaw,Dill Pickle Salad,48830,B17,A17
@@ -13,41 +13,36 @@ Salads & Slaw,Greek Orzo,76855,B18,A18
 Salads & Slaw,Greek Salad,54707,B19,A19
 Salads & Slaw,Homestyle Potato,25407,B20,A20
 Salads & Slaw,Orange Beet,21285,B21,A21
-Salads & Slaw,Pesto Pasta,76839,B22,A22
-Salads & Slaw,Thai. Broccoli,46270,B23,A23
-Salads & Slaw,Vietnamese Noodle,53865,B24,A24
-Salads & Slaw,Waldorf Salad,42155,B25,A25
-Compliments Salads,Comp. Potato,47484,B29,A29
-Compliments Salads,Comp. Macaroni,47488,B30,A30
-Compliments Salads,Comp. Potato/Egg,47483,B31,A31
-Compliments Salads,Comp. Coleslaw,47487,B32,A32
-Samosas,Beef Samosa,87343,B36,A36
-Samosas,Chicken Samosa,87344,B37,A37
-Samosas,Veggie Samosa,87342,B38,A38
-Samosas,(4PK) Veggie Samosa,26283,B39,A39
-Appetizers & Snacks,(4PK) Beef Samosa,26106,E5,D5
-Appetizers & Snacks,(4PK) Chicken Samosa,26239,E6,D6
-Appetizers & Snacks,Spanakopeta,87161,E7,D7
-Appetizers & Snacks,Sausage Rolls,87158,E8,D8
-Appetizers & Snacks,Risotto Balls,87330,E9,D9
-Appetizers & Snacks,Cabbage Rolls,88436,E10,D10
-Appetizers & Snacks,Cauliflower Balls,36012,E11,D11
-"Lasagne, Swirls & Bistro",Meat Lasagne,49391,E15,D15
-"Lasagne, Swirls & Bistro",Cheese Swirls,85503,E16,D16
-"Lasagne, Swirls & Bistro",Spinach Swirls,75414,E17,D17
-"Lasagne, Swirls & Bistro",Margarita Bistro,41215,E18,D18
-"Lasagne, Swirls & Bistro",Spinach Bistro,49568,E19,D19
-Asian-Style Mains,Sweet and Sour Pork,46921,E23,D23
-Asian-Style Mains,Lemon Chicken,67279,E24,D24
-Asian-Style Mains,Ginger Beef,16966,E25,D25
-Asian-Style Mains,Lo Mein Noodles,67592,E26,D26
-Croissants,Ham & Cheese Croissant,49567,E30,D30
-Croissants,Bacon & Egg Croissant,41213,E31,D31
-Pies & Calzone,Chicken Pie,42373,E35,D35
-Pies & Calzone,Pub Pie,42371,E36,D36
-Pies & Calzone,Veggie Pie,42372,E37,D37
-Pies & Calzone,Calzone,87357,E38,D38
-Whole Roasted Chicken,Jamaican Style Whole Roasted Jerk Chicken,49466,E42,D42
-Whole Roasted Chicken,Whole Roasted Chicken,45982,E43,D43
-Whole Roasted Chicken,Thrifty Kitchens Roast Greek-Style Chicken with Lemon Herb,43418,E44,D44
-Whole Roasted Chicken,Whole Roasted Chicken Org.,80979,E45,D45
+Salads & Slaw,Thai. Broccoli,46270,B22,A22
+Salads & Slaw,Vietnamese Noodle,53865,B23,A23
+Salads & Slaw,Waldorf Salad,42155,B24,A24
+Compliments Salads,Comp. Potato,47484,B28,A28
+Compliments Salads,Comp. Macaroni,47488,B29,A29
+Compliments Salads,Comp. Potato/Egg,47483,B30,A30
+Compliments Salads,Comp. Coleslaw,47487,B31,A31
+Samosas,Beef Samosa,87343,B35,A35
+Samosas,Chicken Samosa,87344,B36,A36
+Samosas,Veggie Samosa,87342,B37,A37
+Appetizers & Snacks,Spanakopeta,87161,E5,D5
+Appetizers & Snacks,Sausage Rolls,87158,E6,D6
+Appetizers & Snacks,Risotto Balls,87330,E7,D7
+Appetizers & Snacks,Cabbage Rolls,88436,E8,D8
+Appetizers & Snacks,Cauliflower Balls,36012,E9,D9
+"Lasagne, Swirls & Bistro",Meat Lasagne,49391,E13,D13
+"Lasagne, Swirls & Bistro",Cheese Swirls,85503,E14,D14
+"Lasagne, Swirls & Bistro",Spinach Swirls,75414,E15,D15
+"Lasagne, Swirls & Bistro",Margarita Bistro,41215,E16,D16
+"Lasagne, Swirls & Bistro",Spinach Bistro,49568,E17,D17
+Asian-Style Mains,Sweet and Sour Pork,46921,E21,D21
+Asian-Style Mains,Lemon Chicken,67279,E22,D22
+Asian-Style Mains,Ginger Beef,16966,E23,D23
+Asian-Style Mains,Lo Mein Noodles,67592,E24,D24
+Croissants,Ham & Cheese Croissant,49567,E28,D28
+Croissants,Bacon & Egg Croissant,41213,E29,D29
+Pies & Calzone,Chicken Pie (5 inch),42373,E33,D33
+Pies & Calzone,Pub Pie (5 inch),42371,E34,D34
+Pies & Calzone,Veggie Pie (5 inch),42372,E35,D35
+Pies & Calzone,Calzone,87357,E36,D36
+Whole Roasted Chicken,Whole Roasted Chicken,45982,E40,D40
+Whole Roasted Chicken,Thrifty Kitchens Roast Greek-Style Chicken with Lemon Herb,43418,E41,D41
+Whole Roasted Chicken,Whole Roasted Chicken Org.,80979,E42,D42

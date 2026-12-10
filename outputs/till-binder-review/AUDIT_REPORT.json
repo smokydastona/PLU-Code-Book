@@ -6,7 +6,7 @@
   "package": {
     "zip_integrity": true,
     "original_parts": 104,
-    "built_parts": 692,
+    "built_parts": 564,
     "unchanged_parts": 78,
     "changed_parts": [
       "[Content_Types].xml",
@@ -37,7 +37,7 @@
       "xl/worksheets/sheet9.xml"
     ],
     "removed_parts": [],
-    "added_part_count": 588,
+    "added_part_count": 460,
     "original_media_parts": 37,
     "original_media_byte_identical": 37,
     "original_media_removed": [],
@@ -78,8 +78,8 @@
     ]
   },
   "print_layout": {
-    "pages": 31,
-    "expected_pages": 31,
+    "pages": 29,
+    "expected_pages": 29,
     "sections": {
       "Time To Stretch": 1,
       "Conversions": 1,
@@ -88,7 +88,7 @@
       "Soil": 1,
       "Bakery": 1,
       "Deli": 1,
-      "Produce": 13,
+      "Produce": 11,
       "Bulk": 6,
       "Delivery Charges": 2,
       "Store Directory": 2
@@ -97,9 +97,9 @@
   },
   "booklet_imposition": {
     "technical_checks": "PASS",
-    "source_pages": 31,
+    "source_pages": 29,
     "padded_pages": 32,
-    "blank_padding_pages": 1,
+    "blank_padding_pages": 3,
     "physical_sheets": 8,
     "imposed_pdf_pages": 16,
     "all_source_pages_preserved_once": true,
@@ -122,65 +122,67 @@
       23,
       24,
       25,
-      26,
-      27,
-      30,
-      31
+      28,
+      29
     ]
   },
   "images": {
-    "records": 548,
-    "embedded": 548,
-    "missing_or_uncertain": 0,
+    "records": 449,
+    "embedded": 420,
+    "missing_or_uncertain": 29,
     "status_counts": {
-      "LEGACY_PREAPPROVED_IMAGE": 477,
-      "APPROVED_WORKINGLIST_IMAGE": 45,
-      "SUPPLIED_IMAGE_REVIEW": 25,
+      "LEGACY_PREAPPROVED_IMAGE": 361,
+      "REJECTED": 10,
+      "MISSING": 19,
+      "APPROVED_WORKINGLIST_IMAGE": 39,
+      "SUPPLIED_IMAGE_REVIEW": 19,
       "SUPPLIED_AI_CROP_REVIEW": 1
     },
     "sources": {
-      "Code Booklet": 331,
-      "AI Generated": 131,
-      "": 44,
-      "Owner Supplied": 25,
+      "Code Booklet": 275,
+      "AI Generated": 80,
+      "": 38,
       "Produce Sheets": 2,
-      "Produce Guide": 14,
-      "https://www.fsproduce.com/wp-content/uploads/2015/05/BUCK-BRAND-SPECIALTY-CITRUS-INFOGRAPHIC-1.pdf": 1
+      "Owner Supplied": 19,
+      "https://www.fsproduce.com/wp-content/uploads/2015/05/BUCK-BRAND-SPECIALTY-CITRUS-INFOGRAPHIC-1.pdf": 1,
+      "Produce Guide": 5
     },
-    "organic_badge_embedded": 191,
-    "images_shared_by_multiple_plus": 68,
-    "embedded_below_200px": 164,
-    "smallest_edge": 114
+    "organic_badge_embedded": 147,
+    "images_shared_by_multiple_plus": 44,
+    "embedded_below_200px": 133,
+    "smallest_edge": 119
   },
   "oldtimers_produce": {
     "file": "OldTimers_Produce.pdf",
-    "records": 548,
-    "fruit_records": 272,
-    "vegetable_records": 276,
-    "asian_records": 15,
+    "records": 449,
+    "fruit_records": 227,
+    "vegetable_records": 222,
+    "asian_records": 8,
     "pages": 10,
     "image_free": true,
     "minimum_font_points": 12,
     "groups_kept_on_one_page": true,
     "source": "sources/binders/OldTimers_Produce_codes.pdf",
     "source_sha256": "6846210817a7f7bffe84bb5f30db75ef1276b203fda53c0256cb77cf037e0672",
-    "sha256": "5e1e86c7b66277e76789553de645833b6132834eb83fdc0054dd70ccdba4d4af"
+    "sha256": "20b090f68a31bcdd595e5cb87e567dfcd62638d17370680fbb438f80796cd0b5"
   },
   "open_blockers": {
-    "EXPLICIT_IMAGE_REJECTION": 15
+    "APPROVED_IMAGE_REQUIRED": 19,
+    "EXPLICIT_IMAGE_REJECTION": 10,
+    "PRODUCT_IMAGE_REVIEW_REQUIRED": 19
   },
   "owner_review_findings": {
-    "BELOW_500_PX": 26,
-    "DUPLICATE_IMAGE_REUSE_REVIEW": 215,
-    "IMAGE_RIGHTS_NOT_VERIFIED": 26,
-    "MISSING_PROVENANCE_ATTRIBUTION": 26,
-    "MISSING_PROVENANCE_CHANGES": 26,
-    "MISSING_PROVENANCE_CREATOR": 26,
-    "MISSING_PROVENANCE_LICENSE_URL": 26,
-    "MISSING_PROVENANCE_ORIGINAL_IMAGE_URL": 26,
-    "MISSING_PROVENANCE_RIGHTS_EVIDENCE": 26,
-    "MISSING_PROVENANCE_SOURCE_PAGE_URL": 26,
-    "PHOTOGRAPHIC_ORIGIN_NOT_VERIFIED": 26,
-    "SUPPORTED_IMAGE_LICENCE_REQUIRED": 26
+    "BELOW_500_PX": 20,
+    "DUPLICATE_IMAGE_REUSE_REVIEW": 152,
+    "IMAGE_RIGHTS_NOT_VERIFIED": 20,
+    "MISSING_PROVENANCE_ATTRIBUTION": 20,
+    "MISSING_PROVENANCE_CHANGES": 20,
+    "MISSING_PROVENANCE_CREATOR": 20,
+    "MISSING_PROVENANCE_LICENSE_URL": 20,
+    "MISSING_PROVENANCE_ORIGINAL_IMAGE_URL": 20,
+    "MISSING_PROVENANCE_RIGHTS_EVIDENCE": 20,
+    "MISSING_PROVENANCE_SOURCE_PAGE_URL": 20,
+    "PHOTOGRAPHIC_ORIGIN_NOT_VERIFIED": 20,
+    "SUPPORTED_IMAGE_LICENCE_REQUIRED": 20
   }
 }

@@ -4,7 +4,7 @@ import csv
 import hashlib
 import json
 import xml.etree.ElementTree as ET
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from picklist_catalog import (
@@ -128,6 +128,158 @@ def _validate_decision_registry(registry):
         claimed_source_ids.update(source_ids)
 
 
+REVISION_ACTIONS = {"DELETE", "RENAME", "ADD"}
+OWNER_ADDED_PREFIX = "owner-added:"
+REVISION_STATUS = "APPLIED_TO_EXACT_SOURCE_IDENTITIES"
+
+
+def classification_for(item, assignments, fallback=None):
+    """Return the owner override or the pinned assignment that classifies a working entry."""
+    override = item.get("classification_override")
+    if override:
+        return dict(override)
+    return assignments.get(item.get("classification_source_id", item["source_id"])) or fallback
+
+
+def _read_revisions(path):
+    if not path.exists():
+        return [], ""
+    content = path.read_bytes()
+    data = json.loads(content.decode("utf-8"))
+    if (not isinstance(data, dict) or data.get("schema_version") != 1 or
+            not isinstance(data.get("revisions"), list)):
+        raise ValueError("unsupported WorkingList revision registry schema")
+    keys = set()
+    for revision in data["revisions"]:
+        if not isinstance(revision, dict):
+            raise ValueError("WorkingList revisions must be objects")
+        plu, action = revision.get("plu"), revision.get("action")
+        if not isinstance(plu, str) or not plu:
+            raise ValueError("WorkingList revision requires a text PLU")
+        if action not in REVISION_ACTIONS:
+            raise ValueError(f"PLU {plu}: invalid revision action {action!r}")
+        source_ids = revision.get("source_ids")
+        if (not isinstance(source_ids, list) or len(source_ids) != len(set(source_ids)) or
+                any(not isinstance(value, str) or len(value) != 64 for value in source_ids) or
+                (not source_ids and action != "ADD")):
+            raise ValueError(f"PLU {plu}: revision source_ids are invalid")
+        if action != "DELETE" and (
+                not isinstance(revision.get("name"), str) or not revision["name"].strip()):
+            raise ValueError(f"PLU {plu}: revision requires a non-empty name")
+        book, section = revision.get("book"), revision.get("section")
+        if (book is None) != (section is None) or (
+                book is not None and (book not in {"Fruit", "Vegetable"} or
+                                      not isinstance(section, str) or not section)):
+            raise ValueError(f"PLU {plu}: revision classification needs a valid book and section")
+        if not isinstance(revision.get("condition"), str) or not revision["condition"].strip():
+            raise ValueError(f"PLU {plu}: revision requires an auditable condition")
+        key = (plu, tuple(sorted(source_ids)))
+        if key in keys:
+            raise ValueError(f"PLU {plu}: duplicate revision for the same source identities")
+        keys.add(key)
+    return data["revisions"], _sha(content)
+
+
+def _owner_added_node(plu, name, department):
+    node = ET.Element("Item", UPC=plu)
+    ET.SubElement(node, "Pictures")
+    ET.SubElement(node, "Department").text = department
+    for tag, value in (("IsQuantity", "False"), ("IsQuickPickItem", "False"),
+                       ("IsPopular", "False"), ("IsVisible", "True"),
+                       ("DeleteThisItem", "False"), ("IsZeroWeightItem", "False"),
+                       ("IsTaxable", "False"), ("IsExtra", "False")):
+        ET.SubElement(node, tag).text = value
+    ET.SubElement(node, "Sounds")
+    language = ET.SubElement(ET.SubElement(node, "Languages"), "Language", LCID="0409")
+    ET.SubElement(language, "Categories")
+    ET.SubElement(language, "SubCategories")
+    ET.SubElement(language, "Description").text = name
+    ET.SubElement(language, "SortingString")
+    return node
+
+
+def _apply_revisions(revisions, output_groups, source_items, source_disposition,
+                     source_record_status):
+    """Apply owner revisions to exact working entries; flag any that no longer match."""
+    current_by_id = {item["source_id"]: item for item in source_items}
+    present_plus = {item["plu"] for item in source_items if item["included"]}
+    results, next_position = [], len(source_items) + 1
+    for revision in revisions:
+        plu, action, ids = revision["plu"], revision["action"], revision["source_ids"]
+        decision_id = "REVISION:" + plu
+        override = (dict(book=revision["book"], section=revision.get("section", ""))
+                    if revision.get("book") else None)
+        result = dict(plu=plu, action=action, working_name=revision.get("name", ""),
+                      source_ids=";".join(ids), condition=revision["condition"],
+                      original_names=";".join(current_by_id[value]["name"]
+                                              for value in ids if value in current_by_id))
+
+        def reject(status, detail):
+            result.update(status=status, details=detail)
+            for value in ids:
+                if value in source_disposition:
+                    source_disposition[value]["status"] = "WORKING_LIST_REVIEW_REQUIRED"
+                    source_disposition[value]["details"] = detail
+            results.append(result)
+
+        if any(value not in current_by_id or source_record_status[value] != "MATCHED_RECORD_BASELINE"
+               or current_by_id[value]["plu"] != plu for value in ids):
+            reject("REVISION_SOURCE_MISSING_OR_CHANGED",
+                   "A pinned source record is missing or changed; owner revision not applied.")
+            continue
+        group = next((candidate for candidate in output_groups
+                      if set(candidate["source_ids"]) == set(ids) and ids), None)
+        if action == "ADD" and not ids:
+            if plu in present_plus:
+                reject("REVISION_PLU_NOW_PRESENT_REVIEW",
+                       "The PLU now has an active PickList record; owner addition not applied.")
+                continue
+            item = dict(source_id=OWNER_ADDED_PREFIX + plu, plu=plu, name=revision["name"],
+                        department=revision.get("department", "1"), occurrence=1, visible=True,
+                        deleted=False, included=True, record_sha256="",
+                        source_position=next_position)
+            next_position += 1
+            output_groups.append(dict(
+                source_ids=[item["source_id"]], source_items=[item],
+                working_name=revision["name"], decision_id=decision_id,
+                classification_source_id="", classification_override=override,
+                status=REVISION_STATUS, details=revision["condition"],
+                node=_owner_added_node(plu, revision["name"], item["department"]),
+                owner_added=True))
+            result.update(status=REVISION_STATUS, details="Owner-added PLU without a PickList record.")
+            results.append(result)
+            continue
+        if group is None:
+            reject("REVISION_WORKING_ENTRY_NOT_FOUND",
+                   "No current working entry has exactly the pinned source identities.")
+            continue
+        if action == "DELETE":
+            output_groups.remove(group)
+            for value in ids:
+                source_disposition[value].update(
+                    disposition="EXCLUDED_OWNER_DELETED", working_id="",
+                    working_name=group["working_name"], decision_id=decision_id,
+                    status=REVISION_STATUS, details=revision["condition"])
+        else:
+            group.update(working_name=revision["name"], status=REVISION_STATUS,
+                         details=revision["condition"],
+                         decision_id=group["decision_id"] or decision_id,
+                         classification_override=override)
+            if action == "ADD":
+                group["activate"] = True
+            if override:
+                group["classification_source_id"] = ""
+            for value in ids:
+                source_disposition[value].update(
+                    disposition=("MERGED_INTO_WORKING_ENTRY" if len(ids) > 1 else
+                                 "STANDARDIZED_WORKING_ENTRY"),
+                    working_name=revision["name"], decision_id=group["decision_id"],
+                    status=REVISION_STATUS, details=revision["condition"])
+        result.update(status=REVISION_STATUS, details=revision["condition"])
+        results.append(result)
+    return results
+
+
 def _validate_source_accounting(source_items, output_groups, source_disposition):
     source_ids = [item["source_id"] for item in source_items]
     source_id_set = set(source_ids)
@@ -138,6 +290,8 @@ def _validate_source_accounting(source_items, output_groups, source_disposition)
 
     working_source_ids = set()
     for group in output_groups:
+        if group.get("owner_added"):
+            continue
         identities = group["source_ids"]
         if (not identities or len(identities) != len(set(identities)) or
                 not set(identities).issubset(source_id_set)):
@@ -171,6 +325,7 @@ def rebuild_working_list(root, audit_output):
         raise ValueError("PickList record positions differ from parsed records")
     registry = json.loads(registry_path.read_text(encoding="utf-8"))
     _validate_decision_registry(registry)
+    revisions, revisions_digest = _read_revisions(root / "data/working_list_revisions.json")
     assignments = read_assignments(root / "data/picklist_assignments.json")
     baseline = {row["source_id"]: row for row in registry["baseline"]}
     if len(baseline) != len(registry["baseline"]):
@@ -328,12 +483,16 @@ def rebuild_working_list(root, audit_output):
                 status="WORKING_LIST_REVIEW_REQUIRED",
                 details="Decision source set changed; source record kept unchanged.")
 
+    revision_results = _apply_revisions(
+        revisions, output_groups, source_items, source_disposition, source_record_status)
+
     # Preserve source order among merged entries using the first selected source position.
     output_groups.sort(key=lambda group: min(item["source_position"] for item in group["source_items"]))
     _validate_source_accounting(source_items, output_groups, source_disposition)
     working_root = ET.Element("PickList", {
         "SourceSHA256": source_digest,
         "DecisionRegistrySHA256": _sha(registry_path.read_bytes()),
+        "RevisionRegistrySHA256": revisions_digest,
         "RecordBaselineSHA256": record_baseline_digest,
         "WorkingListSchema": "1",
     })
@@ -344,8 +503,19 @@ def rebuild_working_list(root, audit_output):
         source_ids = group["source_ids"]
         work_id = _working_id(source_ids, representative["plu"], representative["department"],
                               group["working_name"], group["decision_id"])
-        node = copy.deepcopy(source_nodes[representative["source_position"] - 1])
+        node = group.get("node")
+        if node is None:
+            node = copy.deepcopy(source_nodes[representative["source_position"] - 1])
+        if group.get("activate"):
+            node.find("IsVisible").text = "True"
+            node.find("DeleteThisItem").text = "False"
         _set_description(node, group["working_name"])
+        override = group.get("classification_override")
+        if override:
+            node.set("ClassificationBook", override["book"])
+            node.set("ClassificationSection", override["section"])
+        if group.get("owner_added"):
+            node.set("OwnerAdded", "True")
         node.set("WorkingId", work_id)
         node.set("SourceIdentityIds", ";".join(source_ids))
         node.set("DecisionId", group["decision_id"])
@@ -361,12 +531,16 @@ def rebuild_working_list(root, audit_output):
             classification_source_id=group["classification_source_id"],
             identity_changed=(work_id != representative["source_id"]),
             source_record_status=("MATCHED_RECORD_BASELINE" if all(
-                source_record_status[source_id] == "MATCHED_RECORD_BASELINE"
-                for source_id in source_ids) else "SOURCE_RECORD_REVIEW_REQUIRED"),
+                source_record_status.get(source_id, "MATCHED_RECORD_BASELINE") ==
+                "MATCHED_RECORD_BASELINE" for source_id in source_ids)
+                else "SOURCE_RECORD_REVIEW_REQUIRED"),
             working_list_status=group["status"], working_list_details=group["details"],
+            classification_override=group.get("classification_override"),
         )
         working_rows.append(row)
         for source_id in source_ids:
+            if group.get("owner_added"):
+                continue
             source_disposition[source_id]["working_id"] = work_id
             source_disposition[source_id]["working_name"] = group["working_name"]
 
@@ -379,6 +553,7 @@ def rebuild_working_list(root, audit_output):
     audit_root = ET.Element("PickListSourceAudit", {
         "SourceSHA256": source_digest,
         "DecisionRegistrySHA256": _sha(registry_path.read_bytes()),
+        "RevisionRegistrySHA256": revisions_digest,
         "RecordBaselineSHA256": record_baseline_digest,
     })
     audit_records = ET.SubElement(audit_root, "Records")
@@ -485,9 +660,16 @@ def rebuild_working_list(root, audit_output):
     ], ["source_id", "source_ids", "source_positions", "record_sha256", "source_record_status",
         "plu", "name", "department",
         "decision_id", "working_list_status", "image_review_required"])
+    _write_csv(audit_output / "OWNER_REVISIONS.csv", revision_results, [
+        "plu", "action", "status", "original_names", "working_name", "source_ids",
+        "condition", "details"])
+    unmatched_additions = sum(
+        result["status"] != REVISION_STATUS and not result["source_ids"]
+        for result in revision_results)
     summary = dict(
         source="sources/plu/PickList.xml", working_list="sources/plu/WorkingList.xml",
         source_sha256=source_digest, decision_registry_sha256=_sha(registry_path.read_bytes()),
+        revision_registry_sha256=revisions_digest,
         record_baseline_sha256=record_baseline_digest,
         source_records_with_changed_fingerprints=sum(
             value != "MATCHED_RECORD_BASELINE" for value in source_record_status.values()),
@@ -503,7 +685,11 @@ def rebuild_working_list(root, audit_output):
         hidden_or_deleted_source_records=sum(not item["included"] for item in source_items),
         review_required_records=sum(row["review_status"] not in {
             "UNCHANGED_SOURCE_IDENTITY", "APPLIED_TO_EXACT_SOURCE_IDENTITIES"
-        } for row in reconciliation_rows),
+        } for row in reconciliation_rows) + unmatched_additions,
+        owner_revisions=Counter(result["action"] for result in revision_results
+                                if result["status"] == REVISION_STATUS),
+        owner_deleted_source_records=sum(
+            row["disposition"] == "EXCLUDED_OWNER_DELETED" for row in reconciliation_rows),
         decisions=applied_decisions,
         source_unchanged=True,
     )
@@ -527,6 +713,9 @@ def read_working_list(root):
     expected_registry_hash = _sha(registry_path.read_bytes())
     if tree.getroot().get("DecisionRegistrySHA256") != expected_registry_hash:
         raise ValueError("WorkingList.xml is stale; rebuild it from the current decision registry")
+    _, revisions_digest = _read_revisions(root / "data/working_list_revisions.json")
+    if tree.getroot().get("RevisionRegistrySHA256", "") != revisions_digest:
+        raise ValueError("WorkingList.xml is stale; rebuild it from the current owner revisions")
     record_baseline, record_baseline_digest, _ = read_record_baseline(
         root / "data/picklist_record_baseline.json")
     if tree.getroot().get("RecordBaselineSHA256") != record_baseline_digest:
@@ -549,6 +738,17 @@ def read_working_list(root):
         seen_source_ids.update(identities)
         row["source_id"] = working_id
         row["source_ids"] = identities
+        book, section = node.get("ClassificationBook"), node.get("ClassificationSection")
+        row["classification_override"] = (
+            dict(book=book, section=section) if book and section else None)
+        if node.get("OwnerAdded") == "True":
+            row.update(decision_id=node.get("DecisionId", ""), classification_source_id="",
+                       identity_changed=True, source_record_status="MATCHED_RECORD_BASELINE",
+                       source_record_changed=False, source_positions=[],
+                       working_list_status=node.get("WorkingStatus", ""),
+                       working_list_details=node.get("WorkingDetails", ""))
+            rows.append(row)
+            continue
         row["decision_id"] = node.get("DecisionId", "")
         row["classification_source_id"] = node.get("ClassificationSourceId", "")
         row["identity_changed"] = row["source_id"] not in identities
