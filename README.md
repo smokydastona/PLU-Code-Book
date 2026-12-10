@@ -38,7 +38,7 @@ sudo apt-get install -y libreoffice-calc libreoffice-writer fonts-dejavu-core fo
   --output /path/to/that/till-binder-review
 ```
 
-The output directory must be empty. `--verify-print` exports and checks the complete workbook, then creates the imposed booklet PDF and its page map. The audit checks workbook package preservation, printed page count and geometry, image coverage, booklet imposition, and open production blockers. Technical success never clears owner-review gates or approves a binder for cashier use.
+The output directory must be empty. `--verify-print` exports and checks the complete workbook, then creates the imposed booklet PDF and its page map. The audit checks workbook package preservation, printed page count and geometry, image coverage, booklet imposition, and open production blockers. Printability is a hard requirement: every sheet in the workbook must set US Letter, an explicit orientation, a print area and one scale mode (fit-to-page or fixed), and a fresh LibreOffice export of the workbook must match the shipped PDF page for page (count, sizes, text). Both the build (`--verify-print`) and the audit fail otherwise. Technical success never clears owner-review gates or approves a binder for cashier use.
 
 Regenerate the standalone sprinkler map separately with
 `.venv/bin/python tools/build_sprinkler_map.py`. It uses the unchanged original

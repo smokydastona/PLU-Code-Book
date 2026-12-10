@@ -796,7 +796,12 @@ def style_soil_guide(binder, destination):
             raise ValueError("Soil print settings are missing")
         margins.set("top", "0.22")
         margins.set("bottom", "0.22")
-        setup.set("scale", "77")
+        setup.attrib.pop("scale", None)
+        setup.set("paperSize", "1")
+        setup.set("orientation", "portrait")
+        setup.set("fitToWidth", "1")
+        setup.set("fitToHeight", "1")
+        sheet.find(f"{{{S}}}sheetPr").find(f"{{{S}}}pageSetUpPr").set("fitToPage", "1")
         book = xml(original.read("xl/workbook.xml"))
         areas = [node for node in book.find(f"{{{S}}}definedNames") if node.get("name") == "_xlnm.Print_Area"
                  and node.get("localSheetId") == str(index)]
@@ -882,7 +887,7 @@ def fit_misc_sheet(binder, destination, no_purchase_panel=None):
         workbook.close()
         donor.close()
     with zipfile.ZipFile(binder) as original:
-        path, _ = sheet_info(original, MISC_SHEET)
+        path, misc_index = sheet_info(original, MISC_SHEET)
         sheet = xml(original.read(path))
         changes = {}
         media = "xl/media/misc-no-purchase.png"
@@ -972,6 +977,17 @@ def fit_misc_sheet(binder, destination, no_purchase_panel=None):
             if breaks is not None:
                 sheet.remove(breaks)
         changes.update({path: serialize(sheet), "xl/styles.xml": styles})
+        book = xml(original.read("xl/workbook.xml"))
+        names = book.find(f"{{{S}}}definedNames")
+        if names is None:
+            names = ET.Element(f"{{{S}}}definedNames")
+            book.find(f"{{{S}}}sheets").addnext(names)
+        if not any(node.get("name") == "_xlnm.Print_Area" and node.get("localSheetId") == str(misc_index)
+                   for node in names):
+            area = ET.SubElement(names, f"{{{S}}}definedName", name="_xlnm.Print_Area",
+                                 localSheetId=str(misc_index))
+            area.text = f"'{MISC_SHEET}'!$A$1:$D$48"
+            changes["xl/workbook.xml"] = serialize(book)
         with zipfile.ZipFile(destination, "x", compression=zipfile.ZIP_DEFLATED) as output:
             output.comment = original.comment
             for entry in original.infolist():
@@ -3512,6 +3528,10 @@ def generate(root, binder, output, verify_print=False):
             delivery_images=delivery_images, soil_images=soil_images, weighed_text=weighed_text,
             floral_entries=floral_entries, weighed_image=weighed_image, rain_check_image=rain_check_image,
             no_purchase_panel=no_purchase_panel)
+        from audit_till_binder import audit_print_parity
+        parity = audit_print_parity(output / FILENAMES["photos"], output / FILENAMES["photos"].replace(".xlsx", ".pdf"))
+        if parity:
+            raise ValueError("workbook and PDF are not equally printable: " + "; ".join(parity))
         if summary["print_validation"]["photos"]["drawn_images"] != len(images):
             raise ValueError("printed reference count differs from the exact image mapping")
         (output / "VALIDATION.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")

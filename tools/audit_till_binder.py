@@ -197,6 +197,47 @@ def write_owner_review_findings(validation, output):
     return rows
 
 
+def audit_print_parity(workbook_path, pdf_path):
+    """Hard requirement: the workbook prints exactly like the shipped PDF."""
+    import shutil
+    import subprocess
+    import tempfile
+
+    findings = []
+    workbook = load_workbook(workbook_path)
+    for sheet in workbook:
+        setup, name = sheet.page_setup, sheet.title
+        if str(setup.paperSize) != "1":
+            findings.append(f"{name}: paper size is not US Letter")
+        if setup.orientation not in ("portrait", "landscape"):
+            findings.append(f"{name}: orientation is not explicit")
+        if not sheet.print_area:
+            findings.append(f"{name}: no print area")
+        fit = bool(sheet.sheet_properties.pageSetUpPr and sheet.sheet_properties.pageSetUpPr.fitToPage)
+        if fit and setup.scale not in (None, 100):
+            findings.append(f"{name}: fit-to-page conflicts with a fixed scale")
+        if not fit and not setup.scale:
+            findings.append(f"{name}: no explicit scale or fit-to-page")
+    if not shutil.which("soffice"):
+        return findings + ["print parity check requires LibreOffice (soffice)"]
+    with tempfile.TemporaryDirectory(prefix="parity-") as directory:
+        work = Path(directory)
+        subprocess.run(["soffice", "-env:UserInstallation=" + (work / "profile").as_uri(), "--headless",
+                        "--convert-to", "pdf", "--outdir", str(work), str(Path(workbook_path).resolve())],
+                       capture_output=True, text=True, timeout=300, check=True)
+        exported = work / (Path(workbook_path).stem + ".pdf")
+        with pymupdf.open(exported) as fresh, pymupdf.open(pdf_path) as shipped:
+            if len(fresh) != len(shipped):
+                findings.append(f"workbook prints {len(fresh)} pages; PDF has {len(shipped)}")
+            else:
+                for number, (a, b) in enumerate(zip(fresh, shipped), 1):
+                    if (round(a.rect.width), round(a.rect.height)) != (round(b.rect.width), round(b.rect.height)):
+                        findings.append(f"page {number}: workbook and PDF page sizes differ")
+                    elif " ".join(a.get_text().split()) != " ".join(b.get_text().split()):
+                        findings.append(f"page {number}: workbook and PDF text differ")
+    return findings
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path, help="finished build directory")
@@ -213,6 +254,7 @@ def main(argv=None):
         failures.append("workbook package is corrupt")
     if package["original_media_removed"] or package["original_media_changed"]:
         failures.append("original media parts were removed or changed")
+    failures.extend(f"print parity: {item}" for item in audit_print_parity(output / WORKBOOK, output / PDF))
     layout, layout_rows = audit_pdf(output / PDF, validation, output)
     failures.extend(layout["findings"])
     booklet = {}
