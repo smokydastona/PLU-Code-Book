@@ -68,7 +68,10 @@ def read_json(path, label):
 
 
 def production_gate(readiness, validation, audit):
-    blockers = []
+    blockers = [
+        "produce cutout review is not implemented: transparent-background cutouts "
+        "for every displayed image must be verified before production publication"
+    ]
     expected_status = "AUTOMATED_CHECKS_PASSED_REQUIRES_RELEASE_REVIEW"
     if readiness.get("status") != expected_status:
         blockers.append(

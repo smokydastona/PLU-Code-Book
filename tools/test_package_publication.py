@@ -56,9 +56,9 @@ class PackagePublicationTests(unittest.TestCase):
             },
         }), encoding="utf-8")
 
-    def test_passing_fixture_packages_all_deliverables_and_consistent_hashes(self):
+    def test_review_fixture_packages_all_deliverables_and_consistent_hashes(self):
         archive_path = self.root / "publication.zip"
-        manifest = create_package(self.build, archive_path, self.root, mode="production",
+        manifest = create_package(self.build, archive_path, self.root, mode="review",
                                   commit="a" * 40)
         with zipfile.ZipFile(archive_path) as archive:
             self.assertIsNone(archive.testzip())
@@ -68,7 +68,9 @@ class PackagePublicationTests(unittest.TestCase):
             packaged_manifest = json.loads(archive.read("RELEASE_MANIFEST.json"))
             for name, digest in packaged_manifest["output_sha256"].items():
                 self.assertEqual(hashlib.sha256(archive.read(name)).hexdigest(), digest)
-        self.assertTrue(manifest["production_gate_pass"])
+        self.assertFalse(manifest["production_gate_pass"])
+        self.assertIn("produce cutout review is not implemented",
+                      manifest["production_gate_findings"][0])
         self.assertEqual(manifest["generator"]["repository_commit"], "a" * 40)
         self.assertEqual(
             manifest["validation"]["review_build_publication_status"],
@@ -76,6 +78,12 @@ class PackagePublicationTests(unittest.TestCase):
         self.assertEqual(
             manifest["approval_metadata_available"]["image_approval_basis_counts"],
             {"EXACT_OWNER_APPROVAL": 1})
+
+    def test_cutout_review_blocks_production_even_when_other_gates_pass(self):
+        archive_path = self.root / "production.zip"
+        with self.assertRaisesRegex(PackageError, "produce cutout review is not implemented"):
+            create_package(self.build, archive_path, self.root, mode="production")
+        self.assertFalse(archive_path.exists())
 
     def test_mandatory_blocker_prevents_production_and_preserves_existing_package(self):
         self.set_readiness({"EXPLICIT_IMAGE_REJECTION": 1}, status="BLOCKED")

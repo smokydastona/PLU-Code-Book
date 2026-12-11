@@ -78,6 +78,17 @@ commit-tagged release and never updates or deletes an existing release. The
 packager refuses to overwrite an existing ZIP, and a blocked run leaves the
 last approved production release intact.
 
+Every cashier-facing produce photo must be a visually verified transparent
+cutout of the produce; retain the pink organic badge on organic images. Original
+photos and the white-background JPEG library remain unchanged. The current
+display conversion does not guarantee a correct cutout, and existing review
+outputs are not verified to meet this requirement. Production packaging is
+therefore unconditionally blocked until cutouts are corrected and a review gate
+verifies each displayed derivative against its exact product identity and source
+and derivative checksums. Transparency alone or an automatic mask is not proof
+of a correct cutout. Review packages remain available and must not be used as
+production binders.
+
 The owner-supplied sheets are retained for review; suitable crops are references, not production image approvals. Newer suitable crops take precedence over older sheet references only for the same exact WorkingList identity; superseded and unselected panels remain in the reference audit. Invalid approved assignments may fall back to a review reference without clearing their validation errors or production gates.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
