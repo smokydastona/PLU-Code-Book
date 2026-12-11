@@ -89,6 +89,16 @@ and derivative checksums. Transparency alone or an automatic mask is not proof
 of a correct cutout. Review packages remain available and must not be used as
 production binders.
 
+The seven review-only cutouts in `data/produce-cutouts/` replace selected
+display images in new review builds. Their manifest pins both the exact working
+identity and the previously generated display image bytes; changed or missing
+identities and altered source or cutout bytes stop the build for review. These
+derivatives do not grant production approval, and all other images still need
+individual cutout correction and review.
+`outputs/reports/PRODUCE_CUTOUT_SCREENING_REVIEW.pdf` compares the original
+images with unapproved automated proposals. Some proposals are visibly damaged;
+the screening report does not approve or assign them.
+
 The owner-supplied sheets are retained for review; suitable crops are references, not production image approvals. Newer suitable crops take precedence over older sheet references only for the same exact WorkingList identity; superseded and unselected panels remain in the reference audit. Invalid approved assignments may fall back to a review reference without clearing their validation errors or production gates.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single

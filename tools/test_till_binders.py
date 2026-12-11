@@ -21,7 +21,7 @@ from PIL import Image, ImageChops, ImageOps
 
 from build_till_binders import (BULK_SHEETS, CONVERSIONS_ACCURACY_REVIEW, CONVERSIONS_SOURCE, CONVERSIONS_SOURCE_SHA256, DELIVERY_HEADER_BANDS, DELIVERY_SHEET, DIRECTORY_EMERGENCY_HIGHLIGHTS, DIRECTORY_SOURCES, FILENAMES, MAX_GITHUB_FILE_SIZE, PDF_EXPORT_FORMAT, STRETCH_SOURCE, VISUALS, bulk_print_pages,
                                MISC_TITLE, SOIL_BARCODE_SOURCES, SOIL_BARCODE_WIDTH, SOIL_BARCODE_HEIGHT, SOIL_PRODUCT_IMAGE_SIZE, soil_product_image, add_continuation_labels, combine_bulk, comparisons, decoded_soil_barcode, directory_sheet, fit_misc_sheet, generate, layout_rows, misc_page_matches, misc_print_text, normalize_soil_barcodes, order_misc_before_soil, restore_floral_codes, style_soil_guide,
-                               docx_compatible_image,
+                               apply_cutout_derivatives, docx_compatible_image,
                                delivery_sheet, map_images, produce_catalog, quick_sheet, replace_produce, replace_sheet,
                                sha, sheet_info, stretch_sheet, theme_conversions_sheet, theme_operational_sheets,
                                theme_product_table,
@@ -1327,6 +1327,31 @@ class TillBinderChecks(unittest.TestCase):
             self.assertEqual(result.getpixel((0, 0)), (235, 70, 150, 255))
             self.assertGreater(result.getpixel((7, 10))[3], 0)
             self.assertLess(result.getpixel((7, 10))[3], 255)
+
+    def test_cutout_derivative_is_bound_to_identity_and_image_bytes(self):
+        source_id = "a" * 64
+        image = Image.new("RGBA", (8, 8), (1, 2, 3, 255))
+        image.putpixel((0, 0), (0, 0, 0, 0))
+        encoded = io.BytesIO()
+        image.save(encoded, format="PNG")
+        cutout = encoded.getvalue()
+        directory = self.root / "data/produce-cutouts"
+        directory.mkdir(parents=True)
+        path = directory / f"{source_id}.png"
+        path.write_bytes(cutout)
+        manifest_path = directory / "manifest.json"
+        manifest = {source_id: {"source_display_sha256": sha(cutout),
+                                "cutout_sha256": sha(cutout)}}
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+        self.assertEqual(apply_cutout_derivatives(self.root, {source_id: cutout})[source_id],
+                         cutout)
+        with self.assertRaisesRegex(ValueError, "no longer displayed"):
+            apply_cutout_derivatives(self.root, {})
+        with self.assertRaisesRegex(ValueError, "source image changed"):
+            apply_cutout_derivatives(self.root, {source_id: b"changed"})
+        path.write_bytes(b"changed")
+        with self.assertRaisesRegex(ValueError, "cutout image changed"):
+            apply_cutout_derivatives(self.root, {source_id: cutout})
 
     @unittest.skipUnless(shutil.which("soffice"), "LibreOffice Calc is required")
     def test_transparent_produce_background_prints_as_the_green_row(self):

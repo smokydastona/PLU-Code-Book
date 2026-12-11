@@ -231,6 +231,35 @@ def workbook_photo_copy(content):
         return output.getvalue()
 
 
+def apply_cutout_derivatives(root, photo_images):
+    manifest_path = root / "data/produce-cutouts/manifest.json"
+    if not manifest_path.exists():
+        return photo_images
+    records = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if not isinstance(records, dict):
+        raise ValueError(f"{manifest_path}: expected a mapping of product identities")
+    result = dict(photo_images)
+    for source_id, record in records.items():
+        if not re.fullmatch(r"[0-9a-f]{64}", source_id) or not isinstance(record, dict):
+            raise ValueError(f"{manifest_path}: invalid cutout record {source_id!r}")
+        if source_id not in photo_images:
+            raise ValueError(f"cutout product identity is no longer displayed: {source_id}")
+        if sha(photo_images[source_id]) != record.get("source_display_sha256"):
+            raise ValueError(f"cutout source image changed for {source_id}; review required")
+        path = manifest_path.parent / f"{source_id}.png"
+        content = path.read_bytes()
+        if sha(content) != record.get("cutout_sha256"):
+            raise ValueError(f"cutout image changed for {source_id}; review required")
+        with Image.open(io.BytesIO(content)) as image:
+            if image.format != "PNG" or image.mode != "RGBA" or image.getchannel("A").getextrema()[0] != 0:
+                raise ValueError(f"invalid transparent cutout for {source_id}")
+            with Image.open(io.BytesIO(photo_images[source_id])) as original:
+                if image.size != original.size:
+                    raise ValueError(f"cutout size changed for {source_id}")
+        result[source_id] = content
+    return result
+
+
 def xml(content):
     return ET.fromstring(content, ET.XMLParser(resolve_entities=False, no_network=True))
 
@@ -3246,8 +3275,14 @@ def generate(root, binder, output, verify_print=False):
             record["details"] += " Exact duplicate is not displayed; its image was not reused."
     photo_images = {source_id: workbook_photo_copy(content) for source_id, content in images.items()
                     if source_id in displayed_ids}
+    original_photo_images = photo_images
+    photo_images = apply_cutout_derivatives(root, photo_images)
     for record in image_report:
         if record["source_id"] in photo_images:
+            if photo_images[record["source_id"]] != original_photo_images[record["source_id"]]:
+                record["details"] += (
+                    " Review-only cutout derivative; original image approval does not approve the cutout. "
+                    "See data/produce-cutouts/manifest.json for source and derivative checksums.")
             record["embedded_sha256"] = sha(photo_images[record["source_id"]])
     _, reference_audit = load_references(root, rows)
     csv_output(output / "AI_REFERENCE_REVIEW.csv", reference_audit, [
