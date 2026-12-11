@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<PickList SourceSHA256="38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727" DecisionRegistrySHA256="c5a2040dc5f51d5122706c6dcb58866dce032b656def931945228e854af81bf7" RevisionRegistrySHA256="1e3bf04efca0cd4add6d8b72303d33b34e9f2fe171bcdbf9c31e347c11661329" RecordBaselineSHA256="b3638bd03e75eaa1651f566fee5c9437f73394b17dd07d02f427178fa3303168" WorkingListSchema="1">
+<PickList SourceSHA256="38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727" DecisionRegistrySHA256="c5a2040dc5f51d5122706c6dcb58866dce032b656def931945228e854af81bf7" RevisionRegistrySHA256="dabf171f5316af330388d6a65ca01108db6d01a6f620ef398233b0780f4eb6fd" RecordBaselineSHA256="b3638bd03e75eaa1651f566fee5c9437f73394b17dd07d02f427178fa3303168" WorkingListSchema="1">
   <Items>
     <Item UPC="4545" WorkingId="1b75ad8f317eac2a906c9ad4976dcb157f7e5f0be8a69142d879716a510ae968" SourceIdentityIds="1b75ad8f317eac2a906c9ad4976dcb157f7e5f0be8a69142d879716a510ae968" DecisionId="" ClassificationSourceId="1b75ad8f317eac2a906c9ad4976dcb157f7e5f0be8a69142d879716a510ae968" WorkingStatus="UNCHANGED_SOURCE_IDENTITY" WorkingDetails="">
       <Pictures>
@@ -34585,7 +34585,7 @@
         </Language>
       </Languages>
     </Item>
-    <Item UPC="4706" WorkingId="b2d62bf76b90687da2c1965fe78ed4c932de23ed4dc1993c49c7828e29a34ee8" SourceIdentityIds="b2d62bf76b90687da2c1965fe78ed4c932de23ed4dc1993c49c7828e29a34ee8" DecisionId="" ClassificationSourceId="b2d62bf76b90687da2c1965fe78ed4c932de23ed4dc1993c49c7828e29a34ee8" WorkingStatus="UNCHANGED_SOURCE_IDENTITY" WorkingDetails="">
+    <Item UPC="4706" ClassificationBook="Vegetable" ClassificationSection="Peppers" WorkingId="935af25396fa9b02a3bd59a6d0318b8fd36493468359c3a2b8855655e1a3fd28" SourceIdentityIds="b2d62bf76b90687da2c1965fe78ed4c932de23ed4dc1993c49c7828e29a34ee8" DecisionId="REVISION:4706" ClassificationSourceId="" WorkingStatus="APPLIED_TO_EXACT_SOURCE_IDENTITIES" WorkingDetails="Owner confirmed PLU 4706 is Red Chilli Pepper and supplied a matching photo on 2026-12-11">
       <Pictures>
         <Picture Resolution="1024" ID="1">10x7_PEPPERPOBLANO.jpg</Picture>
       </Pictures>
@@ -34663,7 +34663,7 @@
         <Language LCID="0409">
           <Categories />
           <SubCategories />
-          <Description>Pepper Poblano</Description>
+          <Description>Red Chilli Pepper</Description>
           <SortingString />
         </Language>
       </Languages>

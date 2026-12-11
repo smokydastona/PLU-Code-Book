@@ -8804,7 +8804,7 @@
       "source_id": "1a4e6b60f54d1e5ef7f4fe1318067ab50134a3e66c190d55de8d2dcf77ad21cc",
       "book": "Vegetable",
       "section": "Peppers",
-      "image": "data/images/approved/38105361329c2c3a5b2dbca78f2cd4c47be16b8dbe9c32916d98c5637d14cfe2.jpg",
+      "image": "data/images/approved/c4cc348e4beb6f5e2b3f859e6aafc0a50b072d84b57330971e0c52c408a083ed.jpg",
       "image_mode": "PHOTO",
       "reviewed_plu": "4705",
       "reviewed_product": "Peppers Poblano",
@@ -8812,7 +8812,7 @@
         "1a4e6b60f54d1e5ef7f4fe1318067ab50134a3e66c190d55de8d2dcf77ad21cc"
       ],
       "working_decision_id": "",
-      "image_sha256": "38105361329c2c3a5b2dbca78f2cd4c47be16b8dbe9c32916d98c5637d14cfe2",
+      "image_sha256": "c4cc348e4beb6f5e2b3f859e6aafc0a50b072d84b57330971e0c52c408a083ed",
       "photographic_origin": "VERIFIED_PHOTO",
       "visual_approval_status": "APPROVED",
       "rights_verification_status": "VERIFIED",
@@ -8823,13 +8823,13 @@
         "license_url": "",
         "source_page_url": "",
         "original_image_url": "",
-        "source_reference": "data/review-references/owner-upload-2026-11-22/copilot_image_1795309965106.png",
+        "source_reference": "data/review-references/owner-upload-2026-12-11/Poblano_Pepper.png",
         "rights_status": "OWNER_CONFIRMED_PERMISSION",
-        "photographic_origin_evidence": "Owner-uploaded photograph from the displayed produce grid.",
-        "visual_approval_evidence": "Owner selected this shown exact image and identity in the uploaded grid.",
-        "attribution": "Owner-provided produce image grid",
-        "changes": "Cropped from the owner grid and resized/padded to a 500x500 JPEG with a white background.",
-        "rights_evidence": "Owner uploaded the 5x4 produce grid and selected this exact image for the displayed PLU and product."
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "The owner uploaded the Poblano Pepper photo and requested it for PLU 4705 (Peppers Poblano).",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Resized with aspect ratio preserved and centered on a white 500x500 canvas.",
+        "rights_evidence": "Owner stated these are photos they own and uploaded this photo for the specified PLU."
       },
       "reuse_from_source_id": ""
     },
@@ -10025,7 +10025,7 @@
       "source_id": "f54bcd075f5246eef4be8234d21c13de1512903efa91f4c607847c950fcd6e0b",
       "book": "Vegetable",
       "section": "Potatoes",
-      "image": "data/images/approved/b6367c499cca241deaca83aaef8aea17b77d440e3c48b220686d8e9a05f0602e.jpg",
+      "image": "data/images/approved/275d2515fc89e2fd58ccdc6d877f74070934477c59d37298f359f65709e726f5.jpg",
       "image_mode": "PHOTO",
       "reviewed_plu": "4730",
       "reviewed_product": "Potato Yellow Creamer",
@@ -10033,7 +10033,7 @@
         "f54bcd075f5246eef4be8234d21c13de1512903efa91f4c607847c950fcd6e0b"
       ],
       "working_decision_id": "",
-      "image_sha256": "b6367c499cca241deaca83aaef8aea17b77d440e3c48b220686d8e9a05f0602e",
+      "image_sha256": "275d2515fc89e2fd58ccdc6d877f74070934477c59d37298f359f65709e726f5",
       "photographic_origin": "VERIFIED_PHOTO",
       "visual_approval_status": "APPROVED",
       "rights_verification_status": "VERIFIED",
@@ -10044,13 +10044,13 @@
         "license_url": "",
         "source_page_url": "",
         "original_image_url": "",
-        "source_reference": "data/review-references/owner-upload-2026-11-22/copilot_image_1795309965106.png",
+        "source_reference": "data/review-references/owner-upload-2026-12-11/4730_Potatoes_and_4818_Sweet_Potatoes.png",
         "rights_status": "OWNER_CONFIRMED_PERMISSION",
-        "photographic_origin_evidence": "Owner-uploaded photograph from the displayed produce grid.",
-        "visual_approval_evidence": "Owner selected this shown exact image and identity in the uploaded grid.",
-        "attribution": "Owner-provided produce image grid",
-        "changes": "Cropped from the owner grid and resized/padded to a 500x500 JPEG with a white background.",
-        "rights_evidence": "Owner uploaded the 5x4 produce grid and selected this exact image for the displayed PLU and product."
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "The owner uploaded the combined potato photo and requested the yellow potato image for PLU 4730 (Potato Yellow Creamer).",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Cropped the owner-uploaded combined image to the labeled product panel, then resized and centered on a white 500x500 canvas.",
+        "rights_evidence": "Owner stated these are photos they own and uploaded this photo for the specified PLU."
       },
       "reuse_from_source_id": ""
     },
@@ -11253,7 +11253,7 @@
       "source_id": "edb2233532995a58f19b267c2469dfffbc9b447ef927ddee6bd4a3b926cdf5f1",
       "book": "Vegetable",
       "section": "Potatoes",
-      "image": "data/images/approved/1c2a3bb5e66333d2913a722c94fc04a06de60b7bb98e52659688164b304f5a89.jpg",
+      "image": "data/images/approved/8a008c9ff3e4cd2834f6f967431d3dd55f26b6063a0255892764d2f2ce3eb00b.jpg",
       "image_mode": "PHOTO",
       "reviewed_plu": "4818",
       "reviewed_product": "Sweet Potato japanese",
@@ -11261,7 +11261,7 @@
         "edb2233532995a58f19b267c2469dfffbc9b447ef927ddee6bd4a3b926cdf5f1"
       ],
       "working_decision_id": "",
-      "image_sha256": "1c2a3bb5e66333d2913a722c94fc04a06de60b7bb98e52659688164b304f5a89",
+      "image_sha256": "8a008c9ff3e4cd2834f6f967431d3dd55f26b6063a0255892764d2f2ce3eb00b",
       "photographic_origin": "VERIFIED_PHOTO",
       "visual_approval_status": "APPROVED",
       "rights_verification_status": "VERIFIED",
@@ -11272,13 +11272,13 @@
         "license_url": "",
         "source_page_url": "",
         "original_image_url": "",
-        "source_reference": "data/review-references/owner-upload-2026-11-22/copilot_image_1795309965106.png",
+        "source_reference": "data/review-references/owner-upload-2026-12-11/4730_Potatoes_and_4818_Sweet_Potatoes.png",
         "rights_status": "OWNER_CONFIRMED_PERMISSION",
-        "photographic_origin_evidence": "Owner-uploaded photograph from the displayed produce grid.",
-        "visual_approval_evidence": "Owner selected this shown exact image and identity in the uploaded grid.",
-        "attribution": "Owner-provided produce image grid",
-        "changes": "Cropped from the owner grid and resized/padded to a 500x500 JPEG with a white background.",
-        "rights_evidence": "Owner uploaded the 5x4 produce grid and selected this exact image for the displayed PLU and product."
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "The owner uploaded the combined potato photo and requested the purple sweet potato image for PLU 4818 (Sweet Potato japanese).",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Cropped the owner-uploaded combined image to the labeled product panel, then resized and centered on a white 500x500 canvas.",
+        "rights_evidence": "Owner stated these are photos they own and uploaded this photo for the specified PLU."
       },
       "reuse_from_source_id": ""
     },
@@ -12890,6 +12890,39 @@
         "attribution": "Owner-provided photograph; owner-confirmed permission. No public reuse licence is asserted.",
         "changes": "Original upload unchanged; display derivatives use white padding, with the standard pink badge on the organic display only.",
         "rights_evidence": "On 2026-11-17 the owner selected: Yes-approve both; it is a photograph I own or am authorized to use. This confirms use for PLUs 4093 and 94093 in this repository and the binders; permission is owner-confirmed, not independently documented."
+      },
+      "reuse_from_source_id": ""
+    },
+    {
+      "source_id": "935af25396fa9b02a3bd59a6d0318b8fd36493468359c3a2b8855655e1a3fd28",
+      "book": "Vegetable",
+      "section": "Peppers",
+      "image": "data/images/approved/3bb7dde1c4601f4339ebfd25b6d6abed722c3f5dd414ff58f5cc9af9cba9c1b2.jpg",
+      "image_mode": "PHOTO",
+      "reviewed_plu": "4706",
+      "reviewed_product": "Red Chilli Pepper",
+      "working_source_ids": [
+        "b2d62bf76b90687da2c1965fe78ed4c932de23ed4dc1993c49c7828e29a34ee8"
+      ],
+      "working_decision_id": "REVISION:4706",
+      "image_sha256": "3bb7dde1c4601f4339ebfd25b6d6abed722c3f5dd414ff58f5cc9af9cba9c1b2",
+      "photographic_origin": "VERIFIED_PHOTO",
+      "visual_approval_status": "APPROVED",
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Owner",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-11/4706_Red_Chilli_Pepper.jpg",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "Owner identified PLU 4706 as Red Chilli Pepper and supplied this matching image.",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Resized with aspect ratio preserved and centered on a white 500x500 canvas.",
+        "rights_evidence": "Owner stated PLU 4706 is Red Chilli Pepper and uploaded this photo as the matching image."
       },
       "reuse_from_source_id": ""
     }

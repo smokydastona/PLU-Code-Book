@@ -36,8 +36,7 @@
     "MISSING_PROVENANCE_ORIGINAL_IMAGE_URL",
     "MISSING_PROVENANCE_ATTRIBUTION",
     "MISSING_PROVENANCE_CHANGES",
-    "MISSING_PROVENANCE_RIGHTS_EVIDENCE",
-    "DUPLICATE_IMAGE_REUSE_REVIEW"
+    "MISSING_PROVENANCE_RIGHTS_EVIDENCE"
   ],
   "transformation": "Aspect-ratio-preserving resize and centered solid white padding to 500x500 JPEG (quality 90, optimized, progressive)"
 }

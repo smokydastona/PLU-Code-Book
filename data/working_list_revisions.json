@@ -1009,6 +1009,17 @@
         "45feefb82b22a578ee0f9c38b43b51e77ff6c61771d28b1d54c17359de24da5a"
       ],
       "condition": "Owner-confirmed new PLU from the Produce Department Codes revision list"
+    },
+    {
+      "plu": "4706",
+      "action": "RENAME",
+      "name": "Red Chilli Pepper",
+      "book": "Vegetable",
+      "section": "Peppers",
+      "source_ids": [
+        "b2d62bf76b90687da2c1965fe78ed4c932de23ed4dc1993c49c7828e29a34ee8"
+      ],
+      "condition": "Owner confirmed PLU 4706 is Red Chilli Pepper and supplied a matching photo on 2026-12-11"
     }
   ]
 }

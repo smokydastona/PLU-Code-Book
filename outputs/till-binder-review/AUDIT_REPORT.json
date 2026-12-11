@@ -163,7 +163,7 @@
     "groups_kept_on_one_page": true,
     "source": "sources/binders/OldTimers_Produce_codes.pdf",
     "source_sha256": "6846210817a7f7bffe84bb5f30db75ef1276b203fda53c0256cb77cf037e0672",
-    "sha256": "b0705664c5883d89f5a2f260fcb4fc502e44c47a12a0d357839decce27ac92ea"
+    "sha256": "5f0d68e95a7833152b1a9e7545bac9df76d78896200c3a48ae1951e125be4f10"
   },
   "open_blockers": {
     "APPROVED_IMAGE_REQUIRED": 19,
