@@ -722,6 +722,86 @@ def restore_floral_codes(binder, destination):
     return entries
 
 
+def add_christmas_tree_floral_code(binder, destination, entries):
+    workbook = load_workbook(binder)
+    try:
+        misc = workbook[MISC_SHEET]
+        headings = [cell for row in misc for cell in row if cell.value == "Floral Codes"]
+        if len(headings) != 1 or headings[0].column != 2 or not entries:
+            raise ValueError("Floral Codes section is missing or ambiguous")
+        code_cells = [cell for row in misc for cell in row
+                      if cell.value is not None and str(cell.value).strip() == "12096"]
+        name_cells = [cell for row in misc for cell in row
+                      if isinstance(cell.value, str) and cell.value.strip().casefold() == "christmas tree"]
+        existing = [entry for entry in entries if str(entry["code"]).strip() == "12096"
+                    and entry["name"].strip().casefold() == "christmas tree"]
+        if code_cells or name_cells:
+            if (len(existing) != 1 or len(code_cells) != 1 or len(name_cells) != 1 or
+                    code_cells[0].coordinate != existing[0]["misc_code"] or
+                    name_cells[0].coordinate != existing[0]["misc_name"]):
+                raise ValueError("Christmas Tree floral code conflicts with existing Misc Codes data")
+            shutil.copyfile(binder, destination)
+            return entries
+        target = None
+        for base in (1, 3):
+            for row in range(headings[0].row + 1, 33):
+                code, name = misc.cell(row, base), misc.cell(row, base + 1)
+                if code.value is None and name.value is None:
+                    if (code.comment or name.comment or code.hyperlink or name.hyperlink or
+                            any(cell.coordinate in merged for cell in (code, name)
+                                for merged in misc.merged_cells.ranges)):
+                        raise ValueError("Christmas Tree floral code destination contains owner data")
+                    target = (code.coordinate, name.coordinate, code.number_format)
+                    break
+            if target:
+                break
+        if target is None:
+            raise ValueError("No space for Christmas Tree above the No Purchase Entry panel")
+    finally:
+        workbook.close()
+
+    code_coordinate, name_coordinate, number_format = target
+    with zipfile.ZipFile(binder) as original:
+        path, _ = sheet_info(original, MISC_SHEET)
+        sheet = xml(original.read(path))
+        data = sheet.find(f"{{{S}}}sheetData")
+        row_number = range_boundaries(code_coordinate)[1]
+        row = data.find(f"{{{S}}}row[@r='{row_number}']")
+        if row is None:
+            row = ET.Element(f"{{{S}}}row", r=str(row_number))
+            following = next((node for node in data if int(node.get("r")) > row_number), None)
+            if following is None:
+                data.append(row)
+            else:
+                following.addprevious(row)
+        for coordinate, value in ((code_coordinate, 12096), (name_coordinate, "Christmas Tree")):
+            cell = row.find(f"{{{S}}}c[@r='{coordinate}']")
+            if cell is None:
+                cell = ET.Element(f"{{{S}}}c", r=coordinate)
+                column = range_boundaries(coordinate)[0]
+                following = next((node for node in row.findall(f"{{{S}}}c")
+                                  if range_boundaries(node.get("r"))[0] > column), None)
+                if following is None:
+                    row.append(cell)
+                else:
+                    following.addprevious(cell)
+            for child in list(cell):
+                cell.remove(child)
+            if isinstance(value, int):
+                cell.set("t", "n")
+                ET.SubElement(cell, f"{{{S}}}v").text = str(value)
+            else:
+                cell.set("t", "inlineStr")
+                ET.SubElement(ET.SubElement(cell, f"{{{S}}}is"), f"{{{S}}}t").text = value
+        with zipfile.ZipFile(destination, "x", compression=zipfile.ZIP_DEFLATED) as output:
+            output.comment = original.comment
+            for item in original.infolist():
+                output.writestr(item, serialize(sheet) if item.filename == path else original.read(item.filename))
+    return entries + [dict(code=12096, name="Christmas Tree", code_type="n",
+                           number_format=number_format, misc_code=code_coordinate,
+                           misc_name=name_coordinate)]
+
+
 def style_soil_guide(binder, destination):
     workbook = load_workbook(binder)
     donor = Workbook()
@@ -876,7 +956,7 @@ def fit_misc_sheet(binder, destination, no_purchase_panel=None):
                 picture = ExcelImage(io.BytesIO(no_purchase_panel))
                 width = 560
                 picture.anchor = OneCellAnchor(
-                    _from=AnchorMarker(col=0, row=32),
+                    _from=AnchorMarker(col=0, row=32, rowOff=pixels_to_EMU(6)),
                     ext=XDRPositiveSize2D(cx=pixels_to_EMU(width),
                                           cy=pixels_to_EMU(width * picture.height / picture.width)))
                 themed.add_image(picture)
@@ -2861,6 +2941,10 @@ def validate_print(output, coordinates, expected_pages, deli_coordinates=None, d
                             regions = page.search_for(entry["name"])
                             if len(regions) != 1 or not page.rect.contains(regions[0]):
                                 raise ValueError(f"{edition}: Floral Codes entry {entry['name']} is missing or clipped")
+                            if entry["name"] == "Christmas Tree" and any(
+                                    image["bbox"][1] < regions[0].y1 + 2
+                                    for image in page.get_image_info()):
+                                raise ValueError(f"{edition}: Christmas Tree is too close to the barcode panel")
                             value = str(entry["code"])
                             if entry["code_type"] == "n" and re.fullmatch(r"0+", entry["number_format"]):
                                 value = value.zfill(len(entry["number_format"]))
@@ -3309,6 +3393,7 @@ def generate(root, binder, output, verify_print=False):
             soil_binder = Path(temporary) / "Soil.xlsx"
             weighed_binder = Path(temporary) / "Weighed.xlsx"
             floral_binder = Path(temporary) / "Floral.xlsx"
+            floral_updated_binder = Path(temporary) / "FloralUpdated.xlsx"
             soil_guide_binder = Path(temporary) / "SoilGuide.xlsx"
             misc_binder = Path(temporary) / "Misc.xlsx"
             delivery_binder = Path(temporary) / "Delivery.xlsx"
@@ -3356,10 +3441,15 @@ def generate(root, binder, output, verify_print=False):
             else:
                 shutil.copyfile(soil_binder, weighed_binder)
             floral_entries = restore_floral_codes(weighed_binder, floral_binder)
-            if has_soil:
-                style_soil_guide(floral_binder, soil_guide_binder)
+            if floral_entries:
+                floral_entries = add_christmas_tree_floral_code(
+                    floral_binder, floral_updated_binder, floral_entries)
             else:
-                shutil.copyfile(floral_binder, soil_guide_binder)
+                shutil.copyfile(floral_binder, floral_updated_binder)
+            if has_soil:
+                style_soil_guide(floral_updated_binder, soil_guide_binder)
+            else:
+                shutil.copyfile(floral_updated_binder, soil_guide_binder)
             fit_misc_sheet(soil_guide_binder, misc_binder, no_purchase_panel)
             replace_sheet(misc_binder, delivery_content, delivery_binder, DELIVERY_SHEET)
             with zipfile.ZipFile(misc_binder) as archive:

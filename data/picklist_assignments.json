@@ -8465,20 +8465,37 @@
       "source_id": "5b904a982e24b16b69e63aee45f21e365e9ba48b44bb6cd06a2758b4b1bf596f"
     },
     {
+      "source_id": "7a3d227e581b539d0643b0841bcc2a6f83765d7c6a03d2bbc5e4413980b73024",
       "book": "Vegetable",
       "section": "Squash",
-      "image": "data/images/Vegetable/0435_4757.jpg",
+      "image": "data/images/approved/f646cb7d56a1815ad56388b874f7d69fae0591d3ab22e3bc96f56e0c24e8ef9f.jpg",
       "image_mode": "PHOTO",
       "reviewed_plu": "4757",
       "reviewed_product": "Squash Banana",
+      "working_source_ids": [
+        "7a3d227e581b539d0643b0841bcc2a6f83765d7c6a03d2bbc5e4413980b73024"
+      ],
+      "working_decision_id": "",
+      "image_sha256": "f646cb7d56a1815ad56388b874f7d69fae0591d3ab22e3bc96f56e0c24e8ef9f",
+      "photographic_origin": "VERIFIED_PHOTO",
       "visual_approval_status": "APPROVED",
-      "photographic_origin": "NOT_VERIFIED",
-      "rights_verification_status": "NOT_VERIFIED",
-      "provenance": {},
-      "legacy_entry_idx": "435",
-      "migration_note": "Existing visual verdict preserved; original source/rights not verified.",
-      "image_sha256": "118fcbd0e208a1f28cfb20c321eaad01cd1afa2c7ed97ca856bfcdf52ff84370",
-      "source_id": "7a3d227e581b539d0643b0841bcc2a6f83765d7c6a03d2bbc5e4413980b73024"
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Owner",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-11/4757_Banana_Squash.jpg",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "The owner uploaded this banana squash photo and requested its use for Squash Banana, PLU 4757.",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Resized with aspect ratio preserved and centered on a white 500x500 canvas.",
+        "rights_evidence": "Owner stated that they own this photo and requested its use for banana squash."
+      },
+      "reuse_from_source_id": ""
     },
     {
       "book": "Vegetable",

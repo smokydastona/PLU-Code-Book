@@ -131,16 +131,16 @@
     "embedded": 449,
     "missing_or_uncertain": 0,
     "status_counts": {
-      "LEGACY_PREAPPROVED_IMAGE": 361,
+      "LEGACY_PREAPPROVED_IMAGE": 360,
       "COUNTERPART_IMAGE_REUSE": 29,
-      "APPROVED_WORKINGLIST_IMAGE": 39,
+      "APPROVED_WORKINGLIST_IMAGE": 40,
       "SUPPLIED_IMAGE_REVIEW": 19,
       "SUPPLIED_AI_CROP_REVIEW": 1
     },
     "sources": {
       "Code Booklet": 286,
-      "AI Generated": 85,
-      "": 49,
+      "AI Generated": 84,
+      "": 50,
       "Produce Sheets": 2,
       "Owner Supplied": 21,
       "https://www.fsproduce.com/wp-content/uploads/2015/05/BUCK-BRAND-SPECIALTY-CITRUS-INFOGRAPHIC-1.pdf": 1,
@@ -163,7 +163,7 @@
     "groups_kept_on_one_page": true,
     "source": "sources/binders/OldTimers_Produce_codes.pdf",
     "source_sha256": "6846210817a7f7bffe84bb5f30db75ef1276b203fda53c0256cb77cf037e0672",
-    "sha256": "e23c9bfc5a56812117fb2a9a129cf4846da2a0bf2484b230bf40efa9890b8cd0"
+    "sha256": "259739669ef37e7736feca481ae3387b0a76b01d51737a8f031e34b9ca40924e"
   },
   "open_blockers": {
     "APPROVED_IMAGE_REQUIRED": 19,

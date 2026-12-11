@@ -21,7 +21,7 @@ from PIL import Image, ImageChops, ImageOps
 
 from build_till_binders import (BULK_SHEETS, CONVERSIONS_ACCURACY_REVIEW, CONVERSIONS_SOURCE, CONVERSIONS_SOURCE_SHA256, DELIVERY_HEADER_BANDS, DELIVERY_SHEET, DIRECTORY_EMERGENCY_HIGHLIGHTS, DIRECTORY_SOURCES, FILENAMES, MAX_GITHUB_FILE_SIZE, PDF_EXPORT_FORMAT, STRETCH_SOURCE, VISUALS, bulk_print_pages,
                                MISC_TITLE, SOIL_BARCODE_SOURCES, SOIL_BARCODE_WIDTH, SOIL_BARCODE_HEIGHT, SOIL_PRODUCT_IMAGE_SIZE, soil_product_image, add_continuation_labels, combine_bulk, comparisons, decoded_soil_barcode, directory_sheet, fit_misc_sheet, generate, layout_rows, misc_page_matches, misc_print_text, normalize_soil_barcodes, order_misc_before_soil, restore_floral_codes, style_soil_guide,
-                               apply_cutout_derivatives, docx_compatible_image,
+                               add_christmas_tree_floral_code, apply_cutout_derivatives, docx_compatible_image,
                                delivery_sheet, map_images, produce_catalog, quick_sheet, replace_produce, replace_sheet,
                                sha, sheet_info, stretch_sheet, theme_conversions_sheet, theme_operational_sheets,
                                theme_product_table,
@@ -1181,6 +1181,34 @@ class TillBinderChecks(unittest.TestCase):
         workbook.close()
         with self.assertRaisesRegex(ValueError, "both"):
             restore_floral_codes(edited, self.root / "rejected-floral.xlsx")
+
+    def test_christmas_tree_code_is_added_without_replacing_existing_cells(self):
+        source = Path(__file__).resolve().parents[1] / "sources/binders/Complete_Till_Binder_-_Nov_2025.xlsx"
+        restored = self.root / "restored.xlsx"
+        entries = restore_floral_codes(source, restored)
+        updated = self.root / "updated.xlsx"
+        result = add_christmas_tree_floral_code(restored, updated, entries)
+        workbook = load_workbook(updated)
+        try:
+            misc = workbook["Misc Codes"]
+            self.assertEqual((misc["A32"].value, misc["B32"].value), (12096, "Christmas Tree"))
+            for entry in entries:
+                self.assertEqual(misc[entry["misc_code"]].value, entry["code"])
+                self.assertEqual(misc[entry["misc_name"]].value, entry["name"])
+        finally:
+            workbook.close()
+        again = self.root / "again.xlsx"
+        self.assertEqual(add_christmas_tree_floral_code(updated, again, result), result)
+        self.assertEqual(updated.read_bytes(), again.read_bytes())
+
+        workbook = load_workbook(restored)
+        workbook["Misc Codes"]["C32"] = 12096
+        workbook["Misc Codes"]["D32"] = "Other product"
+        conflict = self.root / "conflict.xlsx"
+        workbook.save(conflict)
+        workbook.close()
+        with self.assertRaisesRegex(ValueError, "conflicts"):
+            add_christmas_tree_floral_code(conflict, self.root / "rejected.xlsx", entries)
 
     def test_uploaded_conversions_image_replaces_charts_and_is_preserved(self):
         source = Path(__file__).resolve().parents[1] / "sources/binders/Complete_Till_Binder_-_Nov_2025.xlsx"

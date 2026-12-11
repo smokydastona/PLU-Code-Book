@@ -13,7 +13,7 @@
     "groups_kept_on_one_page": true,
     "source": "sources/binders/OldTimers_Produce_codes.pdf",
     "source_sha256": "6846210817a7f7bffe84bb5f30db75ef1276b203fda53c0256cb77cf037e0672",
-    "sha256": "e23c9bfc5a56812117fb2a9a129cf4846da2a0bf2484b230bf40efa9890b8cd0"
+    "sha256": "259739669ef37e7736feca481ae3387b0a76b01d51737a8f031e34b9ca40924e"
   },
   "original_binder": "sources/binders/Complete_Till_Binder_-_Nov_2025.xlsx",
   "original_binder_sha256": "6b0aeaa153233c5f4917811a3f7a5b2212f7a946a0abede372a31db556ab0f63",
@@ -169,15 +169,15 @@
     "CODE_NOT_IN_ORIGINAL": 188
   },
   "image_status_counts": {
-    "LEGACY_PREAPPROVED_IMAGE": 361,
+    "LEGACY_PREAPPROVED_IMAGE": 360,
     "COUNTERPART_IMAGE_REUSE": 29,
-    "APPROVED_WORKINGLIST_IMAGE": 39,
+    "APPROVED_WORKINGLIST_IMAGE": 40,
     "SUPPLIED_IMAGE_REVIEW": 19,
     "SUPPLIED_AI_CROP_REVIEW": 1
   },
   "embedded_references": 449,
   "missing_or_uncertain_images": 0,
-  "ai_illustrations_embedded": 85,
+  "ai_illustrations_embedded": 84,
   "ai_illustrations_omitted": 0,
   "new_ai_crops_embedded": 1,
   "classification_review_required": 0,
@@ -3405,8 +3405,8 @@
       "internal_relationships_valid": true,
       "exact_text_codes_and_descriptions": true,
       "duplicate_highlights_verified": true,
-      "file_sha256": "fcde675c2aa9bee2f33b24d8a6c5801bfc1c5f5581a8170a1eb0890b492b017b",
-      "file_size_bytes": 25021528,
+      "file_sha256": "002fdaf9d32e8008c975e8dc61da640a1d0d691cfe709533aedf9c46a364aef0",
+      "file_size_bytes": 25013404,
       "bulk_sheets_combined": true,
       "bulk_records_verified": 399,
       "output_sheet_names": [

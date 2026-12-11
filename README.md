@@ -97,7 +97,8 @@ derivatives do not grant production approval, and all other images still need
 individual cutout correction and review.
 `outputs/reports/PRODUCE_CUTOUT_SCREENING_REVIEW.pdf` compares the original
 images with unapproved automated proposals. Some proposals are visibly damaged;
-the screening report does not approve or assign them.
+the screening report does not approve or assign them. It is a historical
+screening snapshot and predates the owner-supplied banana squash photo.
 
 The owner-supplied sheets are retained for review; suitable crops are references, not production image approvals. Newer suitable crops take precedence over older sheet references only for the same exact WorkingList identity; superseded and unselected panels remain in the reference audit. Invalid approved assignments may fall back to a review reference without clearing their validation errors or production gates.
 
@@ -135,7 +136,7 @@ Print the imposed PDF on US Letter paper in landscape orientation, 2-up duplex, 
 
 The build keeps the original complete workbook in `sources/binders/` unchanged. Produce, Bakery, Deli and Bulk updates preserve source values and print layouts; PLUs appear to the left of product descriptions. Standalone “Organic” in product names displays as “Org.” while the “Organics” heading and organic image badges remain unchanged. Bulk exclusions and source identities are recorded separately from cashier content.
 
-Misc Codes keeps its editable entries and adds a clean No Purchase Entry panel below Floral Codes on the same page. The heading, instructions, and barcode are generated without using pixels from the scan. The build preserves `sources/binders/Misc_Codes_No_Purchase_Upload.jpg` as source evidence and verifies that the scan, generated barcode, and rendered binder page decode to `0770974140186`. Check a physical print with the till scanner before use.
+Misc Codes keeps its editable entries, adds the owner-supplied Floral Code **12096 Christmas Tree**, and places a clean No Purchase Entry panel below Floral Codes on the same page. The build refuses conflicting existing codes or names. The heading, instructions, and barcode are generated without using pixels from the scan. The build preserves `sources/binders/Misc_Codes_No_Purchase_Upload.jpg` as source evidence and verifies that the scan, generated barcode, and rendered binder page decode to `0770974140186`. Check a physical print with the till scanner before use.
 
 On the Helpful Conversion page, the build enlarges the Weight Conversions table by 8% without changing its values or the other tables. The original upload is preserved.
 
