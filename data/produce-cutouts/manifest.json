@@ -1888,5 +1888,23 @@
     "plu": "94745",
     "source_display_sha256": "643fd5e81cb5fc91818d6715983d6aec4d42c885d833f5a9c89da01762dbd05e",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "1d0505ec7bcf21e08d61db8b59941242dcbdac9d173437ec875a9b7ccc88937f": {
+    "cutout_sha256": "c02d0932a8721101aa0a02d74f1977d3d18e552b9bbf557e71bff2940927c27a",
+    "plu": "4672",
+    "source_display_sha256": "a3ad021cb4004986d328591ee17fa76557ff81727f87f9b535a858c2164d056f",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "56ec845247b86e548e6d7e2836ef138143ceabc6a6df7849011f8c5c188d5c7a": {
+    "cutout_sha256": "82fffb3c80a42da4b06dfea80a0a6af8e6f8f949c3d37d80d12c6dfb3b2e5d35",
+    "plu": "93029",
+    "source_display_sha256": "218bf8cdf85412f5890c501705b90453f57b8def20933c64242170aa11e2e731",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "d0a809d2534ac7c7d41c6e0898d6d2f1223919ce0e2b7adaba9adddfa772eaf9": {
+    "cutout_sha256": "38bfe43587d66826e9c8dd6c4fb07b936c0b6b2a1166718d3e5474b70c32883b",
+    "plu": "94085",
+    "source_display_sha256": "9caa0c9571ee9e4c605ebca898a6489608098f2aa192cfff39de5fedcc5ca51b",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
