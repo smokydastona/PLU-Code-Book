@@ -1996,5 +1996,11 @@
     "plu": "93127",
     "source_display_sha256": "c261a1e1da1e688c584d6bdc7c047ed5d5fe55474ec0cde5bde888ed66381a5c",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "25c3753a0045cbbe55cfe8f124ac55d108ece73502e245ba9a78c37ce82927f7": {
+    "cutout_sha256": "37f865372c32698154afaf0844a10fe37aa5e3c81c356f9cef221958367888f0",
+    "plu": "4417",
+    "source_display_sha256": "b3bd4c38ebbb52a86175c226aa63c08f4a038016eb9d82dc007a3978109ccddb",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
