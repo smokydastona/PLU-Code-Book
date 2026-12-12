@@ -2098,14 +2098,14 @@
     "plu": "4252",
     "source_display_sha256": "02da666e428e90cd5ce4ddbdeb307889cf6f8a713b775e158bee8afc32809630",
     "status": "REVIEW_ONLY_NOT_APPROVED",
-    "cutout_review": "NEEDS_CORRECTION",
+    "cutout_review": "VISUALLY_REVIEWED",
     "produce_bbox": [
       18,
       30,
       97,
       70
     ],
-    "review_evidence": "The background was removed from the exact owner-approved photograph, but the package remains. A produce-only cutout is still required; photo approval does not approve the derivative."
+    "review_evidence": "Cutout visually compared against the exact owner-approved photograph. The owner specified that the package must remain for the one-pound product; bounds cover the berries for sizing. Photo approval does not approve the derivative for production."
   },
   "3717c9537e5659c55b9aba684f543141482cb772163fbd7161f8fd64a979f068": {
     "cutout_sha256": "bba22d01e152f686832300006100b331b879359b31b3758c9d739094b6135c6b",

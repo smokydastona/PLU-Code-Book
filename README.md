@@ -119,8 +119,8 @@ screening snapshot and predates the owner-supplied banana squash photo.
 inspected current binder images and their exact display checksums. Entries
 absent from that report have not been assessed in this review; recorded
 defects remain unresolved and no record grants production approval. The
-current 450 displayed produce entries have review records: 375 are visually
-reviewed and 75 require correction or identity review. Newly reviewed entries
+current 450 displayed produce entries have review records: 376 are visually
+reviewed and 74 require correction or identity review. Newly reviewed entries
 also record the exact binder-image checksum in their findings. Regeneration or
 changed identities and image bytes require a fresh review.
 
@@ -143,9 +143,10 @@ transparent cutout remains review-only.
 The owner-supplied `Orange_Flesh_melon_4327.jpeg` is approved for PLU 4327,
 named Orange Flesh Melon in the WorkingList; its cutout remains review-only.
 The owner-supplied `Raspberry_4252.jpg` is approved for PLU 4252. Its
-transparent derivative retains the package and needs correction for the
-produce-only cutout requirement; the previous image and cutout are retained in
-the separate assignment audit.
+transparent derivative retains the package as specified by the owner for the
+one-pound product; its sizing bounds cover the berries. The derivative remains
+review-only, and the previous image and cutout are retained in the separate
+assignment audit.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
 `outputs/review-booklets/Produce_Image_Review_Temporary.pdf` from the recorded
