@@ -1257,6 +1257,6 @@
     "cutout_sha256": "08f21a73ac92f9544f3246a811c4bc83111454cfeb6b1b80c58742f11bc496a0",
     "plu": "4408",
     "source_display_sha256": "2eae64232b2d6724533d93b0b6aad9e5dbd6bf4c186d77d781626cee11c82cc5",
-    "status": "APPROVED_OWNER_PHOTO_EXACT_WORKINGLIST"
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
