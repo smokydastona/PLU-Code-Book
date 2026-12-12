@@ -1330,5 +1330,71 @@
     "plu": "4598",
     "source_display_sha256": "3b6ebae560f32ae06a32b391651fec100caff38821f0d01619494ac14f7ebb11",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "c4d0d2b4e7fe5f9cd52e986644494921d18643db86b76884acea60295d7f0692": {
+    "cutout_sha256": "323d2dac286f91d523d2758ee721cb65acee50b94bfcef2430aeb933d76ab89a",
+    "plu": "4422",
+    "source_display_sha256": "6e6cee4728cdf79ec64611dfd3183f37d540d553d5e506b33381559ea5fa7ff6",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "935af25396fa9b02a3bd59a6d0318b8fd36493468359c3a2b8855655e1a3fd28": {
+    "cutout_sha256": "4a443bd9e735ec9f8648084134a60b3e1028649562426787f093a89be62d2d6a",
+    "plu": "4706",
+    "source_display_sha256": "de45f7e2d58c14e706453e169398867ea5d8112839ae2019af476bed1ee8c339",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "d34c39114861e8a688d7e7b367e539a9a642ff4991a41b066b49da378bce0c06": {
+    "cutout_sha256": "62a672db9ba160106fd24d1189a8b0cd61e6f58b6a9368d4643f3b45b1d96e18",
+    "plu": "4678",
+    "source_display_sha256": "5aadb26c75611b3858ca8951bc537f267ffd4b9a34d2d2495d8bcd693d0cdee3",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "c34ad2cb5f7a4ac07688022d8cac402f6c8c3683ec81a3491f2086bf0043307c": {
+    "cutout_sha256": "c0f805077bad8d716b3a006af307bc318d173d850e91b50062195d1b5246db8f",
+    "plu": "4040",
+    "source_display_sha256": "50a3981d34d01d9d07ecf52b113c2da23d5b195a61e89f5ff22b9824ec7624bd",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "6f4db4c750341628eb9b96fde6f691e92f88ef716981d1bc6c4c80f6956ed6fa": {
+    "cutout_sha256": "beb917f7a2b2388a4314a9b22a147f9c121cfb331bb84f648008050f6a929e53",
+    "plu": "3129",
+    "source_display_sha256": "9a52ea1ef7c9c37187ff87bea2d60fda8b261146df1502d73d1b7365b96c637d",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "c579b4efef1373780058d494c9941f7cd6ad8e5f49ef0a98681c8b5f876e3cd3": {
+    "cutout_sha256": "ec0f2fae1e45a6d453ef2dba138d72fef3f4eef1175c353b492f06d1d848dc2b",
+    "plu": "4083",
+    "source_display_sha256": "5e7fd7286c1f291d4e7371c2e1aa864067ddd19b5a4cb5f9e39e7e909dd53b65",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "df07cba84598645e44427aadde161e4b3b1a8252ff9dcc227aeced9bbfe58b28": {
+    "cutout_sha256": "dfaa05fcbb6cb23fcce00fcc06e1f253e6799060b5aee0e98d39929281a1bd6d",
+    "plu": "4436",
+    "source_display_sha256": "932cbd5128e3c9e3adf24e352339b104242fa02c0309a6f1e24cd93a813077bc",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "a1cd22bd6ed7a0f04bdf5257782e1faa34cf98ba5f5ed31321912e9cec500f6f": {
+    "cutout_sha256": "3c543d19cefc09e37a31d37012a6f977edd77947647d3b85508748d9c535e7df",
+    "plu": "4734",
+    "source_display_sha256": "18df09eb9963637022664c433358669d8304b5c767c8d3dfbb114df6e89a5295",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "f36c9659df44a80af18fff7c862ad6ea5c1a5349d736a371c4aae27b1c5c88bb": {
+    "cutout_sha256": "f0a4a968f4746e5b3fb4254dc63ac5331bb812c1aca6b8295c3c615d44df4c6a",
+    "plu": "4476",
+    "source_display_sha256": "bf219d809c4420d820a0643800530eab9fa01a80212ea016ceb7f8b3e8306399",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "c5411e73c304bab2e87368c4e99ff620ae7935e2defe99b09883e6df8406332e": {
+    "cutout_sha256": "592567c23681db3942c5a12f180b4aa1f997f37c26a7f0bd91b9150b7be55e62",
+    "plu": "4090",
+    "source_display_sha256": "cb7bdf662e960ea4dd8b4b4eae0edf2aa57a0b8461c999d581c11f7bf6e1a4e9",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "e468f2fbced636c58179b6c2578008ff44c7b0907a6422e2255eaa8908e2ec81": {
+    "cutout_sha256": "e7cb982f7241be6aa36741bcf8c6779d9863d6b950bc7d00d4144425c43ac1ea",
+    "plu": "4750",
+    "source_display_sha256": "cc28158bc6c86fa3f3a9b700e431b01b3c1cab188f9b33c78980cd16d7fe93ba",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
