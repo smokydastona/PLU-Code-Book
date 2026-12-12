@@ -1972,5 +1972,11 @@
     "plu": "4159",
     "source_display_sha256": "6933e0fb60af59c330d63a4ff7b0815e4ffd021a28a31656943e51a18b0833c2",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "f129533657a7d623368203defab6f2a3e885e8d8f193b4539f277880ab33e4e0": {
+    "cutout_sha256": "fc433fa79065ae2bc022581cd344d06dba979f2d45c76959d63fb766b20425fa",
+    "plu": "4258",
+    "source_display_sha256": "6fc2e9599ce26bf0d690254a83d53f73a808fd6c8ed15d3cb1f34a12078c595d",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
