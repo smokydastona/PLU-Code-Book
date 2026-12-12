@@ -1954,5 +1954,23 @@
     "plu": "94045",
     "source_display_sha256": "cb3b236404d25431f42d88bb0ae67910d5fb70e510450d41eb9ca3bdd67689ed",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "cc3c4d0e37bde64efcb713174b4286fa8f3bedfcd56568e98cdc384e3b76a78b": {
+    "cutout_sha256": "cadec13cfd2652ee1cdc41fce263a3536143d18abfe4abea328e220ddb5bcd61",
+    "plu": "94648",
+    "source_display_sha256": "587e16a53827152d7c5ee47de3c173ece7c1fbb4d2b39874887d6e846ab5778a",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "f05f37d3982f0277cb7d7eb67ca44a0993c264f8dbb30f8f98dd658ddd80ad5a": {
+    "cutout_sha256": "3f863a0f3c75fda9457463aea90d75bbd6e5cd4917e5b894b97a20ad4d7fecb0",
+    "plu": "4458",
+    "source_display_sha256": "119cb6365386f177ffe8031c235b7df1f7eb48d6e375fb4bf1a1ed2ac146b513",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "e062ca483b418cf37b53d90cc05745d4262706f174d017308834c7fdfe92ac17": {
+    "cutout_sha256": "a395799fe5ca2dcc6f6961a279d56975a18d48db7aa4fe7525341965b6c51e9f",
+    "plu": "4159",
+    "source_display_sha256": "6933e0fb60af59c330d63a4ff7b0815e4ffd021a28a31656943e51a18b0833c2",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
