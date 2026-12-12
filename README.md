@@ -102,6 +102,12 @@ screening snapshot and predates the owner-supplied banana squash photo.
 
 The owner-supplied sheets are retained for review; suitable crops are references, not production image approvals. Newer suitable crops take precedence over older sheet references only for the same exact WorkingList identity; superseded and unselected panels remain in the reference audit. Invalid approved assignments may fall back to a review reference without clearing their validation errors or production gates.
 
+The original uploads in `data/review-references/owner-upload-2026-12-12/`
+include owner-requested Hass avocado (4225 and 94225) and radish bunch
+(4089 and 94089) photos. The radish photo includes the leaves. The Serrano
+pepper upload is retained as a reference pending an exact assignment decision.
+These originals alone do not change the current binder or its review status.
+
 Run `python tools/build_temporary_produce_review.py` to refresh the single
 `outputs/review-booklets/Produce_Image_Review_Temporary.pdf` from the recorded
 image screening decisions. It excludes verified prior exact-image approvals,
