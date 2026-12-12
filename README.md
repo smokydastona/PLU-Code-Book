@@ -89,7 +89,7 @@ and derivative checksums. Transparency alone or an automatic mask is not proof
 of a correct cutout. Review packages remain available and must not be used as
 production binders.
 
-The 120 review-only cutouts in `data/produce-cutouts/` replace selected
+The 125 review-only cutouts in `data/produce-cutouts/` replace selected
 display images in new review builds. Their manifest pins both the exact working
 identity and the previously generated display image bytes; changed or missing
 identities and altered source or cutout bytes stop the build for review. These
