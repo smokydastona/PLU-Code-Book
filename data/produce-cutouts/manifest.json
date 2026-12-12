@@ -2026,5 +2026,17 @@
     "plu": "4346",
     "source_display_sha256": "8f7379fb275d71cab147ebd3f44eeaba871aaa5170d18bb5eb114c27b0850d20",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "285475f09736a167515ac16ab2f8fe3683c41970e7300f28e92478be21baff39": {
+    "cutout_sha256": "38ac5532cd43a972905e6cad43281142236e83a4ac51a70a563e3f34017841c9",
+    "plu": "4319",
+    "source_display_sha256": "f8308323e814a4d094bab0f51db454d12efa5f90644cd3a8b750470eaa8b6059",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "42e3eeb2ae96302f9698a34a92cc8260f127d0d466a3e33d516510755712fae5": {
+    "cutout_sha256": "38ac5532cd43a972905e6cad43281142236e83a4ac51a70a563e3f34017841c9",
+    "plu": "4049",
+    "source_display_sha256": "f8308323e814a4d094bab0f51db454d12efa5f90644cd3a8b750470eaa8b6059",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
