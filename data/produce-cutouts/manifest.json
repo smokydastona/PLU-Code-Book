@@ -162,7 +162,7 @@
     "status": "REVIEW_ONLY_NOT_APPROVED"
   },
   "1cb1db65761f0aad58e29adc9960bfadadeebed25555b680cb7e647e4bfd46c9": {
-    "cutout_sha256": "d66d5ed40e6cf4f4484c808557b6f0cafe78e3c46f506dd0d1c051568cb383ff",
+    "cutout_sha256": "73c5482836462cf9457dc57bd039977759e01f051744bbea5c81a0e48b568990",
     "plu": "4764",
     "source_display_sha256": "17fb6e662da5f2c2879535f2c1fadd964468f6bff28d53311af04694d8156561",
     "status": "REVIEW_ONLY_NOT_APPROVED"
@@ -1200,7 +1200,7 @@
     "status": "REVIEW_ONLY_NOT_APPROVED"
   },
   "ec3fc9e46ed357d1b8a78f771f18a53277ef022ca9f73224ed37109343dc1a0a": {
-    "cutout_sha256": "93c01b84513fac826134dc45ddc09cfa2fc4a14d91d3e9ddc8ce425fdfedc4d1",
+    "cutout_sha256": "b6ce6284753522ab4215e12508391e211aab93d5636fa2e8927d26fa88ce5cb7",
     "plu": "94764",
     "source_display_sha256": "3ce2839921ee3306e0ddeecc57bd210076380af798d4d42c68b899ac2f1840f7",
     "status": "REVIEW_ONLY_NOT_APPROVED"
