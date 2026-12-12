@@ -53,7 +53,16 @@ def approve(root, source_id, candidate, book, section, source_sha, evidence,
         reference = assignments[reuse_from]
         if organic(counterpart) or reference["book"] != book:
             raise ValueError("reuse counterpart must be conventional and in the same booklet")
-        if not matching_product(item, counterpart):
+        previous = assignments.get(source_id, {})
+        approved_variant = (
+            previous.get("reuse_name_variant_approved") is True
+            and previous.get("reuse_from_source_id") == reuse_from
+            and not item.get("source_record_changed", False)
+            and not counterpart.get("source_record_changed", False)
+            and (previous.get("reviewed_plu"), previous.get("reviewed_product")) ==
+                (item["plu"], item["name"])
+        )
+        if not matching_product(item, counterpart) and not approved_variant:
             raise ValueError("reuse counterpart must identify the same product")
         if image_fingerprint(io.BytesIO(original_image(root, reference))) != image_fingerprint(io.BytesIO(content)):
             raise ValueError("reuse counterpart has a different original photograph")
@@ -102,6 +111,8 @@ def approve(root, source_id, candidate, book, section, source_sha, evidence,
         production_status="APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
         provenance=provenance, reuse_from_source_id=reuse_from,
     )
+    if reuse_from and approved_variant:
+        assignments[source_id]["reuse_name_variant_approved"] = True
     saved = json.loads(registry.read_text(encoding="utf-8"))
     saved["assignments"] = list(assignments.values())
     if hashlib.sha256((root / "sources/plu/PickList.xml").read_bytes()).hexdigest() != source_sha:

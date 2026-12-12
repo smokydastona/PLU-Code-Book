@@ -106,7 +106,9 @@ The original uploads in `data/review-references/owner-upload-2026-12-12/`
 include owner-requested Hass avocado (4225 and 94225) and radish bunch
 (4089 and 94089) photos. The radish photo includes the leaves. The Serrano
 pepper upload is retained as a reference pending an exact assignment decision.
-These originals alone do not change the current binder or its review status.
+The four specified identities have exact-image assignments; the 280-pixel
+radish remains a quality warning, not an upscaled source. Publication remains
+subject to the full catalogue and cutout review gates.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
 `outputs/review-booklets/Produce_Image_Review_Temporary.pdf` from the recorded

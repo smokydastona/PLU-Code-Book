@@ -3663,20 +3663,37 @@
       "source_id": "5b144926fd8411b3a160d0f32464bcbc570b5ca4499d5d685128c0983c31e816"
     },
     {
+      "source_id": "4aaeade6ec18c9da6e10254e60652e8876e2ef6876a4a6e1125e8771b77fab97",
       "book": "Vegetable",
       "section": "Root Vegetables",
-      "image": "data/images/Vegetable/0355_4089.jpg",
+      "image": "data/images/approved/b678ebae2350eef10a2bbdce5fb126d6706c45d21a9dbebbfb0527895f9e6bf9.png",
       "image_mode": "PHOTO",
       "reviewed_plu": "4089",
       "reviewed_product": "Radish Bunch Red",
+      "working_source_ids": [
+        "4aaeade6ec18c9da6e10254e60652e8876e2ef6876a4a6e1125e8771b77fab97"
+      ],
+      "working_decision_id": "",
+      "image_sha256": "b678ebae2350eef10a2bbdce5fb126d6706c45d21a9dbebbfb0527895f9e6bf9",
+      "photographic_origin": "VERIFIED_PHOTO",
       "visual_approval_status": "APPROVED",
-      "photographic_origin": "NOT_VERIFIED",
-      "rights_verification_status": "NOT_VERIFIED",
-      "provenance": {},
-      "legacy_entry_idx": "355",
-      "migration_note": "Existing visual verdict preserved; original source/rights not verified.",
-      "image_sha256": "4141b3eaafb25b80e6411bf534dd18bc59f99e799d3ca0d5bdac5597eee63a58",
-      "source_id": "4aaeade6ec18c9da6e10254e60652e8876e2ef6876a4a6e1125e8771b77fab97"
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Owner",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-12/Radish_bunch.png",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "Owner requested this supplied photo for PLU 4089 / Radish Bunch Red.",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Original 280x280 image composited onto white without resizing; radish leaves retained.",
+        "rights_evidence": "Owner stated that they own these photos and requested their use for the specified avocado and radish identities."
+      },
+      "reuse_from_source_id": ""
     },
     {
       "book": "Fruit",
@@ -7354,25 +7371,36 @@
       "source_id": "1fe0e93c516794abe24bb30e836096f44922630662624bfdf573f52bce5196c5"
     },
     {
+      "source_id": "2c4244ccb935fa994ff658737a7814ae28c4754af762bdae0b6d2e524629e996",
       "book": "Vegetable",
       "section": "Organic Vegetables",
-      "image": "data/images/Vegetable/0564_94089.png",
+      "image": "data/images/approved/b678ebae2350eef10a2bbdce5fb126d6706c45d21a9dbebbfb0527895f9e6bf9-2c4244ccb935fa994ff658737a7814ae28c4754af762bdae0b6d2e524629e996.png",
       "image_mode": "PHOTO",
       "reviewed_plu": "94089",
       "reviewed_product": "Organic Radish Bunch",
+      "working_source_ids": [
+        "2c4244ccb935fa994ff658737a7814ae28c4754af762bdae0b6d2e524629e996"
+      ],
+      "working_decision_id": "",
+      "image_sha256": "b678ebae2350eef10a2bbdce5fb126d6706c45d21a9dbebbfb0527895f9e6bf9",
+      "photographic_origin": "VERIFIED_PHOTO",
       "visual_approval_status": "APPROVED",
-      "photographic_origin": "NOT_VERIFIED",
-      "rights_verification_status": "NOT_VERIFIED",
-      "provenance": {},
-      "legacy_entry_idx": "564",
-      "migration_note": "Existing visual verdict preserved; original source/rights not verified.",
-      "legacy_organic_original": {
-        "source_document": "sources/visual/VEGETABLE_VISUAL_PLU_BOOKLET_CORRECTED.docx",
-        "source_member": "word/media/image48.jpg",
-        "original_sha256": "4141b3eaafb25b80e6411bf534dd18bc59f99e799d3ca0d5bdac5597eee63a58"
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Owner",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-12/Radish_bunch.png",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "Owner requested this supplied photo for PLU 94089 / Organic Radish Bunch.",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Original 280x280 image composited onto white without resizing; radish leaves retained.",
+        "rights_evidence": "Owner stated that they own these photos and requested their use for the specified avocado and radish identities."
       },
-      "image_sha256": "4141b3eaafb25b80e6411bf534dd18bc59f99e799d3ca0d5bdac5597eee63a58",
-      "source_id": "2c4244ccb935fa994ff658737a7814ae28c4754af762bdae0b6d2e524629e996",
       "reuse_from_source_id": "4aaeade6ec18c9da6e10254e60652e8876e2ef6876a4a6e1125e8771b77fab97",
       "reuse_name_variant_approved": true
     },
@@ -10325,20 +10353,37 @@
       "reuse_from_source_id": "bc7927c8518bcf8098e0e862ece0ec4755e46a2885e60fa42862da09e632f443"
     },
     {
+      "source_id": "5bcc5b13c1fe769cc6c08327c00b03d04d32b565810c07994a91279f5b31ca9a",
       "book": "Fruit",
       "section": "Tropical Fruit",
-      "image": "data/images/Fruit/0142_4225.jpg",
+      "image": "data/images/approved/c20789783f692a9241bbbbc3d656d50992a6caeab3dcf8f386327b1053e8b134.jpg",
       "image_mode": "PHOTO",
       "reviewed_plu": "4225",
       "reviewed_product": "Avocado Large Hass",
-      "visual_approval_status": "NOT_APPROVED",
-      "photographic_origin": "NOT_VERIFIED",
-      "rights_verification_status": "NOT_VERIFIED",
-      "provenance": {},
-      "legacy_entry_idx": "142",
-      "migration_note": "Existing visual verdict preserved; original source/rights not verified.",
-      "image_sha256": "d98c1fa5821b15d86f4862a7c0c0a3d44fe5800a6728ca28a5b83243bbee1f90",
-      "source_id": "5bcc5b13c1fe769cc6c08327c00b03d04d32b565810c07994a91279f5b31ca9a"
+      "working_source_ids": [
+        "5bcc5b13c1fe769cc6c08327c00b03d04d32b565810c07994a91279f5b31ca9a"
+      ],
+      "working_decision_id": "",
+      "image_sha256": "c20789783f692a9241bbbbc3d656d50992a6caeab3dcf8f386327b1053e8b134",
+      "photographic_origin": "VERIFIED_PHOTO",
+      "visual_approval_status": "APPROVED",
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Owner",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-12/Hass_Avocado.jpg",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "Owner requested this supplied photo for PLU 4225 / Avocado Large Hass.",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Original photograph unchanged",
+        "rights_evidence": "Owner stated that they own these photos and requested their use for the specified avocado and radish identities."
+      },
+      "reuse_from_source_id": ""
     },
     {
       "book": "Non-produce",
@@ -10431,25 +10476,36 @@
       "source_id": "22a452eb045d6bdf739074e6ee440f494868fa206b45eb8dc638b98046b558ca"
     },
     {
+      "source_id": "435be7b9146ed30473a7436bf9b8db9c2e1779e01875715434dcee5c98345978",
       "book": "Fruit",
       "section": "Organic Fruit",
-      "image": "data/images/Fruit/0213_94225.png",
+      "image": "data/images/approved/c20789783f692a9241bbbbc3d656d50992a6caeab3dcf8f386327b1053e8b134-435be7b9146ed30473a7436bf9b8db9c2e1779e01875715434dcee5c98345978.jpg",
       "image_mode": "PHOTO",
       "reviewed_plu": "94225",
       "reviewed_product": "Organic Avocado Large Hass",
-      "visual_approval_status": "NOT_APPROVED",
-      "photographic_origin": "NOT_VERIFIED",
-      "rights_verification_status": "NOT_VERIFIED",
-      "provenance": {},
-      "legacy_entry_idx": "213",
-      "migration_note": "Existing visual verdict preserved; original source/rights not verified.",
-      "legacy_organic_original": {
-        "source_document": "sources/visual/FRUIT_VISUAL_PLU_BOOKLET_CORRECTED.docx",
-        "source_member": "word/media/image81.jpg",
-        "original_sha256": "d98c1fa5821b15d86f4862a7c0c0a3d44fe5800a6728ca28a5b83243bbee1f90"
+      "working_source_ids": [
+        "435be7b9146ed30473a7436bf9b8db9c2e1779e01875715434dcee5c98345978"
+      ],
+      "working_decision_id": "",
+      "image_sha256": "c20789783f692a9241bbbbc3d656d50992a6caeab3dcf8f386327b1053e8b134",
+      "photographic_origin": "VERIFIED_PHOTO",
+      "visual_approval_status": "APPROVED",
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Owner",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-12/Hass_Avocado.jpg",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "Owner requested this supplied photo for PLU 94225 / Organic Avocado Large Hass.",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Original photograph unchanged",
+        "rights_evidence": "Owner stated that they own these photos and requested their use for the specified avocado and radish identities."
       },
-      "image_sha256": "d98c1fa5821b15d86f4862a7c0c0a3d44fe5800a6728ca28a5b83243bbee1f90",
-      "source_id": "435be7b9146ed30473a7436bf9b8db9c2e1779e01875715434dcee5c98345978",
       "reuse_from_source_id": "5bcc5b13c1fe769cc6c08327c00b03d04d32b565810c07994a91279f5b31ca9a"
     },
     {

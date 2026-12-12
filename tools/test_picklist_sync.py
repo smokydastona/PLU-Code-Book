@@ -1070,6 +1070,31 @@ class PickListSyncChecks(unittest.TestCase):
         self.assertTrue(all("DUPLICATE_IMAGE_REUSE_REVIEW" not in row["blockers"] for row in rows))
         self.assertEqual(reconcile(self.root, self.output)[3]["status"], "READY_TO_BUILD")
 
+    def test_existing_exact_owner_approved_name_variant_can_reuse_replacement(self):
+        self.write_source([("4089", "Radish Bunch Red", True),
+                           ("94089", "Organic Radish Bunch", True)])
+        items, _ = read_picklist(self.source)
+        self.items = items
+        self.register_current_source(items)
+        variant = self.approved_assignment(items[1])
+        variant.update(reuse_from_source_id=items[0]["source_id"],
+                       reuse_name_variant_approved=True)
+        self.write_assignments([variant])
+        rebuild_working_list(self.root, self.output)
+        self.candidate_metadata()
+        approve(self.root, items[0]["source_id"], self.image, "Fruit", "Apples",
+                self.digest, "Reviewed photo and rights")
+        metadata_path = self.image.with_suffix(".png.json")
+        metadata = json.loads(metadata_path.read_text())
+        metadata.update(plu=items[1]["plu"], product=items[1]["name"])
+        metadata_path.write_text(json.dumps(metadata))
+        approve(self.root, items[1]["source_id"], self.image, "Fruit", "Apples",
+                self.digest, "Reviewed organic reuse and rights",
+                reuse_from=items[0]["source_id"], replace=True)
+        assignment = read_assignments(self.root / "data/picklist_assignments.json")[items[1]["source_id"]]
+        self.assertTrue(assignment["reuse_name_variant_approved"])
+        self.assertEqual(assignment["reuse_from_source_id"], items[0]["source_id"])
+
     def test_approval_rejects_reuse_for_a_different_product(self):
         self.write_source([
             ("03283", "Honeycrisp Apple", True), ("903283", "Organic Banana", True),
