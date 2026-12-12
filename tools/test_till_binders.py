@@ -1369,17 +1369,95 @@ class TillBinderChecks(unittest.TestCase):
         path.write_bytes(cutout)
         manifest_path = directory / "manifest.json"
         manifest = {source_id: {"source_display_sha256": sha(cutout),
-                                "cutout_sha256": sha(cutout)}}
+                                "cutout_sha256": sha(cutout),
+                                "cutout_review": "VISUALLY_REVIEWED",
+                                "produce_bbox": [1, 1, 8, 8]}}
         manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
-        self.assertEqual(apply_cutout_derivatives(self.root, {source_id: cutout})[source_id],
-                         cutout)
+        result = apply_cutout_derivatives(self.root, {source_id: cutout})[source_id]
+        with Image.open(io.BytesIO(result)) as image:
+            self.assertEqual(image.size, (380, 380))
+            self.assertEqual(image.mode, "RGBA")
+            self.assertEqual(image.getpixel((0, 0))[3], 0)
+        with self.assertRaisesRegex(ValueError, "no pinned cutout"):
+            apply_cutout_derivatives(self.root, {source_id: cutout, "b" * 64: cutout})
         with self.assertRaisesRegex(ValueError, "no longer displayed"):
             apply_cutout_derivatives(self.root, {})
         with self.assertRaisesRegex(ValueError, "source image changed"):
             apply_cutout_derivatives(self.root, {source_id: b"changed"})
+        manifest[source_id]["cutout_review"] = "NEEDS_CORRECTION"
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "visual review required"):
+            apply_cutout_derivatives(self.root, {source_id: cutout})
+        manifest[source_id]["cutout_review"] = "VISUALLY_REVIEWED"
+        manifest[source_id]["produce_bbox"] = [0, 0, 100, 100]
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "bounding box required"):
+            apply_cutout_derivatives(self.root, {source_id: cutout})
         path.write_bytes(b"changed")
         with self.assertRaisesRegex(ValueError, "cutout image changed"):
             apply_cutout_derivatives(self.root, {source_id: cutout})
+
+    def test_cutouts_scale_produce_not_padding_or_badge(self):
+        directory = self.root / "data/produce-cutouts"
+        directory.mkdir(parents=True)
+        records, originals = {}, {}
+        for source_id, box, badge in (("a" * 64, (30, 30, 70, 50), False),
+                                      ("b" * 64, (30, 30, 50, 70), True)):
+            image = Image.new("RGBA", (100, 100))
+            for x in range(box[0], box[2]):
+                for y in range(box[1], box[3]):
+                    image.putpixel((x, y), (0, 180, 0, 255))
+            if badge:
+                for x in range(20, 25):
+                    for y in range(20, 25):
+                        image.putpixel((x, y), (255, 0, 255, 255))
+            buffer = io.BytesIO()
+            image.save(buffer, format="PNG")
+            content = buffer.getvalue()
+            (directory / f"{source_id}.png").write_bytes(content)
+            originals[source_id] = content
+            records[source_id] = {"source_display_sha256": sha(content), "cutout_sha256": sha(content),
+                                  "cutout_review": "VISUALLY_REVIEWED", "produce_bbox": list(box)}
+        (directory / "manifest.json").write_text(json.dumps(records), encoding="utf-8")
+        results = apply_cutout_derivatives(self.root, originals)
+        for content in results.values():
+            with Image.open(io.BytesIO(content)) as image:
+                green = Image.new("L", image.size)
+                green.putdata([255 if g > 150 and a >= 128 else 0
+                               for r, g, b, a in image.get_flattened_data()])
+                bounds = green.getbbox()
+                self.assertAlmostEqual(max(bounds[2] - bounds[0], bounds[3] - bounds[1]), 300, delta=3)
+        with Image.open(io.BytesIO(results["b" * 64])) as image:
+            self.assertGreater(sum(1 for r, g, b, a in image.get_flattened_data()
+                                   if r > 200 and g < 50 and b > 200 and a > 0), 0)
+        records["b" * 64]["produce_bbox"] = [30, 30, 31, 31]
+        (directory / "manifest.json").write_text(json.dumps(records), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "do not fit"):
+            apply_cutout_derivatives(self.root, originals)
+        rows = [dict(source_id=source_id, plu=str(index), name="Apple", duplicate_count=1,
+                     display_section="A", display_group="Apples")
+                for index, source_id in enumerate(results)]
+        workbook_bytes, _, _ = quick_sheet(rows, results, True)
+        workbook = load_workbook(io.BytesIO(workbook_bytes))
+        try:
+            for picture in workbook["Produce"]._images:
+                self.assertEqual((picture.anchor.ext.cx, picture.anchor.ext.cy),
+                                 (38 * 9525, 38 * 9525))
+        finally:
+            workbook.close()
+        if shutil.which("soffice"):
+            import pymupdf
+
+            path = self.root / "cutout-sizing.xlsx"
+            path.write_bytes(workbook_bytes)
+            subprocess.run(["soffice", "-env:UserInstallation=" + (self.root / "lo-size").as_uri(),
+                            "--headless", "--convert-to", "pdf", "--outdir", str(self.root),
+                            str(path)], check=True, capture_output=True, timeout=120)
+            with pymupdf.open(path.with_suffix(".pdf")) as document:
+                bounds = [pymupdf.Rect(image["bbox"]) for image in document[0].get_image_info()]
+                self.assertEqual(len(bounds), 2)
+                self.assertAlmostEqual(bounds[0].width, bounds[1].width, places=2)
+                self.assertAlmostEqual(bounds[0].height, bounds[1].height, places=2)
 
     @unittest.skipUnless(shutil.which("soffice"), "LibreOffice Calc is required")
     def test_transparent_produce_background_prints_as_the_green_row(self):

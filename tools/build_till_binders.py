@@ -82,6 +82,8 @@ LINES = 20
 PAGE_ROWS = LINES + 3
 PRODUCE_ROW_HEIGHT = 31
 PRODUCE_IMAGE_BOX = (54, 38)
+PRODUCE_CUTOUT_SIDE = 30
+PRODUCE_CUTOUT_CANVAS = 380
 BULK_SHEETS = ("Bulk", "Bulk (2)", "Bulk (3)", "Bulk (4)")
 STRETCH_SOURCE = Path("sources/binders/Time_To_Stretch.jpg")
 STRETCH_SHEET = "Time To Stretch"
@@ -233,12 +235,16 @@ def workbook_photo_copy(content):
 
 def apply_cutout_derivatives(root, photo_images):
     manifest_path = root / "data/produce-cutouts/manifest.json"
-    if not manifest_path.exists():
-        return photo_images
+    if not manifest_path.is_file():
+        raise ValueError(f"{manifest_path}: cutout manifest is required")
     records = json.loads(manifest_path.read_text(encoding="utf-8"))
     if not isinstance(records, dict):
         raise ValueError(f"{manifest_path}: expected a mapping of product identities")
-    result = dict(photo_images)
+    missing = sorted(set(photo_images) - set(records))
+    if missing:
+        raise ValueError(f"{len(missing)} displayed images have no pinned cutout; review required: "
+                         + ", ".join(missing))
+    result = {}
     for source_id, record in records.items():
         if not re.fullmatch(r"[0-9a-f]{64}", source_id) or not isinstance(record, dict):
             raise ValueError(f"{manifest_path}: invalid cutout record {source_id!r}")
@@ -256,7 +262,33 @@ def apply_cutout_derivatives(root, photo_images):
             with Image.open(io.BytesIO(photo_images[source_id])) as original:
                 if image.size != original.size:
                     raise ValueError(f"cutout size changed for {source_id}")
-        result[source_id] = content
+            if record.get("cutout_review") != "VISUALLY_REVIEWED":
+                raise ValueError(f"cutout visual review required for {source_id}")
+            box = record.get("produce_bbox")
+            if (not isinstance(box, list) or len(box) != 4 or
+                    any(type(value) is not int for value in box) or
+                    not (0 <= box[0] < box[2] <= image.width and
+                         0 <= box[1] < box[3] <= image.height)):
+                raise ValueError(f"reviewed produce bounding box required for {source_id}")
+            if image.getchannel("A").crop(tuple(box)).getbbox() is None:
+                raise ValueError(f"empty produce bounding box for {source_id}")
+            alpha_box = image.getchannel("A").getbbox()
+            scale = (PRODUCE_CUTOUT_CANVAS * PRODUCE_CUTOUT_SIDE /
+                     min(PRODUCE_IMAGE_BOX) /
+                     max(box[2] - box[0], box[3] - box[1]))
+            width = round((alpha_box[2] - alpha_box[0]) * scale)
+            height = round((alpha_box[3] - alpha_box[1]) * scale)
+            if not (0 < width <= PRODUCE_CUTOUT_CANVAS and 0 < height <= PRODUCE_CUTOUT_CANVAS):
+                raise ValueError(f"cutout and badge do not fit the image box for {source_id}")
+            cropped = image.crop(alpha_box).resize((width, height), Image.Resampling.LANCZOS)
+            canvas = Image.new("RGBA", (PRODUCE_CUTOUT_CANVAS, PRODUCE_CUTOUT_CANVAS))
+            canvas.alpha_composite(cropped, ((PRODUCE_CUTOUT_CANVAS - width) // 2,
+                                             (PRODUCE_CUTOUT_CANVAS - height) // 2))
+            if canvas.getchannel("A").getextrema()[0] != 0:
+                raise ValueError(f"normalized cutout has no transparent background for {source_id}")
+            output = io.BytesIO()
+            canvas.save(output, format="PNG", optimize=True)
+            result[source_id] = output.getvalue()
     return result
 
 
@@ -2441,9 +2473,7 @@ def quick_sheet(rows, images, with_photos, title="PRODUCE"):
             content = images.get(row["source_id"])
             if content:
                 picture = ExcelImage(io.BytesIO(content))
-                factor = min(PRODUCE_IMAGE_BOX[0] / picture.width, PRODUCE_IMAGE_BOX[1] / picture.height)
-                picture.width *= factor
-                picture.height *= factor
+                picture.width = picture.height = min(PRODUCE_IMAGE_BOX)
                 sheet.add_image(picture, photo.coordinate)
         coordinates.append(dict(
             source_id=row["source_id"], plu=row["plu"], product=display_name,

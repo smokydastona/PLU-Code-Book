@@ -86,15 +86,27 @@ outputs are not verified to meet this requirement. Production packaging is
 therefore unconditionally blocked until cutouts are corrected and a review gate
 verifies each displayed derivative against its exact product identity and source
 and derivative checksums. Transparency alone or an automatic mask is not proof
-of a correct cutout. Review packages remain available and must not be used as
+of a correct cutout. Previously generated review packages must not be used as
 production binders.
 
-The 340 review-only cutouts in `data/produce-cutouts/` replace selected
-display images in new review builds. Their manifest pins both the exact working
-identity and the previously generated display image bytes; changed or missing
-identities and altered source or cutout bytes stop the build for review. These
-derivatives do not grant production approval, and all other images still need
-individual cutout correction and review.
+New binder builds require a visually reviewed cutout for every image they
+display. `data/produce-cutouts/manifest.json` pins each exact working identity,
+source display checksum and cutout checksum. Each record must also contain
+`"cutout_review": "VISUALLY_REVIEWED"` and `produce_bbox`, the visually
+reviewed `[left, top, right, bottom]` pixel bounds of the produce itself in
+the cutout PNG (excluding the organic badge). Bounds use an exclusive right
+and bottom edge. Review must check the actual produce, background and badge
+against the exact source and identity; transparency alone does not qualify.
+The build scales the longest side of these bounds to 30 pixels on the workbook
+page, preserving aspect ratio, and retains the badge and transparency inside a
+38-pixel square. It fails if the full cutout and badge cannot fit. These
+derivatives do not grant production approval.
+
+The existing manifest lacks the required reviewed bounds and review fields,
+and does not cover every displayed image. New binder regeneration is blocked
+until those records are completed and the images requiring correction are
+reviewed. Existing outputs predate this sizing requirement and must not be
+treated as conforming; they remain intact while regeneration is blocked.
 `outputs/reports/PRODUCE_CUTOUT_SCREENING_REVIEW.pdf` compares the original
 images with unapproved automated proposals. Some proposals are visibly damaged;
 the screening report does not approve or assign them. It is a historical
@@ -103,8 +115,8 @@ screening snapshot and predates the owner-supplied banana squash photo.
 inspected current binder images and their exact display checksums. Entries
 absent from that report have not been assessed in this review; recorded
 defects remain unresolved and no record grants production approval. The
-current 450 displayed produce entries have review records: 367 are visually
-reviewed and 83 require correction or identity review. Newly reviewed entries
+current 450 displayed produce entries have review records: 375 are visually
+reviewed and 75 require correction or identity review. Newly reviewed entries
 also record the exact binder-image checksum in their findings. Regeneration or
 changed identities and image bytes require a fresh review.
 
