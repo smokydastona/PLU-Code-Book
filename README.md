@@ -89,7 +89,7 @@ and derivative checksums. Transparency alone or an automatic mask is not proof
 of a correct cutout. Review packages remain available and must not be used as
 production binders.
 
-The 210 review-only cutouts in `data/produce-cutouts/` replace selected
+The 211 review-only cutouts in `data/produce-cutouts/` replace selected
 display images in new review builds. Their manifest pins both the exact working
 identity and the previously generated display image bytes; changed or missing
 identities and altered source or cutout bytes stop the build for review. These
@@ -103,8 +103,8 @@ screening snapshot and predates the owner-supplied banana squash photo.
 inspected current binder images and their exact display checksums. Entries
 absent from that report have not been assessed in this review; recorded
 defects remain unresolved and no record grants production approval. The
-current 450 displayed produce entries have review records: 233 are visually
-reviewed and 217 require correction or identity review. Newly reviewed entries
+current 450 displayed produce entries have review records: 234 are visually
+reviewed and 216 require correction or identity review. Newly reviewed entries
 also record the exact binder-image checksum in their findings. Regeneration or
 changed identities and image bytes require a fresh review.
 

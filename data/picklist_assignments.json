@@ -13093,6 +13093,39 @@
         "rights_evidence": "Owner stated that they own the Brownpear photograph and requested it for PLU 4408 / Brown Asian Pear."
       },
       "reuse_from_source_id": ""
+    },
+    {
+      "source_id": "a3ceaacdb82bd7e1b855106f2080fa447e471ce1b371cb98572247dd2f8a9262",
+      "book": "Vegetable",
+      "section": "Asian Vegetables",
+      "image": "data/images/approved/253709d019ca4d08ff0ad3adda2d7fc6e35e598090fe4a127853273fd5b8ba88.jpg",
+      "image_mode": "PHOTO",
+      "reviewed_plu": "4656",
+      "reviewed_product": "Chinese Okra",
+      "working_source_ids": [
+        "33658608898baf393388f750486e091ca921e3b4051dba5d9942b86ad1e34b25"
+      ],
+      "working_decision_id": "REVISION:4656",
+      "image_sha256": "253709d019ca4d08ff0ad3adda2d7fc6e35e598090fe4a127853273fd5b8ba88",
+      "photographic_origin": "VERIFIED_PHOTO",
+      "visual_approval_status": "APPROVED",
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Owner",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-12/chinese_okra.jpg",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photograph directly uploaded by the owner.",
+        "visual_approval_evidence": "Owner supplied this photograph and requested it for Chinese okra, PLU 4656.",
+        "attribution": "Owner-uploaded produce photograph",
+        "changes": "Original photograph retained unchanged; library and transparent binder derivatives are generated separately.",
+        "rights_evidence": "Owner stated that they own this photo and requested its use for Chinese okra."
+      },
+      "reuse_from_source_id": ""
     }
   ]
 }
