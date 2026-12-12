@@ -1942,5 +1942,17 @@
     "plu": "3038",
     "source_display_sha256": "2eb9cc22523f3be0200a6b21a35ab9faac8d2f78b048ebfe01e03c908f9af8ca",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "272be14f456f337c206f35e4d140a89f6f59b63007c0ba934bd13ffc3c7cd84e": {
+    "cutout_sha256": "5b761fcbbcaf60a0d7f8dd92e8065f82460781e6e0a550f9f13bbacdabe16515",
+    "plu": "4045",
+    "source_display_sha256": "0ee31320b3b36b4d3498f96fcfe1287b7772bb90db34d5aeeff47b67bcf3d81f",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "a0d1dfd7b95ad801882f5268572b7dbc687d846d9850c54e904658040277f3ea": {
+    "cutout_sha256": "f885e932417aed09d927cbea76a3fdbce9025fafdf08f9ac6bc4b97e4d2a5bca",
+    "plu": "94045",
+    "source_display_sha256": "cb3b236404d25431f42d88bb0ae67910d5fb70e510450d41eb9ca3bdd67689ed",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
