@@ -103,8 +103,8 @@ screening snapshot and predates the owner-supplied banana squash photo.
 inspected current binder images and their exact display checksums. Entries
 absent from that report have not been assessed in this review; recorded
 defects remain unresolved and no record grants production approval. The
-current 450 displayed produce entries have review records: 349 are visually
-reviewed and 101 require correction or identity review. Newly reviewed entries
+current 450 displayed produce entries have review records: 351 are visually
+reviewed and 99 require correction or identity review. Newly reviewed entries
 also record the exact binder-image checksum in their findings. Regeneration or
 changed identities and image bytes require a fresh review.
 
