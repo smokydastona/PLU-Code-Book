@@ -2008,5 +2008,11 @@
     "plu": "3141",
     "source_display_sha256": "c841c5165f2f8bdb96cbb4129f5c4a5eefc9ab22f1ded34c2966f0ad60f86748",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "7753809b20e76b7ca128b95411d6dceb11960ed58ecd882f619351b2e5bceb24": {
+    "cutout_sha256": "7ff91298884a6db99daf1f9a486eac63aac11af365f869de960d712641762aa8",
+    "plu": "4050",
+    "source_display_sha256": "6aab3ae260eb8a7bbf149972e0404e94f166566a7bc2e972176801f4789a3139",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
