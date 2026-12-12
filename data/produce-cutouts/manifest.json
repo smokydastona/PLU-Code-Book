@@ -2094,10 +2094,18 @@
     "status": "REVIEW_ONLY_NOT_APPROVED"
   },
   "447b4dd4b7b5737a3b6f749e2e2e186ca17e00669947add2e79be650e7e13481": {
-    "cutout_sha256": "bba22d01e152f686832300006100b331b879359b31b3758c9d739094b6135c6b",
+    "cutout_sha256": "4b13d21c97bb01a81e654bf9392abaaf0fdc246e1c882dd512d78a3ab03897b2",
     "plu": "4252",
-    "source_display_sha256": "3575a167b5ff7787df361d77c154d15f5bce7e6dd5c7b3fa0dbf193a64bd9c95",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "source_display_sha256": "02da666e428e90cd5ce4ddbdeb307889cf6f8a713b775e158bee8afc32809630",
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "NEEDS_CORRECTION",
+    "produce_bbox": [
+      18,
+      30,
+      97,
+      70
+    ],
+    "review_evidence": "The background was removed from the exact owner-approved photograph, but the package remains. A produce-only cutout is still required; photo approval does not approve the derivative."
   },
   "3717c9537e5659c55b9aba684f543141482cb772163fbd7161f8fd64a979f068": {
     "cutout_sha256": "bba22d01e152f686832300006100b331b879359b31b3758c9d739094b6135c6b",
@@ -2506,5 +2514,377 @@
     "plu": "4246",
     "source_display_sha256": "a40f99ba6bcf77897b044526156c348d4ecb054fa6d26294c40bdfe7d2b92f6f",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "074b0d50fb0eb911404fbe4dc12ab58c6b40d3b7a135ef9a1a8c7f967819a740": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "2dac1aa5f834c5d86a503352d6a4db0a0601b2cfb1f35ca9e20ef55f06e8991c",
+    "plu": "4552",
+    "produce_bbox": [
+      17,
+      1,
+      106,
+      118
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "9fae0123dac01127da928592ed79bc7d897a0942c7144a4565f7145113f136a4",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "1a4e6b60f54d1e5ef7f4fe1318067ab50134a3e66c190d55de8d2dcf77ad21cc": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "b55e7ca2beed769fc4c9fa2fb772e1319ccf9ce8afa5e8551fd285a9f936714f",
+    "plu": "4705",
+    "produce_bbox": [
+      0,
+      22,
+      120,
+      96
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "6f10d4b14c67a27a260544272340983a43e3ec162b2feeecba1a8a30a7a5a35b",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "2ef9f5b01cd9e311877e44de695382686e1e4f162dca4e7a8f805c9966a341f4": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "5265b3716b83cbaeed1a287447ee6086a56454aeba53aa679d65668a391f2e8b",
+    "plu": "4074",
+    "produce_bbox": [
+      2,
+      3,
+      119,
+      112
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "ee9f28451259032ed57f9e203a384a116ba21b84d15a7ab4c42bd823efc01ebd",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "4d1579b29ca61345f1ce202b9cbc37c8d37f3c4e014ac093dad497c29348cd7b": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "e34c71f2dd972216edcfb38258fc2dd2c20ad6b14d4dad3184a10fbc8508aa07",
+    "plu": "4724",
+    "produce_bbox": [
+      2,
+      16,
+      117,
+      104
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "29ffb078c5a94f4978af6fb07cc42459a6a140e44d330274a9a55e6b6bb8d10e",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "4d89074d0979f9ad07915cfcc8ce1940cc68af6892bd3554bd89d5ce7015039c": {
+    "conventional_cutout_sha256": "879750ece365cbfbae2b980e43ce39bd538df749a598d8c4327f9db592c2625d",
+    "conventional_cutout_source_id": "8eaaa1eec5a0490a2194370ad9f5cb3add9ad06f1de923f3db561a2ec8f3b6cb",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "a9786f9041f0e82c2d3ddf8cc59d548f947e97f3327ae2fcc2f378d6d9d892f4",
+    "plu": "93121",
+    "produce_bbox": [
+      18,
+      13,
+      103,
+      110
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "24e2070b620972ac12ce4826b68d5c940673afb6045c791e600217be1333579b",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "4ea0666cd993ea69a0a473e0f1fdf6a1985cffc4b8312c5fa5f0a1583307e1a0": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "958ed603857582b1ee5c7b8a07e8f4115626380f497cc570b0aa07d766b94d2c",
+    "plu": "4689",
+    "produce_bbox": [
+      18,
+      8,
+      100,
+      111
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "7b15a3d8ca3a51cb60396cf2ea9fed18d6b2f2dffbd04c85c44c1da5b9e03012",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "4f77003ba29e9d1d8d016493fb4c89393e1c5ae9c9a50a415ab7c3ef8878c890": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "b839d4ef1cd180acedb792b74860949167cf03ad0fbe58de6f58fe5858adfe60",
+    "plu": "4963",
+    "produce_bbox": [
+      6,
+      4,
+      114,
+      115
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "7f75703d25ec43b643d00ac69f38247ed9a56b4a05b9de300804e83072c0a1dd",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "54340b5be4aa2f8dc025e6842e84969bdfe0914328b9d2b02409368fa6be0a3c": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "182a09a54aac5111da5e30752d6365b8b4e73e1db645fabba8941aa5c948a9cd",
+    "plu": "4086",
+    "produce_bbox": [
+      1,
+      4,
+      118,
+      113
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "0e4b0c1d7db782bea95f013e57b4432720fc01f69de8c24c5797cd2392367169",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "5b144926fd8411b3a160d0f32464bcbc570b5ca4499d5d685128c0983c31e816": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "4607f35cb6946d5c8ca5e940fe7e4f56c11486d513dfeb8ba332a68e6bff6625",
+    "plu": "3132",
+    "produce_bbox": [
+      2,
+      14,
+      120,
+      114
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "476328a304a53c1ffcaa58ddb8cdcdebe1f1b52148cd214d8dcf8d1e69d403b8",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "7348c3f4ff527a0546cd1a4694447f4704d80ed2a8183d0cfdf17a1dfde0d855": {
+    "conventional_cutout_sha256": "b90d05f1065a2c2a63aba35a69b9c015049d043103d1de83c5b69b9617046c99",
+    "conventional_cutout_source_id": "e134feef5825dc8339e3f960014420953f6fa986e341808a03683d3aa0efba23",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "a17a83d024fef6a953312da3de12a60b1e96b491a6a1831ca5558cb256407881",
+    "plu": "93120",
+    "produce_bbox": [
+      21,
+      4,
+      99,
+      117
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "afc1d53468d07e076e06edb61a5447c98126fa40f75c099e9cfe0a32c4fb273f",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "7a00988c24a770fc14e24c3e315970ba203405e4b308c5c506cb8238eff1cd18": {
+    "conventional_cutout_sha256": "958ed603857582b1ee5c7b8a07e8f4115626380f497cc570b0aa07d766b94d2c",
+    "conventional_cutout_source_id": "4ea0666cd993ea69a0a473e0f1fdf6a1985cffc4b8312c5fa5f0a1583307e1a0",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "5610545155f278248fed0d1f1c87100bdcf4b8b1029db6a05049818e904f3787",
+    "plu": "94689",
+    "produce_bbox": [
+      18,
+      8,
+      100,
+      111
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "a6ca388e3edab2174943ec0f8ca87d47c84da6ec6775460b0973c7c33888b35d",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "7cfd74f14d5cbabd9a133c519544f498b66e44d0f1f08d06fd03fe7bc72dd11d": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "0e26c91a40e1db54f5c78e90c524e9273893491bd1b29fd1e9310ee5b037f53b",
+    "plu": "4553",
+    "produce_bbox": [
+      21,
+      12,
+      98,
+      110
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "f6091940f79ddf745d74d0957913baa927c1956bde2ccbf500a12611a6980250",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "8eaaa1eec5a0490a2194370ad9f5cb3add9ad06f1de923f3db561a2ec8f3b6cb": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "879750ece365cbfbae2b980e43ce39bd538df749a598d8c4327f9db592c2625d",
+    "plu": "3121",
+    "produce_bbox": [
+      18,
+      13,
+      103,
+      110
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "97bf7d15bde7d4c50da397f30b24fceec781f906c785b3abb2521c5aaa78c231",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "9d04ab3fc060865002ce8f4bb5ccbf1d21d8ed738ab8c0920d57f272c335a01d": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "83e1ccb1797cac9a2518c9b9c0bf325f1155ee63bc2032f7bcb9a814d889f036",
+    "plu": "4456",
+    "produce_bbox": [
+      12,
+      23,
+      105,
+      99
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "dee3285fc25162db5072c95976d004611566b0105de471d21cb32121f716e5ce",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "a8ee6321181145e88926256fe44ff21be12080d60cd9fbf7b61b1e5a9abcbc9b": {
+    "conventional_cutout_sha256": "83e1ccb1797cac9a2518c9b9c0bf325f1155ee63bc2032f7bcb9a814d889f036",
+    "conventional_cutout_source_id": "9d04ab3fc060865002ce8f4bb5ccbf1d21d8ed738ab8c0920d57f272c335a01d",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "45f87833ad5a3807fd7586bbe2186ae8927212213b4b830c6c3d9a52d2e1319b",
+    "plu": "94456",
+    "produce_bbox": [
+      12,
+      23,
+      105,
+      99
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "e0c68493c0b508d5eaa147c9f983c71b48678ef4c9ff42943587dbbd45e1c3b7",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "ac54aeef2adf25c0b5e4cb0df9218da1303c5264cdd5cbc3dc788c49414b9d69": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "9d72cfeefe6283ede0d5abe07c03cc7371f4c55af7fb00d8be241c82981977e1",
+    "plu": "4693",
+    "produce_bbox": [
+      6,
+      24,
+      114,
+      92
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "049efa48336d3ef71b36c9704ca3716b6ffad9e2425a6bf3a5483c0e7a632b7c",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "d9d0d4fc2a854301cbc2e2c42029f8f4b9a0ef9dbcaae1377fbad66e3ae40df2": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "f68ad72e83c3740671f39340e29723cd1240e0b7fe94058f2e77d2fe6ff0e36c",
+    "plu": "4073",
+    "produce_bbox": [
+      2,
+      10,
+      118,
+      106
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "279cf59c0bd354a90cb448d4f89db115281fc9c43fb0cbee543e1ad6452bd97d",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "e134feef5825dc8339e3f960014420953f6fa986e341808a03683d3aa0efba23": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "b90d05f1065a2c2a63aba35a69b9c015049d043103d1de83c5b69b9617046c99",
+    "plu": "4065",
+    "produce_bbox": [
+      21,
+      4,
+      99,
+      117
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "2e00ad01af62a680191e7f77ff9b2bb1b3af3afecd1ddb1d6ab0aaa3f15b3c53",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "e715b10aaa4049d45fad378f21e196bfc305b8d1dc90b8ff46162d7bd632fafd": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "fee556a842064f500d4e3fafed491e3a64665b54378163433479b4a3285f88f5",
+    "plu": "4723",
+    "produce_bbox": [
+      13,
+      39,
+      95,
+      85
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "359ecdb274f13d227ac7abf52416f5331c235af458f5bd9af9c9054edf7c37a7",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "edb2233532995a58f19b267c2469dfffbc9b447ef927ddee6bd4a3b926cdf5f1": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "ac2bd36436b7ff3d82e4ff2c9d783f13356412e547335657de4cd3f301359e75",
+    "plu": "4818",
+    "produce_bbox": [
+      6,
+      9,
+      119,
+      114
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "137dd4347c89aac9a3d2da8d4e46a9ac95910cc9a4599e2ea7cd2bd08e0ecbb0",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "f54bcd075f5246eef4be8234d21c13de1512903efa91f4c607847c950fcd6e0b": {
+    "cutout_review": "VISUALLY_REVIEWED",
+    "cutout_sha256": "602fc94efbaeca925c7720767c6b923d14223e61726a05d723ec09d2032a2425",
+    "plu": "4730",
+    "produce_bbox": [
+      2,
+      9,
+      120,
+      111
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved.",
+    "source_display_sha256": "661abc2bd2f41a62d195b45dcf58af3b53eb3afeacff17be3cfffe54dc6623f3",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "954d6784c869f9304d41163911eda3fc3a3360a523ca792c72ffb77bbc3a435f": {
+    "cutout_sha256": "e42af1a4eebb8289c907342fbb9feae9c56471adf7e54ca1a218f44019bd0ee9",
+    "plu": "4430",
+    "source_display_sha256": "94495d488518f5badf994d6198e76deda1796cb6fe7b5a226677bc2dd573b13c",
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      29,
+      0,
+      75,
+      114
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved."
+  },
+  "d76556dff76ef09ef06a924ab7f1eb2a459e919bfdb94e41a268ee3f6f194b76": {
+    "cutout_sha256": "16b61d1ceee81435c1c0ad40c9bc79264682abeabcdcc7c0766566de10d25281",
+    "plu": "4738",
+    "source_display_sha256": "cbd4c1f96bc3c74d8f14a0bd232309683e59cc2472060fb158da6d2d3f23a7bb",
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      14,
+      13,
+      106,
+      105
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; subject bounds reviewed. Not production approved."
+  },
+  "840f1c595c528b0ce0eff8b136c7bd79c5b5faaa123a994e42f8609507b4144c": {
+    "plu": "94088",
+    "source_display_sha256": "b2b8bcb68801a52cf0714680344fac947a6566a4c4f0cbb126271ba7e982818c",
+    "cutout_sha256": "8bc2b3a21f8cca3b1b053e1aa45c909c3580dd36d7a2a6e054932cb5f1b126a7",
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      29,
+      18,
+      91,
+      100
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; badge preserved and produce bounds reviewed separately. Not production approved."
+  },
+  "0d647e2d87146e25cf9a287dbf63c5248c48edd22d71382d135ac6024850f6c3": {
+    "plu": "94430",
+    "source_display_sha256": "62eec5cc09d346a92c6881401bd44171f6da31ff710a44f9a2fe95b23e2d8332",
+    "cutout_sha256": "ca84df6913ec52f2dc009571e6f666b91510dfe485bcbce24685eff48c16dfde",
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      26,
+      16,
+      89,
+      111
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; badge preserved and produce bounds reviewed separately. Not production approved."
+  },
+  "ca511a3b6d3b835b548ea3a35cfb2726d0e4fae5536930df920bb910c25fd065": {
+    "plu": "94433",
+    "source_display_sha256": "62eec5cc09d346a92c6881401bd44171f6da31ff710a44f9a2fe95b23e2d8332",
+    "cutout_sha256": "a6b34f761e83b70c6cbb172253ea130b37b90bd4708f27bf909f958c3c281b5a",
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      26,
+      16,
+      89,
+      111
+    ],
+    "review_evidence": "Locally corrected mask visually compared against the exact previously reviewed binder image; badge preserved and produce bounds reviewed separately. Not production approved."
   }
 }

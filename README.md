@@ -102,11 +102,15 @@ page, preserving aspect ratio, and retains the badge and transparency inside a
 38-pixel square. It fails if the full cutout and badge cannot fit. These
 derivatives do not grant production approval.
 
-The existing manifest lacks the required reviewed bounds and review fields,
-and does not cover every displayed image. New binder regeneration is blocked
+Most existing manifest records lack the required reviewed bounds and review
+fields, and the manifest does not cover every displayed image. Regeneration is blocked
 until those records are completed and the images requiring correction are
 reviewed. Existing outputs predate this sizing requirement and must not be
 treated as conforming; they remain intact while regeneration is blocked.
+Twenty-six formerly missing images now have corrected, visually inspected
+review-only cutouts and subject bounds, including seven organic versions with
+the standard badge. Six displayed images still lack pinned
+cutouts, and the earlier cutout records still need subject-bound review.
 `outputs/reports/PRODUCE_CUTOUT_SCREENING_REVIEW.pdf` compares the original
 images with unapproved automated proposals. Some proposals are visibly damaged;
 the screening report does not approve or assign them. It is a historical
@@ -138,6 +142,10 @@ The owner-supplied `Long_squash.jpeg` is approved for PLU 3141; its
 transparent cutout remains review-only.
 The owner-supplied `Orange_Flesh_melon_4327.jpeg` is approved for PLU 4327,
 named Orange Flesh Melon in the WorkingList; its cutout remains review-only.
+The owner-supplied `Raspberry_4252.jpg` is approved for PLU 4252. Its
+transparent derivative retains the package and needs correction for the
+produce-only cutout requirement; the previous image and cutout are retained in
+the separate assignment audit.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
 `outputs/review-booklets/Produce_Image_Review_Temporary.pdf` from the recorded

@@ -21,11 +21,9 @@
   "working_source_ids": [
     "3717c9537e5659c55b9aba684f543141482cb772163fbd7161f8fd64a979f068"
   ],
-  "production_status": "REVIEW_FINDINGS_PRESENT",
+  "production_status": "NO_RELEASE_BLOCKERS_NOT_AUTHORIZED",
   "production_authorization": "NOT_AUTHORIZED",
   "production_blockers": [],
-  "review_findings": [
-    "DUPLICATE_IMAGE_REUSE_REVIEW"
-  ],
+  "review_findings": [],
   "transformation": "Aspect-ratio-preserving resize and centered solid white padding to 500x500 JPEG (quality 90, optimized, progressive)"
 }

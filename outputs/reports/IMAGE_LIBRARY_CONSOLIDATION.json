@@ -1,11 +1,11 @@
 {
-  "logical_images": 1378,
-  "stored_images": 812,
+  "logical_images": 1379,
+  "stored_images": 813,
   "aliases": 566,
   "removed_files": 0,
   "removed_bytes": 0,
-  "duplicate_bytes_avoided": 12533079,
-  "metadata_records_preserved": 1378,
+  "duplicate_bytes_avoided": 12527148,
+  "metadata_records_preserved": 1379,
   "approval_effect": "NONE",
   "original_sources": "UNCHANGED"
 }
