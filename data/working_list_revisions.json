@@ -1020,6 +1020,16 @@
         "b2d62bf76b90687da2c1965fe78ed4c932de23ed4dc1993c49c7828e29a34ee8"
       ],
       "condition": "Owner confirmed PLU 4706 is Red Chilli Pepper and supplied a matching photo on 2026-12-11"
+    },
+    {
+      "plu": "4408",
+      "action": "ADD",
+      "name": "Brown Asian Pear",
+      "book": "Fruit",
+      "section": "Pears",
+      "source_ids": [],
+      "department": "001",
+      "condition": "Owner confirmed Brown Asian Pear for PLU 4408 and supplied matching photograph on 2026-12-12"
     }
   ]
 }
