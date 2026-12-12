@@ -110,7 +110,8 @@ treated as conforming; they remain intact while regeneration is blocked.
 Twenty-six formerly missing images now have corrected, visually inspected
 review-only cutouts and subject bounds, including seven organic versions with
 the standard badge. Six displayed images still lack pinned
-cutouts, and the earlier cutout records still need subject-bound review.
+cutouts. Nineteen earlier cutouts have since had their subject bounds reviewed;
+the remaining earlier records still need subject-bound review.
 `outputs/reports/PRODUCE_CUTOUT_SCREENING_REVIEW.pdf` compares the original
 images with unapproved automated proposals. Some proposals are visibly damaged;
 the screening report does not approve or assign them. It is a historical
@@ -119,8 +120,8 @@ screening snapshot and predates the owner-supplied banana squash photo.
 inspected current binder images and their exact display checksums. Entries
 absent from that report have not been assessed in this review; recorded
 defects remain unresolved and no record grants production approval. The
-current 450 displayed produce entries have review records: 376 are visually
-reviewed and 74 require correction or identity review. Newly reviewed entries
+current 450 displayed produce entries have review records: 374 are visually
+reviewed and 76 require correction or identity review. Newly reviewed entries
 also record the exact binder-image checksum in their findings. Regeneration or
 changed identities and image bytes require a fresh review.
 

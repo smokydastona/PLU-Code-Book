@@ -21,7 +21,15 @@
     "cutout_sha256": "e8cc96f64231a98c177f143f8e2983a58aa7ff1be40a8085a13295c08e3ca4d9",
     "plu": "4017",
     "source_display_sha256": "31e065b5b3e0aebdeb47d012ba6d0e9d52669233be7fab24c468b641d16635bb",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      14,
+      21,
+      100,
+      109
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "06cae5fdf3b04ce0f006d64becdeb6f882ad9721d1aa330d3b9688c608b8f636": {
     "cutout_sha256": "171176fdba0f582edcb58405d3a8bcf6769aac94779bcac9140d7f48cc75befd",
@@ -63,7 +71,15 @@
     "cutout_sha256": "41ea576f8959b15211e3b75f3d10f58f96851317aa060056f84f96286ef8c26d",
     "plu": "3293",
     "source_display_sha256": "7d1b8f3f8842258fa1a11769cf01f3224c330a1b804378174b80d5aa0654b6b0",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      14,
+      4,
+      105,
+      98
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "0c876d3c1b2d7a588c90139dc4f32f02340499ea1ffb90dec74cf42f5048afd6": {
     "cutout_sha256": "050aa7b500ef1a36bd177363d091a573fc31ecad2030b9b3ba533e6e51204aa1",
@@ -147,7 +163,15 @@
     "cutout_sha256": "a6a1042fac69814cd5dca0bab9346d1d2715d6f371a6662e707eabb1ff2266d4",
     "plu": "4020",
     "source_display_sha256": "362c8594ad4467aec72c07418ce2ddf9dfdf589f594ca36ba43d21e41c8a95e1",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      22,
+      22,
+      86,
+      92
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "185b945a3016d33825cd8b89a3af5fbf1a40430deb2e647bdf3be0ea86fe3cb9": {
     "cutout_sha256": "dbe3675aff792fe418631f553435197d67436f3e7a3d97ef41a1ff80bd0bc33e",
@@ -249,7 +273,15 @@
     "cutout_sha256": "3419c6879099822a9f73adb2b31fb0fa3084b1fe96afdcf6003c4c6605bb1310",
     "plu": "3438",
     "source_display_sha256": "59b12b4fdbff2e73e67d826ce85dd5e69c85e420842a67a208773cadf13cf61d",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      12,
+      4,
+      107,
+      115
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "2e011758c3ec617be41d7732876467e24a9b255da29a3f898b6f9a51c5686f16": {
     "cutout_sha256": "8b1d06065fcf5acce1cc420e7aa8c647b91f769efa9d8d9d559ac74201d4e154",
@@ -309,7 +341,15 @@
     "cutout_sha256": "de8b5aa30a5a683fd12227f9cc08fa3ca09015f6c2ede77acbfd8f72c87e6513",
     "plu": "3616",
     "source_display_sha256": "777c30044f08fece2755fd5a199891bc193a4081d670be6bf46cd6dc50b689fa",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      9,
+      5,
+      111,
+      111
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "3d22b3c21a1e7523739ae71ef2f9dac749f3d181f8e91acfad482d68d7533f23": {
     "cutout_sha256": "1667f625cab7a052d0267e1b58b083be3149eefff1260f613f8457fd9d68775f",
@@ -375,7 +415,15 @@
     "cutout_sha256": "adc018eb5a045fb98351b01ae0d98af10200e044a1322ccf512b64e30db01689",
     "plu": "3283",
     "source_display_sha256": "811f4befec53e6ce19af7cba5bf056429eb5184e31933e53b6dce7691e20738b",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      5,
+      10,
+      115,
+      110
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "478a63c7f7581b5a7f11671117856d23e8378400d2e7d2d5e997a6f8e9c604fd": {
     "cutout_sha256": "5a54d32c0c23d073a63ceb2aa1c235b8bbc0159df016c2648e857ffea8b93e6d",
@@ -501,7 +549,15 @@
     "cutout_sha256": "de7a4c5a23fbf18a01f059e9ecb99f83acf4e25f510cc4a26c77cc4ef0ad923a",
     "plu": "4225",
     "source_display_sha256": "f56439b47156d62409fada0277b128bb638017bb4fe484f182008dcb24dffb96",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      6,
+      2,
+      106,
+      111
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "5bcccb1b5e959857402492441becbaa83497819b611cfa75c0999b53a1cd6851": {
     "cutout_sha256": "408bf4f8dbbb8d0ff9aca5870f35c84d1762904dbe6f10a6b2ddf3baef7bc38f",
@@ -555,13 +611,29 @@
     "cutout_sha256": "81c7bb12d95afc33c7bdb36c93322e49a087760cdaf895d7659e9a0f392a343d",
     "plu": "4135",
     "source_display_sha256": "5a3b84a0d426118d000321faabfaa398e591d88a46382bd3698b79773d59e470",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      11,
+      0,
+      109,
+      109
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "648ba44f34a8dbb097a7adf229c1b1e6ca8bc9d97f410705a7bab4dcc4bfe37e": {
     "cutout_sha256": "dd03cde609ab4ccb15af07fddf86af4283035c531e106891bb1994f35838afd5",
     "plu": "4234",
     "source_display_sha256": "2c6e9bf2f5a30fa084af7b3dd14c0dacff7ddea78ee9793076030ebc947fe275",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      5,
+      16,
+      116,
+      100
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "658eb0e88991cfa8706aa33e95568dac5dbaa01ece2318d2ecefcb13c028716c": {
     "cutout_sha256": "f8d1133bf0f100663a73501736d5a4c96d9de67d451a66a8da2e4a7428b4fd12",
@@ -603,13 +675,29 @@
     "cutout_sha256": "30de0d45a792d0f93aa22d05b03c9d441a56176ddf7aeed4eac876a6bce95264",
     "plu": "4153",
     "source_display_sha256": "9726a2b6ba221679a2abc12924427c3ccbfdec433a3bd4b9130cc372cdec09df",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      28,
+      30,
+      93,
+      89
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "6d6fe5be7a57f31e00eba0c13ec8960026810e0ec9e9cd10e66ec4653ea89a89": {
     "cutout_sha256": "2086e6982f6aa9003857af88e66300c8797a9de09f1fc2e2afaffaf61c7cb9e1",
     "plu": "4129",
     "source_display_sha256": "8b8573ab5545df638dc87d7b49686535e910c300a9e77dd87dbf1ea36f4f4d3c",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      6,
+      14,
+      99,
+      104
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "6f2cbd7bc0dbc7bca3321b1339fe1f9cb523ac7308a49939c20b94642e27a1f3": {
     "cutout_sha256": "ed2411cee4f65b754496a3e9d34aba25c92ecc4d9753122f585131bb8d27c486",
@@ -651,7 +739,15 @@
     "cutout_sha256": "4f5583b3f5e10464ee5d4f02e7f2d52a7160892bec8575b8277a16629c2b286b",
     "plu": "4016",
     "source_display_sha256": "846bd17e868ff4a73b5fd577cdf762dd077edaf8b454c4f5f60119b35c2c92fe",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      17,
+      9,
+      97,
+      108
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "7d57db85e6de363f70c0a8c664966ed684b3d7df37919d88faf7d54d6044cb6a": {
     "cutout_sha256": "0b60ac5a2d8ecae4a48778dcafad01bfcd34769f11a99a69c60bdc6370dd11ef",
@@ -717,7 +813,15 @@
     "cutout_sha256": "a065fe2340161c0566939a3c917a632695407abfbeb5a28af93c9723549a1faf",
     "plu": "4152",
     "source_display_sha256": "9726a2b6ba221679a2abc12924427c3ccbfdec433a3bd4b9130cc372cdec09df",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      28,
+      30,
+      93,
+      89
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "89163ef0c7ef32c3c754b14f4234bc3da5142dd4fdaf89e3dc99ddeda9ddb2be": {
     "cutout_sha256": "30eb9cf86b50c981ae831a2b03829609007ea31f3d257c9315d6da47785f92f8",
@@ -825,7 +929,15 @@
     "cutout_sha256": "ac95b3a1443fd42f8463726104f7b98e4560f4be27451a2305568af2c5d23b8e",
     "plu": "3445",
     "source_display_sha256": "c3d4c4fe9093ea7add217de7407b223c4497717ebf2f813a20d5ec91d6c10ec4",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      10,
+      3,
+      110,
+      110
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "9cc65983b1156bb8d08b9f97ec33c6c73feb8e797b273a551db0d53fb1c12746": {
     "cutout_sha256": "74dd83949e303b5a33f50335d160bb7cd597e35f9355bd5d41e94d8611d69be8",
@@ -861,13 +973,29 @@
     "cutout_sha256": "71503d81500e9ce2b18ce4db0b978f7ee7234783d71519e4fbd5f37faef3db8a",
     "plu": "4180",
     "source_display_sha256": "f8160d2cce0208b3731bfbb849dc83001a0b3e8fb67148c38c28d6f0a0b64998",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      8,
+      4,
+      111,
+      109
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "a35ee56a6f1e793529b2b43cd81dede648145d977942994978a7ac13d99afa81": {
     "cutout_sha256": "abf7412e26d93dc3e107db8c11933ed7986f89fbe541e77de89d1bfab455bbb0",
     "plu": "4174",
     "source_display_sha256": "5a3b84a0d426118d000321faabfaa398e591d88a46382bd3698b79773d59e470",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      11,
+      0,
+      109,
+      109
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "a3d861614fe6d88ea845ca16395b12ac36114806dfb953546de385e122861d9f": {
     "cutout_sha256": "cc43064f558678dfb157c67f5d63816b014b0340ccdf0a027b29f01bb82d5bb2",
@@ -1089,7 +1217,15 @@
     "cutout_sha256": "3f7070f1150ed87ad2d2539ae2e9e63841a5141d7c12a486051569caf6976a22",
     "plu": "4101",
     "source_display_sha256": "c7fd6d815d3a7937ab17882eb809e88bd0206306bcaa563cb6b475f4df341fb2",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      10,
+      5,
+      109,
+      111
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "d36429a096d9f42a6f7f192384b9cb57a590d0cde8de7933d193f64e5d5f3c4c": {
     "cutout_sha256": "5fd14eb702d408b65d0a3ae0c540a52ba54a4a82a41b95e6339dd9ed9bb38354",
@@ -1101,7 +1237,15 @@
     "cutout_sha256": "fd9b99de7840d4058aa51a8f03950ada68762147012fbf1a1de0fc0628237af3",
     "plu": "3529",
     "source_display_sha256": "569d328b0dd20029b238b278add553d3452ab9cfd9574f42fce73cd6f706acd1",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      8,
+      5,
+      112,
+      110
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "d41e45e50eb47e9d8ff4e5d113e645e43460579776493c22ff552dc4726cd089": {
     "cutout_sha256": "52bb6d4ed42e21f9ed5e9f787ca7c7ee11bcf601ab1cb49e94a475fdf525d8c2",
@@ -1155,7 +1299,15 @@
     "cutout_sha256": "3e9bd67acc5741142cb70ba4e1f870c628c647c91680590ca835e35799793fc2",
     "plu": "4130",
     "source_display_sha256": "eb677ceefc5c72d5476250745d4ecccdec8580081a2d91ac9478c4dbd741f2c9",
-    "status": "REVIEW_ONLY_NOT_APPROVED"
+    "status": "REVIEW_ONLY_NOT_APPROVED",
+    "cutout_review": "VISUALLY_REVIEWED",
+    "produce_bbox": [
+      15,
+      15,
+      105,
+      106
+    ],
+    "review_evidence": "Existing cutout and subject bounds visually compared with the exact source image; cutout is not production approved."
   },
   "dcade2ec8b7fbb868578c2a1ae007db3aee57d573868ef18e2c4abc978c05de8": {
     "cutout_sha256": "b608e9fbbaed9bbb3adb36ef5d1feddbf1fc6adfcbb3cc377b36540f2bc73977",
