@@ -89,7 +89,7 @@ and derivative checksums. Transparency alone or an automatic mask is not proof
 of a correct cutout. Review packages remain available and must not be used as
 production binders.
 
-The 263 review-only cutouts in `data/produce-cutouts/` replace selected
+The 335 review-only cutouts in `data/produce-cutouts/` replace selected
 display images in new review builds. Their manifest pins both the exact working
 identity and the previously generated display image bytes; changed or missing
 identities and altered source or cutout bytes stop the build for review. These
@@ -103,8 +103,8 @@ screening snapshot and predates the owner-supplied banana squash photo.
 inspected current binder images and their exact display checksums. Entries
 absent from that report have not been assessed in this review; recorded
 defects remain unresolved and no record grants production approval. The
-current 450 displayed produce entries have review records: 363 are visually
-reviewed and 87 require correction or identity review. Newly reviewed entries
+current 450 displayed produce entries have review records: 364 are visually
+reviewed and 86 require correction or identity review. Newly reviewed entries
 also record the exact binder-image checksum in their findings. Regeneration or
 changed identities and image bytes require a fresh review.
 
@@ -122,6 +122,8 @@ photos. The owner confirmed permission to use both; their assignments and
 background-removed derivatives are linked to PLUs 4066, 94066 and 4533.
 The owner supplied and confirmed ownership and photographic origin of
 `Brussel_sprouts.png` and approved its exact PLU 4550 image assignment.
+The owner-supplied `Long_squash.jpeg` is approved for PLU 3141; its
+transparent cutout remains review-only.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
 `outputs/review-booklets/Produce_Image_Review_Temporary.pdf` from the recorded

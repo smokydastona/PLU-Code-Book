@@ -13126,6 +13126,40 @@
         "rights_evidence": "Owner stated that they own this photo and requested its use for Chinese okra."
       },
       "reuse_from_source_id": ""
+    },
+    {
+      "source_id": "173836133d08b88230e9f9e2466d42dd190a12d1826a73244984147d170e1bed",
+      "book": "Vegetable",
+      "section": "Squash",
+      "image": "data/images/approved/86735627752d784d13959813b24fdee399c03c759757550550846a815af304a4.jpg",
+      "image_mode": "PHOTO",
+      "reviewed_plu": "3141",
+      "reviewed_product": "Long Squash",
+      "working_source_ids": [
+        "2306e9562d720278c2df377a7e4fe267ca434dd9fda0b487e7414123f24473f3",
+        "96e6f7cc8a790505d341d3b934bcd767c2714569dfa328d79985a5ed0a7333e7"
+      ],
+      "working_decision_id": "3141",
+      "image_sha256": "86735627752d784d13959813b24fdee399c03c759757550550846a815af304a4",
+      "photographic_origin": "VERIFIED_PHOTO",
+      "visual_approval_status": "APPROVED",
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Not separately identified; ownership attested by user",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-12/Long_squash.jpeg",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photo directly uploaded by the owner.",
+        "visual_approval_evidence": "Owner selected 'Approve for Long Squash (Recommended)' for this photo and PLU 3141.",
+        "attribution": "Owner-provided produce photograph",
+        "changes": "Original photograph retained unchanged; library and transparent binder derivatives are generated separately.",
+        "rights_evidence": "Owner stated: \"I own this photo\" when providing Long_squash.jpeg during the remaining image corrections."
+      },
+      "reuse_from_source_id": ""
     }
   ]
 }

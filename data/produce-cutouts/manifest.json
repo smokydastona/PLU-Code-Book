@@ -2002,5 +2002,11 @@
     "plu": "4417",
     "source_display_sha256": "b3bd4c38ebbb52a86175c226aa63c08f4a038016eb9d82dc007a3978109ccddb",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "173836133d08b88230e9f9e2466d42dd190a12d1826a73244984147d170e1bed": {
+    "cutout_sha256": "fe5dcbb0c23203220f9925286c2dd83737a66a4355da15426d261e166d21e0ea",
+    "plu": "3141",
+    "source_display_sha256": "c841c5165f2f8bdb96cbb4129f5c4a5eefc9ab22f1ded34c2966f0ad60f86748",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
