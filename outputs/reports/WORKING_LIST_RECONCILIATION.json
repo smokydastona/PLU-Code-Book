@@ -3,21 +3,21 @@
   "working_list": "sources/plu/WorkingList.xml",
   "source_sha256": "38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727",
   "decision_registry_sha256": "c5a2040dc5f51d5122706c6dcb58866dce032b656def931945228e854af81bf7",
-  "revision_registry_sha256": "dabf171f5316af330388d6a65ca01108db6d01a6f620ef398233b0780f4eb6fd",
+  "revision_registry_sha256": "210cc6dee3dfa8ec2951aeccb4bc9e81fde45c175316d0baf0b6e33e7f004f23",
   "record_baseline_sha256": "b3638bd03e75eaa1651f566fee5c9437f73394b17dd07d02f427178fa3303168",
   "source_records_with_changed_fingerprints": 0,
   "orphaned_record_baseline_identities": 0,
   "source_records": 972,
-  "working_records": 817,
-  "merged_or_standardized_records": 60,
+  "working_records": 818,
+  "merged_or_standardized_records": 62,
   "excluded_conflicting_source_records": 6,
   "excluded_unconfirmed_equivalence_records": 1,
   "hidden_or_deleted_source_records": 324,
   "review_required_records": 0,
   "owner_revisions": {
     "DELETE": 103,
-    "RENAME": 16,
-    "ADD": 4
+    "RENAME": 17,
+    "ADD": 5
   },
   "owner_deleted_source_records": 109,
   "decisions": [

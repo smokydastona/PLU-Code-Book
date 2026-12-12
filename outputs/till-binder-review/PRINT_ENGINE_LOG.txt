@@ -1,3 +1,4 @@
-convert /tmp/plu-banana-christmas-final-20261211/Complete Till Binder - Updated - Photos.xlsx as a Calc document -> /tmp/till-print-ya6v2114/Complete Till Binder - Updated - Photos.pdf using filter : calc_pdf_Export:{"UseLosslessCompression":{"type":"boolean","value":"true"},"ReduceImageResolution":{"type":"boolean","value":"false"}}
+convert /root/.copilot/session-state/8fd467e8a47d4a5a9a22b936b9ac5cc8/files/orange-melon-binder-review/Complete Till Binder - Updated - Photos.xlsx as a Calc document -> /tmp/till-print-_4jtgasy/Complete Till Binder - Updated - Photos.pdf using filter : calc_pdf_Export:{"UseLosslessCompression":{"type":"boolean","value":"true"},"ReduceImageResolution":{"type":"boolean","value":"false"}}
 Warning: failed to launch javaldx - java may not function correctly
+libpng warning: iCCP: known incorrect sRGB profile
 libpng warning: iCCP: known incorrect sRGB profile

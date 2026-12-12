@@ -2015,10 +2015,10 @@
     "source_display_sha256": "6aab3ae260eb8a7bbf149972e0404e94f166566a7bc2e972176801f4789a3139",
     "status": "REVIEW_ONLY_NOT_APPROVED"
   },
-  "53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797": {
-    "cutout_sha256": "01477c48d769be25a1b8f18e8ae803f5bd17b63fe4ccdc5d178a78c88dd2a3b7",
+  "23136c6c7192e0a9c53150c9b0b3487b8a87d0a811f2189cdad706947714ccfa": {
+    "cutout_sha256": "033a439dd9f4ee0e77b3b644b121e68b0ea3637709ba7d524d049a8c3c2ca81d",
     "plu": "4327",
-    "source_display_sha256": "1bf2dedd40ba4fa3448eb68f77f9994cfc05b92e6a57f7c46ba4d126336e88c3",
+    "source_display_sha256": "684dda4c46a4b83623ff9c80b90d4abbe7dfe65a8e783fa30e6f0792020abd86",
     "status": "REVIEW_ONLY_NOT_APPROVED"
   },
   "9615bd768133561cc6cc9e49c20fb4681cc82d51b51236ea64626f8d431360b5": {

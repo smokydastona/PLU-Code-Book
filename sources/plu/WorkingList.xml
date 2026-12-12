@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<PickList SourceSHA256="38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727" DecisionRegistrySHA256="c5a2040dc5f51d5122706c6dcb58866dce032b656def931945228e854af81bf7" RevisionRegistrySHA256="0b79afd293c7031384ca193ade08139dac1eed5d3c85274ac042a174c8f75b4e" RecordBaselineSHA256="b3638bd03e75eaa1651f566fee5c9437f73394b17dd07d02f427178fa3303168" WorkingListSchema="1">
+<PickList SourceSHA256="38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727" DecisionRegistrySHA256="c5a2040dc5f51d5122706c6dcb58866dce032b656def931945228e854af81bf7" RevisionRegistrySHA256="210cc6dee3dfa8ec2951aeccb4bc9e81fde45c175316d0baf0b6e33e7f004f23" RecordBaselineSHA256="b3638bd03e75eaa1651f566fee5c9437f73394b17dd07d02f427178fa3303168" WorkingListSchema="1">
   <Items>
     <Item UPC="4545" WorkingId="1b75ad8f317eac2a906c9ad4976dcb157f7e5f0be8a69142d879716a510ae968" SourceIdentityIds="1b75ad8f317eac2a906c9ad4976dcb157f7e5f0be8a69142d879716a510ae968" DecisionId="" ClassificationSourceId="1b75ad8f317eac2a906c9ad4976dcb157f7e5f0be8a69142d879716a510ae968" WorkingStatus="UNCHANGED_SOURCE_IDENTITY" WorkingDetails="">
       <Pictures>
@@ -1644,7 +1644,7 @@
         </Language>
       </Languages>
     </Item>
-    <Item UPC="4327" WorkingId="53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797" SourceIdentityIds="53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797" DecisionId="" ClassificationSourceId="53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797" WorkingStatus="UNCHANGED_SOURCE_IDENTITY" WorkingDetails="">
+    <Item UPC="4327" WorkingId="23136c6c7192e0a9c53150c9b0b3487b8a87d0a811f2189cdad706947714ccfa" SourceIdentityIds="53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797" DecisionId="REVISION:4327" ClassificationSourceId="53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797" WorkingStatus="APPLIED_TO_EXACT_SOURCE_IDENTITIES" WorkingDetails="Owner confirmed: Orange Flesh Melon = 4327; update the binder description.">
       <Pictures>
         <Picture Resolution="1024" ID="1">orange melon.png</Picture>
       </Pictures>
@@ -1722,7 +1722,7 @@
         <Language LCID="0409">
           <Categories />
           <SubCategories />
-          <Description>Melon Orange</Description>
+          <Description>Orange Flesh Melon</Description>
           <SortingString />
         </Language>
       </Languages>

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "replacement_image_sha256": "a555364dbc20a964157068632ba4272b20dddeb108bdc2302c46d14afb2f2baa",
+  "previous_assignment": {
+    "book": "Fruit",
+    "section": "Melons",
+    "image": "data/images/Fruit/0117_4327.jpg",
+    "image_mode": "PHOTO",
+    "reviewed_plu": "4327",
+    "reviewed_product": "Melon Orange",
+    "visual_approval_status": "APPROVED",
+    "photographic_origin": "NOT_VERIFIED",
+    "rights_verification_status": "NOT_VERIFIED",
+    "provenance": {},
+    "legacy_entry_idx": "117",
+    "migration_note": "Existing visual verdict preserved; original source/rights not verified.",
+    "image_sha256": "abf8385606ddeb3dfbc56533bce9f15618ce80326615006ac243ab60c40662dd",
+    "source_id": "53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797"
+  },
+  "previous_source_display_sha256": "1bf2dedd40ba4fa3448eb68f77f9994cfc05b92e6a57f7c46ba4d126336e88c3",
+  "previous_cutout_sha256": "01477c48d769be25a1b8f18e8ae803f5bd17b63fe4ccdc5d178a78c88dd2a3b7",
+  "previous_review_status": "VISUALLY_REVIEWED_NOT_PRODUCTION_APPROVED"
+}

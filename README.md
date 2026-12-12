@@ -124,6 +124,8 @@ The owner supplied and confirmed ownership and photographic origin of
 `Brussel_sprouts.png` and approved its exact PLU 4550 image assignment.
 The owner-supplied `Long_squash.jpeg` is approved for PLU 3141; its
 transparent cutout remains review-only.
+The owner-supplied `Orange_Flesh_melon_4327.jpeg` is approved for PLU 4327,
+named Orange Flesh Melon in the WorkingList; its cutout remains review-only.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
 `outputs/review-booklets/Produce_Image_Review_Temporary.pdf` from the recorded

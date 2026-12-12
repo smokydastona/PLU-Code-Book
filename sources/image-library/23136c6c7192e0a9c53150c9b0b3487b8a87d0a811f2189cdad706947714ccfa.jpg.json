@@ -1,0 +1,43 @@
+{
+  "creator": "Not separately identified; ownership attested by user",
+  "license": "OWNER_CONFIRMED_PERMISSION",
+  "license_url": "",
+  "source_page_url": "",
+  "original_image_url": "",
+  "source_reference": "data/review-references/owner-upload-2026-12-12/Orange_Flesh_melon_4327.jpeg",
+  "rights_status": "OWNER_CONFIRMED_PERMISSION",
+  "photographic_origin_evidence": "Photo directly uploaded by the owner.",
+  "visual_approval_evidence": "Owner selected 'Approve for PLU 4327 (Recommended)' for this photo and confirmed the product name Orange Flesh Melon.",
+  "attribution": "Owner-provided produce photograph",
+  "changes": "Original photograph retained unchanged; library and transparent binder derivatives are generated separately.",
+  "rights_evidence": "Owner stated: \"I own this photo too\" when providing Orange_Flesh_melon_4327.jpeg.",
+  "plu": "4327",
+  "product": "Orange Flesh Melon",
+  "width": 500,
+  "height": 500,
+  "sha256": "9ca8ac2d41bb592d2dfb7a0f83be47f686d23f00c5e90ee81f0d5631b5cdbe76",
+  "approval_status": "CANDIDATE",
+  "image_approval_status": "APPROVED",
+  "approval_basis": "EXACT_WORKINGLIST_APPROVAL",
+  "recorded_visual_approval_status": "APPROVED",
+  "photographic_origin": "OWNER_CONFIRMED_PHOTO",
+  "visual_approval_status": "APPROVED",
+  "rights_verification_status": "VERIFIED",
+  "original_image_sha256": "a555364dbc20a964157068632ba4272b20dddeb108bdc2302c46d14afb2f2baa",
+  "original_image_path": "data/images/approved/a555364dbc20a964157068632ba4272b20dddeb108bdc2302c46d14afb2f2baa.jpg",
+  "original_width": 647,
+  "original_height": 432,
+  "assigned_image_path": "data/images/approved/a555364dbc20a964157068632ba4272b20dddeb108bdc2302c46d14afb2f2baa.jpg",
+  "legacy_organic_original": null,
+  "working_source_id": "23136c6c7192e0a9c53150c9b0b3487b8a87d0a811f2189cdad706947714ccfa",
+  "working_source_ids": [
+    "53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797"
+  ],
+  "production_status": "REVIEW_FINDINGS_PRESENT",
+  "production_authorization": "NOT_AUTHORIZED",
+  "production_blockers": [],
+  "review_findings": [
+    "BELOW_500_PX"
+  ],
+  "transformation": "Aspect-ratio-preserving resize and centered solid white padding to 500x500 JPEG (quality 90, optimized, progressive)"
+}

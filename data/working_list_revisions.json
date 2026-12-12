@@ -1030,6 +1030,15 @@
       "source_ids": [],
       "department": "001",
       "condition": "Owner confirmed Brown Asian Pear for PLU 4408 and supplied matching photograph on 2026-12-12"
+    },
+    {
+      "plu": "4327",
+      "action": "RENAME",
+      "name": "Orange Flesh Melon",
+      "source_ids": [
+        "53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797"
+      ],
+      "condition": "Owner confirmed: Orange Flesh Melon = 4327; update the binder description."
     }
   ]
 }

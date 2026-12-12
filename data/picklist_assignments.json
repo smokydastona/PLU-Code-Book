@@ -13160,6 +13160,39 @@
         "rights_evidence": "Owner stated: \"I own this photo\" when providing Long_squash.jpeg during the remaining image corrections."
       },
       "reuse_from_source_id": ""
+    },
+    {
+      "source_id": "23136c6c7192e0a9c53150c9b0b3487b8a87d0a811f2189cdad706947714ccfa",
+      "book": "Fruit",
+      "section": "Melons",
+      "image": "data/images/approved/a555364dbc20a964157068632ba4272b20dddeb108bdc2302c46d14afb2f2baa.jpg",
+      "image_mode": "PHOTO",
+      "reviewed_plu": "4327",
+      "reviewed_product": "Orange Flesh Melon",
+      "working_source_ids": [
+        "53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797"
+      ],
+      "working_decision_id": "REVISION:4327",
+      "image_sha256": "a555364dbc20a964157068632ba4272b20dddeb108bdc2302c46d14afb2f2baa",
+      "photographic_origin": "VERIFIED_PHOTO",
+      "visual_approval_status": "APPROVED",
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Not separately identified; ownership attested by user",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-12/Orange_Flesh_melon_4327.jpeg",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Photo directly uploaded by the owner.",
+        "visual_approval_evidence": "Owner selected 'Approve for PLU 4327 (Recommended)' for this photo and confirmed the product name Orange Flesh Melon.",
+        "attribution": "Owner-provided produce photograph",
+        "changes": "Original photograph retained unchanged; library and transparent binder derivatives are generated separately.",
+        "rights_evidence": "Owner stated: \"I own this photo too\" when providing Orange_Flesh_melon_4327.jpeg."
+      },
+      "reuse_from_source_id": ""
     }
   ]
 }

@@ -3,8 +3,8 @@
   "production_publication": "NOT_AUTHORIZED_REVIEW_BUILD",
   "oldtimers_produce": {
     "file": "OldTimers_Produce.pdf",
-    "records": 449,
-    "fruit_records": 227,
+    "records": 450,
+    "fruit_records": 228,
     "vegetable_records": 222,
     "asian_records": 8,
     "pages": 10,
@@ -13,7 +13,7 @@
     "groups_kept_on_one_page": true,
     "source": "sources/binders/OldTimers_Produce_codes.pdf",
     "source_sha256": "6846210817a7f7bffe84bb5f30db75ef1276b203fda53c0256cb77cf037e0672",
-    "sha256": "259739669ef37e7736feca481ae3387b0a76b01d51737a8f031e34b9ca40924e"
+    "sha256": "e83814c4dc9055fcbf481640d5d7922569f3e4399364135c975ce2e6a19d418c"
   },
   "original_binder": "sources/binders/Complete_Till_Binder_-_Nov_2025.xlsx",
   "original_binder_sha256": "6b0aeaa153233c5f4917811a3f7a5b2212f7a946a0abede372a31db556ab0f63",
@@ -150,11 +150,11 @@
   "active_source_records": 648,
   "hidden_or_deleted_records": 324,
   "known_non_produce_excluded": 46,
-  "produce_records_included": 449,
-  "produce_entries_displayed": 449,
+  "produce_records_included": 450,
+  "produce_entries_displayed": 450,
   "exact_duplicate_entries_suppressed": 0,
   "produce_sort_review_required": 1,
-  "unique_produce_plus": 449,
+  "unique_produce_plus": 450,
   "duplicate_produce_codes": 0,
   "duplicate_produce_records": 0,
   "original_produce_entries": 579,
@@ -166,16 +166,16 @@
   },
   "updated_record_counts": {
     "DESCRIPTION_UPDATED_REVIEW": 261,
-    "CODE_NOT_IN_ORIGINAL": 188
+    "CODE_NOT_IN_ORIGINAL": 189
   },
   "image_status_counts": {
-    "LEGACY_PREAPPROVED_IMAGE": 360,
-    "COUNTERPART_IMAGE_REUSE": 29,
-    "APPROVED_WORKINGLIST_IMAGE": 40,
+    "LEGACY_PREAPPROVED_IMAGE": 351,
+    "COUNTERPART_IMAGE_REUSE": 27,
+    "APPROVED_WORKINGLIST_IMAGE": 52,
     "SUPPLIED_IMAGE_REVIEW": 19,
     "SUPPLIED_AI_CROP_REVIEW": 1
   },
-  "embedded_references": 449,
+  "embedded_references": 450,
   "missing_or_uncertain_images": 0,
   "ai_illustrations_embedded": 84,
   "ai_illustrations_omitted": 0,
@@ -189,27 +189,27 @@
     "source_sha256": "38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727",
     "source_unchanged": true,
     "total_xml_records": 972,
-    "total_working_records": 817,
-    "included_records": 495,
+    "total_working_records": 818,
+    "included_records": 496,
     "excluded_records": 322,
     "status": "BLOCKED",
-    "rows_with_release_blockers": 29,
-    "missing_image_requests": 19,
-    "inactive_assignments": 219,
+    "rows_with_release_blockers": 27,
+    "missing_image_requests": 17,
+    "inactive_assignments": 220,
     "organic_placements_needing_review": 0,
     "working_list_review_records": 0,
     "reconciliation_review_records": 0,
     "reconciliation_review_decisions": 0,
-    "identity_changed_entries": 60,
-    "reconciled_identity_changes": 60,
+    "identity_changed_entries": 62,
+    "reconciled_identity_changes": 62,
     "release_blocker_counts": {
-      "APPROVED_IMAGE_REQUIRED": 19,
+      "APPROVED_IMAGE_REQUIRED": 17,
       "EXPLICIT_IMAGE_REJECTION": 10,
-      "PRODUCT_IMAGE_REVIEW_REQUIRED": 19
+      "PRODUCT_IMAGE_REVIEW_REQUIRED": 17
     },
     "owner_review_finding_counts": {
-      "BELOW_500_PX": 20,
-      "DUPLICATE_IMAGE_REUSE_REVIEW": 152,
+      "BELOW_500_PX": 23,
+      "DUPLICATE_IMAGE_REUSE_REVIEW": 149,
       "IMAGE_RIGHTS_NOT_VERIFIED": 20,
       "MISSING_PROVENANCE_ATTRIBUTION": 20,
       "MISSING_PROVENANCE_CHANGES": 20,
@@ -224,11 +224,11 @@
     "counters": {
       "unresolved_source_record_reconciliation": 0,
       "unresolved_product_identity": 0,
-      "unresolved_image_selection": 29,
-      "image_quality_warnings": 20,
+      "unresolved_image_selection": 27,
+      "image_quality_warnings": 23,
       "rights_permission_findings": 40,
       "provenance_documentation_gaps": 160,
-      "duplicate_image_reuse_reviews": 44,
+      "duplicate_image_reuse_reviews": 43,
       "classification_section_reviews": 0
     },
     "counter_definitions": {
@@ -243,12 +243,12 @@
     },
     "legacy_232_count_explanation": {
       "reported_value": 232,
-      "recomputed_pre_m1_rows": 180,
-      "included_catalogue_rows": 495,
+      "recomputed_pre_m1_rows": 178,
+      "included_catalogue_rows": 496,
       "meaning": "Distinct included catalogue rows with at least one pre-M1 image or release finding; it was not a count of unresolved source records.",
       "inputs": {
-        "duplicate_image_reuse_rows": 152,
-        "non_duplicate_finding_rows": 39,
+        "duplicate_image_reuse_rows": 149,
+        "non_duplicate_finding_rows": 40,
         "rows_in_both_groups": 11
       },
       "derivation": "The old counter counted the union of rows with any blocker, including duplicate fingerprints and non-blocking quality/rights/provenance findings. Component sets above make the overlap explicit."
@@ -1765,39 +1765,6 @@
           }
         ],
         "rationale": []
-      },
-      {
-        "fingerprint": "9032c353c04c6f3b9383034b0c1fb11303950a8816c6229c65d3c64d0edc158a",
-        "status": "OWNER_REVIEW_REQUIRED",
-        "members": [
-          {
-            "source_id": "5bcc5b13c1fe769cc6c08327c00b03d04d32b565810c07994a91279f5b31ca9a",
-            "source_ids": [
-              "5bcc5b13c1fe769cc6c08327c00b03d04d32b565810c07994a91279f5b31ca9a"
-            ],
-            "plu": "4225",
-            "product": "Avocado Large Hass"
-          },
-          {
-            "source_id": "435be7b9146ed30473a7436bf9b8db9c2e1779e01875715434dcee5c98345978",
-            "source_ids": [
-              "435be7b9146ed30473a7436bf9b8db9c2e1779e01875715434dcee5c98345978"
-            ],
-            "plu": "94225",
-            "product": "Organic Avocado Large Hass"
-          },
-          {
-            "source_id": "8a7f86211cf98e28b458d9f5cdfa37bcbe7ecd86fb4eeb16a59633f51ef083df",
-            "source_ids": [
-              "8a7f86211cf98e28b458d9f5cdfa37bcbe7ecd86fb4eeb16a59633f51ef083df"
-            ],
-            "plu": "94228",
-            "product": "Organic Avocado Sharwil"
-          }
-        ],
-        "rationale": [
-          ""
-        ]
       }
     ],
     "intentional_image_reuses": [
@@ -2559,7 +2526,7 @@
         ]
       },
       {
-        "fingerprint": "26142b796c52efa226cc44e150372490e11b4aed1a7cede271e6e6532be816a4",
+        "fingerprint": "f9876a728845bd793916370dbd3b32926d076e6916e950b478f763a8250a3ea8",
         "status": "INTENTIONAL_REUSE_RECORDED",
         "members": [
           {
@@ -3070,7 +3037,7 @@
         ]
       },
       {
-        "fingerprint": "fe32b5ec9296cc8592274ec1ca42e8ccf36e1e44941e66ab26ffaadf16d9a1cc",
+        "fingerprint": "6675aedc68eb93388491745a973386818baeb79215e90c3dc419125fc80a00d3",
         "status": "INTENTIONAL_REUSE_RECORDED",
         "members": [
           {
@@ -3093,6 +3060,31 @@
         "rationale": [
           ""
         ]
+      },
+      {
+        "fingerprint": "2a9d3e202a65fa03a8091c5e13b8113996315a508e57fef26b29964bf4042a0e",
+        "status": "INTENTIONAL_REUSE_RECORDED",
+        "members": [
+          {
+            "source_id": "5bcc5b13c1fe769cc6c08327c00b03d04d32b565810c07994a91279f5b31ca9a",
+            "source_ids": [
+              "5bcc5b13c1fe769cc6c08327c00b03d04d32b565810c07994a91279f5b31ca9a"
+            ],
+            "plu": "4225",
+            "product": "Avocado Large Hass"
+          },
+          {
+            "source_id": "435be7b9146ed30473a7436bf9b8db9c2e1779e01875715434dcee5c98345978",
+            "source_ids": [
+              "435be7b9146ed30473a7436bf9b8db9c2e1779e01875715434dcee5c98345978"
+            ],
+            "plu": "94225",
+            "product": "Organic Avocado Large Hass"
+          }
+        ],
+        "rationale": [
+          ""
+        ]
       }
     ]
   },
@@ -3101,21 +3093,21 @@
     "working_list": "sources/plu/WorkingList.xml",
     "source_sha256": "38732869b0e7b1c8ccb0b6189a8685a1125595ebcc9ded4e9cc48d18d6ea8727",
     "decision_registry_sha256": "c5a2040dc5f51d5122706c6dcb58866dce032b656def931945228e854af81bf7",
-    "revision_registry_sha256": "dabf171f5316af330388d6a65ca01108db6d01a6f620ef398233b0780f4eb6fd",
+    "revision_registry_sha256": "210cc6dee3dfa8ec2951aeccb4bc9e81fde45c175316d0baf0b6e33e7f004f23",
     "record_baseline_sha256": "b3638bd03e75eaa1651f566fee5c9437f73394b17dd07d02f427178fa3303168",
     "source_records_with_changed_fingerprints": 0,
     "orphaned_record_baseline_identities": 0,
     "source_records": 972,
-    "working_records": 817,
-    "merged_or_standardized_records": 60,
+    "working_records": 818,
+    "merged_or_standardized_records": 62,
     "excluded_conflicting_source_records": 6,
     "excluded_unconfirmed_equivalence_records": 1,
     "hidden_or_deleted_source_records": 324,
     "review_required_records": 0,
     "owner_revisions": {
       "DELETE": 103,
-      "RENAME": 16,
-      "ADD": 4
+      "RENAME": 17,
+      "ADD": 5
     },
     "owner_deleted_source_records": 109,
     "decisions": [
@@ -3392,11 +3384,11 @@
         "Store Directory"
       ],
       "worksheets_preserved": 11,
-      "produce_records_verified": 449,
+      "produce_records_verified": 450,
       "deli_records_verified": 47,
       "bakery_records_verified": 31,
       "delivery_pages_verified": 2,
-      "produce_images_verified": 449,
+      "produce_images_verified": 450,
       "original_parts_checked": 104,
       "original_parts_byte_identical": 78,
       "unrelated_package_parts_byte_identical": true,
@@ -3405,8 +3397,8 @@
       "internal_relationships_valid": true,
       "exact_text_codes_and_descriptions": true,
       "duplicate_highlights_verified": true,
-      "file_sha256": "002fdaf9d32e8008c975e8dc61da640a1d0d691cfe709533aedf9c46a364aef0",
-      "file_size_bytes": 25013404,
+      "file_sha256": "cc95ab7c81169705580603199777ced2eb31baa632b94531c188db16b7f70447",
+      "file_size_bytes": 24081397,
       "bulk_sheets_combined": true,
       "bulk_records_verified": 399,
       "output_sheet_names": [
@@ -3433,7 +3425,7 @@
       "complete_binder_pdf_pages": 29,
       "every_page_code_count_verified": true,
       "every_description_found": true,
-      "drawn_images": 449,
+      "drawn_images": 450,
       "deli_print_records_verified": 47,
       "bakery_print_records_verified": 31,
       "bakery_print_page_verified": true,

@@ -6,7 +6,7 @@
   "package": {
     "zip_integrity": true,
     "original_parts": 104,
-    "built_parts": 593,
+    "built_parts": 594,
     "unchanged_parts": 78,
     "changed_parts": [
       "[Content_Types].xml",
@@ -37,7 +37,7 @@
       "xl/worksheets/sheet9.xml"
     ],
     "removed_parts": [],
-    "added_part_count": 489,
+    "added_part_count": 490,
     "original_media_parts": 37,
     "original_media_byte_identical": 37,
     "original_media_removed": [],
@@ -127,34 +127,34 @@
     ]
   },
   "images": {
-    "records": 449,
-    "embedded": 449,
+    "records": 450,
+    "embedded": 450,
     "missing_or_uncertain": 0,
     "status_counts": {
-      "LEGACY_PREAPPROVED_IMAGE": 360,
-      "COUNTERPART_IMAGE_REUSE": 29,
-      "APPROVED_WORKINGLIST_IMAGE": 40,
+      "LEGACY_PREAPPROVED_IMAGE": 351,
+      "COUNTERPART_IMAGE_REUSE": 27,
+      "APPROVED_WORKINGLIST_IMAGE": 52,
       "SUPPLIED_IMAGE_REVIEW": 19,
       "SUPPLIED_AI_CROP_REVIEW": 1
     },
     "sources": {
-      "Code Booklet": 286,
+      "Code Booklet": 277,
       "AI Generated": 84,
-      "": 50,
+      "": 60,
       "Produce Sheets": 2,
       "Owner Supplied": 21,
       "https://www.fsproduce.com/wp-content/uploads/2015/05/BUCK-BRAND-SPECIALTY-CITRUS-INFOGRAPHIC-1.pdf": 1,
       "Produce Guide": 5
     },
     "organic_badge_embedded": 157,
-    "images_shared_by_multiple_plus": 54,
-    "embedded_below_200px": 146,
+    "images_shared_by_multiple_plus": 29,
+    "embedded_below_200px": 140,
     "smallest_edge": 0
   },
   "oldtimers_produce": {
     "file": "OldTimers_Produce.pdf",
-    "records": 449,
-    "fruit_records": 227,
+    "records": 450,
+    "fruit_records": 228,
     "vegetable_records": 222,
     "asian_records": 8,
     "pages": 10,
@@ -163,16 +163,16 @@
     "groups_kept_on_one_page": true,
     "source": "sources/binders/OldTimers_Produce_codes.pdf",
     "source_sha256": "6846210817a7f7bffe84bb5f30db75ef1276b203fda53c0256cb77cf037e0672",
-    "sha256": "259739669ef37e7736feca481ae3387b0a76b01d51737a8f031e34b9ca40924e"
+    "sha256": "e83814c4dc9055fcbf481640d5d7922569f3e4399364135c975ce2e6a19d418c"
   },
   "open_blockers": {
-    "APPROVED_IMAGE_REQUIRED": 19,
+    "APPROVED_IMAGE_REQUIRED": 17,
     "EXPLICIT_IMAGE_REJECTION": 10,
-    "PRODUCT_IMAGE_REVIEW_REQUIRED": 19
+    "PRODUCT_IMAGE_REVIEW_REQUIRED": 17
   },
   "owner_review_findings": {
-    "BELOW_500_PX": 20,
-    "DUPLICATE_IMAGE_REUSE_REVIEW": 152,
+    "BELOW_500_PX": 23,
+    "DUPLICATE_IMAGE_REUSE_REVIEW": 149,
     "IMAGE_RIGHTS_NOT_VERIFIED": 20,
     "MISSING_PROVENANCE_ATTRIBUTION": 20,
     "MISSING_PROVENANCE_CHANGES": 20,
