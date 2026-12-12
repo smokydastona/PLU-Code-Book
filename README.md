@@ -99,6 +99,10 @@ individual cutout correction and review.
 images with unapproved automated proposals. Some proposals are visibly damaged;
 the screening report does not approve or assign them. It is a historical
 screening snapshot and predates the owner-supplied banana squash photo.
+`outputs/reports/PRODUCE_CUTOUT_REVIEW_PROGRESS.csv` records the separately
+inspected current binder images and their exact display checksums. Entries
+absent from that report have not been assessed in this review; recorded
+defects remain unresolved and no record grants production approval.
 
 The owner-supplied sheets are retained for review; suitable crops are references, not production image approvals. Newer suitable crops take precedence over older sheet references only for the same exact WorkingList identity; superseded and unselected panels remain in the reference audit. Invalid approved assignments may fall back to a review reference without clearing their validation errors or production gates.
 
