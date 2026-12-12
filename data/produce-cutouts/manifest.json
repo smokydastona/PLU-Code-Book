@@ -2014,5 +2014,17 @@
     "plu": "4050",
     "source_display_sha256": "6aab3ae260eb8a7bbf149972e0404e94f166566a7bc2e972176801f4789a3139",
     "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "53283954a856a21f4d1543819a3eaa48763f471ff452259a189b0201b723c797": {
+    "cutout_sha256": "01477c48d769be25a1b8f18e8ae803f5bd17b63fe4ccdc5d178a78c88dd2a3b7",
+    "plu": "4327",
+    "source_display_sha256": "1bf2dedd40ba4fa3448eb68f77f9994cfc05b92e6a57f7c46ba4d126336e88c3",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
+  },
+  "9615bd768133561cc6cc9e49c20fb4681cc82d51b51236ea64626f8d431360b5": {
+    "cutout_sha256": "8102e816cec6e61363e301fe0bc84e11609cbbc260b7819e486a62eafe3332ea",
+    "plu": "4346",
+    "source_display_sha256": "8f7379fb275d71cab147ebd3f44eeaba871aaa5170d18bb5eb114c27b0850d20",
+    "status": "REVIEW_ONLY_NOT_APPROVED"
   }
 }
