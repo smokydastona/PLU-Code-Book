@@ -30,7 +30,7 @@ def approve(root, source_id, candidate, book, section, source_sha, evidence,
         raise ValueError("assignment exists; explicitly use --replace after reviewing the replacement")
     if book not in {"Fruit", "Vegetable", "Non-produce"} or not section.strip() or not evidence.strip():
         raise ValueError("book, section and independent rights evidence are required")
-    errors = validate(candidate)
+    errors = validate(candidate, allow_low_resolution=True)
     if errors:
         raise ValueError("; ".join(errors))
     metadata = json.loads(candidate.with_suffix(candidate.suffix + ".json").read_text(encoding="utf-8"))

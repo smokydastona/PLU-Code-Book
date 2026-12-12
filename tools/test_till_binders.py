@@ -1484,6 +1484,8 @@ class TillBinderChecks(unittest.TestCase):
                          "SOURCE_CHECKSUM_CHANGED")
 
     def test_explicit_working_list_approval_is_embedded_only_for_its_exact_identity(self):
+        (self.root / "data/image_counterparts.json").write_text(
+            json.dumps({"donors": {}, "carry_over": []}))
         assignments = read_assignments(self.root / "data/picklist_assignments.json")
         rows, _ = produce_catalog(self.items, assignments)
         row = next(item for item in rows if item["name"] == "Apple Gala")
@@ -1502,14 +1504,22 @@ class TillBinderChecks(unittest.TestCase):
                 rights_evidence="Test fixture rights evidence",
             ),
         )
-        images, report = map_images(self.root, rows, assignments, visual_records(self.root))
+        images, report = map_images(self.root, [row], assignments, visual_records(self.root))
         record = next(item for item in report if item["source_id"] == row["source_id"])
         self.assertEqual(record["image_status"], "APPROVED_WORKINGLIST_IMAGE")
         self.assertTrue(record["embedded"])
         self.assertEqual(images[row["source_id"]], self.content)
+        Image.new("RGB", (280, 280), "red").save(self.root / "data/reference.png")
+        small_content = (self.root / "data/reference.png").read_bytes()
+        assignment["image_sha256"] = sha(small_content)
+        images, report = map_images(self.root, [row], assignments, visual_records(self.root))
+        record = next(item for item in report if item["source_id"] == row["source_id"])
+        self.assertEqual(record["image_status"], "APPROVED_WORKINGLIST_IMAGE")
+        self.assertIn("BELOW_500_PX", record["details"])
+        self.assertEqual(images[row["source_id"]], small_content)
         row["name"] = "Different Apple"
         row["identity_changed"] = True
-        images, report = map_images(self.root, rows, assignments, visual_records(self.root))
+        images, report = map_images(self.root, [row], assignments, visual_records(self.root))
         record = next(item for item in report if item["source_id"] == row["source_id"])
         self.assertEqual(record["image_status"], "APPROVED_ASSIGNMENT_INVALID")
         self.assertNotIn(row["source_id"], images)

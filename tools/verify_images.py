@@ -154,14 +154,14 @@ def owner_permission_assignment(item, assignment):
     return pinned_permission or owner_upload
 
 
-def validate(path):
+def validate(path, *, allow_low_resolution=False):
     errors = []
     try:
         with warnings.catch_warnings():
             warnings.simplefilter("error", Image.DecompressionBombWarning)
             with Image.open(path) as image:
                 size = image.size
-                if min(size) < 500:
+                if min(size) < 500 and not allow_low_resolution:
                     errors.append(f"shortest side is {min(size)} px; minimum is 500")
                 if getattr(image, "n_frames", 1) != 1:
                     errors.append("animated/multiframe images are not supported")

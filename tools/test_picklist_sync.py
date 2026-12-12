@@ -1026,6 +1026,21 @@ class PickListSyncChecks(unittest.TestCase):
         self.assertEqual(self.source.read_bytes(), source_before)
         self.assertEqual(reconcile(self.root, self.output)[3]["status"], "READY_TO_BUILD")
 
+    def test_explicit_low_resolution_approval_preserves_quality_warning(self):
+        Image.new("RGB", (280, 280), "red").save(self.image)
+        self.candidate_metadata()
+        metadata_path = self.image.with_suffix(".png.json")
+        metadata = json.loads(metadata_path.read_text())
+        metadata.update(width=280, height=280)
+        metadata_path.write_text(json.dumps(metadata))
+        rebuild_working_list(self.root, self.root / "audit")
+        approve(self.root, self.items[0]["source_id"], self.image, "Fruit", "Apples",
+                self.digest, "Reviewed original creator declaration and licence", replace=True)
+        rows, _, _, _ = reconcile(self.root, self.output)
+        self.assertIn("BELOW_500_PX", rows[0]["review_findings"])
+        self.assertNotIn("BELOW_500_PX", rows[0]["blockers"])
+        self.assertEqual((rows[0]["width"], rows[0]["height"]), (280, 280))
+
     def test_explicit_organic_reuse_keeps_separate_product_sidecars(self):
         self.write_source([("03283", "Honeycrisp Apple", True),
                            ("93283", "Organic Honeycrisp Apple", True)])

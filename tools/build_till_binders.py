@@ -1968,6 +1968,8 @@ def map_images(root, rows, assignments, visuals, update_library=True):
             from sync_picklist import reviewed_image
 
             content, width, height, errors = reviewed_image(root, row, assignment)
+            quality_warnings = [error for error in errors if error == "BELOW_500_PX"]
+            errors = [error for error in errors if error != "BELOW_500_PX"]
             if errors:
                 invalid_assignment_details = (
                     " Explicit WorkingList image assignment failed validation: " + "; ".join(errors))
@@ -1998,7 +2000,8 @@ def map_images(root, rows, assignments, visuals, update_library=True):
                             ("owner-confirmed permission, not a public licence."
                              if assignment.get("rights_verification_status") ==
                              "OWNER_CONFIRMED_PERMISSION" else
-                             "rights status recorded in the external assignment audit."),
+                             "rights status recorded in the external assignment audit.") +
+                            (" Image quality warning: BELOW_500_PX." if quality_warnings else ""),
                     fingerprint=image_fingerprint(io.BytesIO(content)),
                 )
                 report.append(record)
