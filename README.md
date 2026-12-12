@@ -89,7 +89,7 @@ and derivative checksums. Transparency alone or an automatic mask is not proof
 of a correct cutout. Review packages remain available and must not be used as
 production binders.
 
-The 88 review-only cutouts in `data/produce-cutouts/` replace selected
+The 91 review-only cutouts in `data/produce-cutouts/` replace selected
 display images in new review builds. Their manifest pins both the exact working
 identity and the previously generated display image bytes; changed or missing
 identities and altered source or cutout bytes stop the build for review. These
@@ -115,7 +115,8 @@ radish remains a quality warning, not an upscaled source. Publication remains
 subject to the full catalogue and cutout review gates.
 The same directory also preserves the supplied green and yellow wax bean
 photos. The owner confirmed permission to use both; their assignments and
-background removal require review. The owner also supplied and stated
+background-removed derivatives are linked to PLUs 4066, 94066 and 4533.
+The owner also supplied and stated
 ownership of `Brussel_sprouts.png`; it is retained for PLU 4550 image review.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
