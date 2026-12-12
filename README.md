@@ -113,6 +113,9 @@ pepper upload is retained as a reference pending an exact assignment decision.
 The four specified identities have exact-image assignments; the 280-pixel
 radish remains a quality warning, not an upscaled source. Publication remains
 subject to the full catalogue and cutout review gates.
+The same directory also preserves the supplied green and yellow wax bean
+photos. The owner confirmed permission to use both; their assignments and
+background removal require review.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
 `outputs/review-booklets/Produce_Image_Review_Temporary.pdf` from the recorded
