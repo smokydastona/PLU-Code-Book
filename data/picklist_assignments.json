@@ -1402,20 +1402,37 @@
       "source_id": "62a7ad5c21c5a60812451bd13fcfa8669421c5e93209b82d14fad3f820c1d0cc"
     },
     {
+      "source_id": "2a8279d67b48b623e19f9231dd4a8a3f973097e978d8677bb52c31144e88f29a",
       "book": "Vegetable",
       "section": "Brassicas",
-      "image": "data/images/Vegetable/0331_4550.jpg",
+      "image": "data/images/approved/8aeeba8d039afcfbef126e65ac8349f41d8b07815322c2cd59a62a3671637ed0.png",
       "image_mode": "PHOTO",
       "reviewed_plu": "4550",
       "reviewed_product": "Brussel Sprouts",
+      "working_source_ids": [
+        "2a8279d67b48b623e19f9231dd4a8a3f973097e978d8677bb52c31144e88f29a"
+      ],
+      "working_decision_id": "",
+      "image_sha256": "8aeeba8d039afcfbef126e65ac8349f41d8b07815322c2cd59a62a3671637ed0",
+      "photographic_origin": "VERIFIED_PHOTO",
       "visual_approval_status": "APPROVED",
-      "photographic_origin": "NOT_VERIFIED",
-      "rights_verification_status": "NOT_VERIFIED",
-      "provenance": {},
-      "legacy_entry_idx": "331",
-      "migration_note": "Existing visual verdict preserved; original source/rights not verified.",
-      "image_sha256": "7a89f8ad65ccb88ba6904daa950ed763bc41456dc221b0e4bff5392da54e9003",
-      "source_id": "2a8279d67b48b623e19f9231dd4a8a3f973097e978d8677bb52c31144e88f29a"
+      "rights_verification_status": "VERIFIED",
+      "production_status": "APPROVED_FOR_EXACT_WORKINGLIST_ASSIGNMENT",
+      "provenance": {
+        "creator": "Owner-supplied",
+        "license": "OWNER_CONFIRMED_PERMISSION",
+        "license_url": "",
+        "source_page_url": "",
+        "original_image_url": "",
+        "source_reference": "data/review-references/owner-upload-2026-12-12/Brussel_sprouts.png",
+        "rights_status": "OWNER_CONFIRMED_PERMISSION",
+        "photographic_origin_evidence": "Owner confirmed the supplied Brussels sprouts image is a photograph.",
+        "visual_approval_evidence": "Owner explicitly approved the supplied photograph for PLU 4550.",
+        "attribution": "Owner-owned produce photograph",
+        "changes": "Aspect-ratio-preserving downsize and background removal; composited onto solid white.",
+        "rights_evidence": "Owner stated ownership of the supplied Brussels sprouts image for use in this image review."
+      },
+      "reuse_from_source_id": ""
     },
     {
       "book": "Fruit",

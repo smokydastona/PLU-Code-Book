@@ -116,8 +116,8 @@ subject to the full catalogue and cutout review gates.
 The same directory also preserves the supplied green and yellow wax bean
 photos. The owner confirmed permission to use both; their assignments and
 background-removed derivatives are linked to PLUs 4066, 94066 and 4533.
-The owner also supplied and stated
-ownership of `Brussel_sprouts.png`; it is retained for PLU 4550 image review.
+The owner supplied and confirmed ownership and photographic origin of
+`Brussel_sprouts.png` and approved its exact PLU 4550 image assignment.
 
 Run `python tools/build_temporary_produce_review.py` to refresh the single
 `outputs/review-booklets/Produce_Image_Review_Temporary.pdf` from the recorded
