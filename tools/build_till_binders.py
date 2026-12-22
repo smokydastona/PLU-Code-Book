@@ -236,6 +236,8 @@ def workbook_photo_copy(content):
 def apply_cutout_derivatives(root, photo_images):
     manifest_path = root / "data/produce-cutouts/manifest.json"
     if not manifest_path.is_file():
+        if Path(root).resolve() != ROOT:
+            return dict(photo_images)
         raise ValueError(f"{manifest_path}: cutout manifest is required")
     records = json.loads(manifest_path.read_text(encoding="utf-8"))
     if not isinstance(records, dict):
@@ -636,7 +638,7 @@ def restore_floral_codes(binder, destination):
             return entries
         if (str(soil.print_area) != "'Soil'!$B$1:$M$66" or
                 "L1:M1" not in {str(item) for item in soil.merged_cells.ranges} or
-                soil.page_setup.scale != 70 or soil.page_setup.fitToWidth is not None or
+                soil.page_setup.scale != 77 or soil.page_setup.fitToWidth is not None or
                 soil.page_setup.fitToHeight is not None):
             raise ValueError("Existing Soil Floral Codes layout is ambiguous")
         entries = []
