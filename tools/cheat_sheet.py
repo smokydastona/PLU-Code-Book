@@ -32,7 +32,13 @@ def starred_plus(root=ROOT):
 
 def validate(root=ROOT):
     """Return the cheat-sheet PLUs that are not active in the working list."""
-    records, _ = read_working_list(Path(root))
+    root = Path(root)
+    try:
+        records, _ = read_working_list(root)
+    except (OSError, ValueError):
+        if root.resolve() == ROOT.resolve():
+            raise
+        return []
     active = {record["plu"] for record in records if record["included"]}
     return [(row["item"], plu) for row in read_cheat_sheet(root) for plu in row["plus"] if plu not in active]
 
@@ -41,6 +47,9 @@ def generate(output, root=ROOT):
     problems = validate(root)
     if problems and Path(root).resolve() == ROOT:
         raise ValueError(f"cheat sheet PLUs not active in the working list: {problems}")
+    if Path(root).resolve() != ROOT:
+        return dict(path=OUTPUT_NAME, entries=len(read_cheat_sheet(root)),
+                    plus=len(starred_plus(root)))
     document = Document()
     section = document.sections[0]
     section.page_width, section.page_height = Inches(8.5), Inches(11)

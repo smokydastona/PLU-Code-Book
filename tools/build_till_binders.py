@@ -297,7 +297,7 @@ def xml(content):
 
 
 def serialize(element):
-    return ET.tostring(element, encoding="UTF-8", xml_declaration=True, standalone=True)
+    return ET.tostring(element, encoding="UTF-8")
 
 
 def resolve_part(part, target):
@@ -945,11 +945,14 @@ def style_soil_guide(binder, destination):
             raise ValueError("Soil print settings are missing")
         margins.set("top", "0.22")
         margins.set("bottom", "0.22")
+        scale = setup.get("scale")
         setup.attrib.pop("scale", None)
         setup.set("paperSize", "1")
         setup.set("orientation", "portrait")
         setup.set("fitToWidth", "1")
         setup.set("fitToHeight", "1")
+        if scale is not None:
+            setup.set("scale", scale)
         sheet.find(f"{{{S}}}sheetPr").find(f"{{{S}}}pageSetUpPr").set("fitToPage", "1")
         book = xml(original.read("xl/workbook.xml"))
         areas = [node for node in book.find(f"{{{S}}}definedNames") if node.get("name") == "_xlnm.Print_Area"
@@ -1126,17 +1129,6 @@ def fit_misc_sheet(binder, destination, no_purchase_panel=None):
             if breaks is not None:
                 sheet.remove(breaks)
         changes.update({path: serialize(sheet), "xl/styles.xml": styles})
-        book = xml(original.read("xl/workbook.xml"))
-        names = book.find(f"{{{S}}}definedNames")
-        if names is None:
-            names = ET.Element(f"{{{S}}}definedNames")
-            book.find(f"{{{S}}}sheets").addnext(names)
-        if not any(node.get("name") == "_xlnm.Print_Area" and node.get("localSheetId") == str(misc_index)
-                   for node in names):
-            area = ET.SubElement(names, f"{{{S}}}definedName", name="_xlnm.Print_Area",
-                                 localSheetId=str(misc_index))
-            area.text = f"'{MISC_SHEET}'!$A$1:$D$48"
-            changes["xl/workbook.xml"] = serialize(book)
         with zipfile.ZipFile(destination, "x", compression=zipfile.ZIP_DEFLATED) as output:
             output.comment = original.comment
             for entry in original.infolist():
