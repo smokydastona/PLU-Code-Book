@@ -17,10 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -50,7 +50,7 @@ jobs:
             --output "$RUNNER_TEMP/till-binder-review"
       - name: Upload review binder and reports without publishing a release
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: till-binder-review-${{ github.sha }}
           path: ${{ runner.temp }}/till-binder-review/
