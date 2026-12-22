@@ -10,8 +10,8 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -22,7 +22,7 @@ jobs:
         run: python tools/audit_production.py --output "$RUNNER_TEMP/production-readiness"
       - name: Upload readiness report even when blocked
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: production-readiness
           path: ${{ runner.temp }}/production-readiness/

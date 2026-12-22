@@ -48,8 +48,8 @@ jobs:
       matrix:
         shard: ${{ fromJSON(inputs.scope == 'all' && (inputs.shard == 'all' && '[0,1,2,3,4,5]' || format('[{0}]', inputs.shard)) || '[0]') }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -133,7 +133,7 @@ jobs:
         run: echo "::warning::Some library probes failed. See source-probes.csv in the source-discovery artifact."
       - name: Upload unreviewed candidates
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: unreviewed-produce-images-${{ matrix.shard }}
           path: ${{ runner.temp }}/produce-candidates/
@@ -141,7 +141,7 @@ jobs:
           retention-days: 7
       - name: Upload source-discovery evidence
         if: always() && steps.source-probes.outcome != 'skipped' && matrix.shard == 0 && inputs.scope != 'working-list-rejected'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: source-discovery
           path: ${{ runner.temp }}/source-discovery/
@@ -149,7 +149,7 @@ jobs:
           retention-days: 7
       - name: Upload compact review metadata
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: candidate-review-metadata-${{ matrix.shard }}
           path: |
@@ -165,10 +165,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -179,7 +179,7 @@ jobs:
           python tools/fetch_owner_alternatives.py \
             --manifest data/review-references/owner-alternate-urls.json \
             --output "$RUNNER_TEMP/owner-alternatives"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: owner-alternatives-unverified
@@ -191,10 +191,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -206,7 +206,7 @@ jobs:
             --leads outputs/reports/WIKIMEDIA_IMAGE_LEADS.csv \
             --output "$RUNNER_TEMP/commons-leads" \
             --user-agent "ProducePLUReview/1.0 (https://github.com/smokydastona/produce-plu-code-book)"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: commons-leads-unapproved
@@ -218,10 +218,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -234,7 +234,7 @@ jobs:
           python tools/examine_external_image_leads.py \
             --manifest data/review-references/external-image-source-leads.json \
             --output "$RUNNER_TEMP/external-source-leads"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: external-image-source-leads

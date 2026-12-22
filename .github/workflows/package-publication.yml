@@ -29,10 +29,10 @@ jobs:
       production_gate_pass: ${{ steps.review.outputs.production_gate_pass }}
       publish: ${{ steps.review.outputs.production_gate_pass == 'true' && inputs.package_mode == 'production' && github.ref_name == github.event.repository.default_branch }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -116,14 +116,14 @@ jobs:
         run: |
           python tools/package_publication.py --root . --build-dir "$BUILD_DIR" \
             --output "$RUNNER_TEMP/plu-code-book-production.zip" --mode production --commit "$GITHUB_SHA"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always() && (inputs.package_mode != 'production' || steps.review.outputs.production_gate_pass != 'true' || github.ref_name != github.event.repository.default_branch)
         with:
           name: plu-code-book-review-${{ github.sha }}
           path: ${{ runner.temp }}/plu-code-book-review.zip
           if-no-files-found: warn
           retention-days: 30
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: inputs.package_mode == 'production' && steps.review.outputs.production_gate_pass == 'true' && github.ref_name == github.event.repository.default_branch
         with:
           name: plu-code-book-production-${{ github.sha }}
@@ -140,7 +140,7 @@ jobs:
       contents: write
       actions: read
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v5
         with:
           name: plu-code-book-production-${{ github.sha }}
           path: ${{ runner.temp }}/plu-code-book-production
