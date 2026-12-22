@@ -1866,7 +1866,10 @@ def fill_from_counterparts(root, rows, assignments, report, images, originals):
                          "Owner policy: renamed entry keeps its previous photo.")
             continue
         candidates = []
-        if len(row.get("source_ids", "").split(";")) > 1:
+        source_ids = row.get("source_ids", [])
+        if isinstance(source_ids, str):
+            source_ids = source_ids.split(";")
+        if len(source_ids) > 1:
             # Merged identities require fresh image review; counterpart reuse is not valid.
             continue
         if row["organic"] and len(plu) == 5 and plu[0] == "9":
