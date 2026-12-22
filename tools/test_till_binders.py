@@ -466,6 +466,8 @@ class TillBinderChecks(unittest.TestCase):
             (Path(__file__).resolve().parents[1] / WEIGHED_SOURCE).read_bytes())
         shutil.copyfile(repository_root / "data/image_counterparts.json",
                         self.root / "data/image_counterparts.json")
+        shutil.copyfile(repository_root / "sources/binders/Produce_Cheat_Sheet.csv",
+                        self.root / "sources/binders/Produce_Cheat_Sheet.csv")
         self.binder = self.root / "Original.xlsx"
         image = io.BytesIO()
         Image.new("RGB", (600, 500), "green").save(image, format="PNG")
