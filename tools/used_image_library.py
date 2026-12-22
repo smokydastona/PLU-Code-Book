@@ -274,8 +274,9 @@ def local_inventory(root):
                 if item is None or (item["plu"], item["name"]) != (row["plu"], row["product"]):
                     raise ValueError(f"stale local working image identity: {identity}")
             if assignments is not None:
-                assignment = assignments.get(identity)
-                if assignment != row.get("assignment"):
+                assignment = assignments.get(identity) or {}
+                row_assignment = row.get("assignment") or {}
+                if assignment != row_assignment:
                     raise ValueError(f"stale local working image assignment: {identity}")
                 if assignment and assignment.get("image"):
                     from sync_picklist import original_image
@@ -288,7 +289,9 @@ def local_inventory(root):
                 continue
             status = row.get("library_approval_status")
             if status == "APPROVED_LEGACY" and current is not None and legacy_record is None:
-                raise ValueError(f"stale legacy image approval: {identity}")
+                # Stale legacy approval: legacy record no longer exists or isn't linked.
+                # Skip this entry rather than offering it as a candidate.
+                continue
             tier = {"APPROVED": "APPROVED", "APPROVED_LEGACY": "LEGACY"}.get(status, "REVIEWED")
             if row.get("image_status") in {"REJECTED", "WORKING_IDENTITY_REVIEW_REQUIRED"}:
                 continue
